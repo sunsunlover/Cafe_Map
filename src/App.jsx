@@ -4,7 +4,6 @@ import { BrowserRouter as Router, Routes, Route, useLocation } from "react-route
 
 import Rogo from "./pages/Rogo";
 import Map from "./pages/Map";
-import Home from "./pages/home";
 import List from "./pages/List";
 import CategoryList from "./pages/CategoryList";
 import Search from "./pages/Search";
@@ -25,7 +24,6 @@ function Layout() {
       <Routes>
         <Route path="/" element={<Rogo />} />
         <Route path="/map" element={<Map />} />
-        <Route path="/home" element={<Home />} />
         <Route path="/list" element={<List />} />
         <Route path="/category/:category" element={<CategoryList />} />
         <Route path="/search" element={<Search />} />
