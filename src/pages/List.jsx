@@ -4,7 +4,8 @@ import './cafehome.css';
 import { BsCupHotFill } from "react-icons/bs";
 import { FaHeart } from "react-icons/fa";
 import { ImCheckmark } from "react-icons/im";
-
+import { LuCroissant} from "react-icons/lu";
+import{ BsForkKnife} from "react-icons/bs";
 function List() {
   const navigate = useNavigate();
  
@@ -30,12 +31,12 @@ function List() {
       </button>
 
       <button onClick={() => navigate("/category/bakery")}>
-        <BsCupHotFill size={25} />
+        <LuCroissant size={25} />
         <span>Bakery</span>
       </button>
 
       <button onClick={() => navigate("/category/restaurant")}>
-        <BsCupHotFill size={25} />
+        <BsForkKnife size={25} />
         <span>Restaurant</span>
       </button>
 

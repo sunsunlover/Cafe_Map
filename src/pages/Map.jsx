@@ -10,15 +10,18 @@ import { renderToStaticMarkup } from "react-dom/server";
 import {
   FaCoffee,
   FaStore,
-  FaBreadSlice,
-  FaUtensils,
   FaFire,
   FaLandmark,
 } from "react-icons/fa";
 
 import {
-  FaCookie,
+  FaCookie
 } from "react-icons/fa6";
+
+import{ BsForkKnife} from "react-icons/bs";
+
+import { LuCroissant} from "react-icons/lu";
+
 
 import './cafehome.css';
 
@@ -47,10 +50,10 @@ const [showPins, setShowPins] = useState(true);
     coffee: FaCoffee,
     cafe: FaStore,
     sweets: FaCookie,
-    bakery: FaBreadSlice,
-    restaurant: FaUtensils,
+    bakery: LuCroissant,
     roastery: FaFire,
     attraction: FaLandmark,
+    restaurant: BsForkKnife,
   };
 
   const Icon = iconMap[category] || FaStore;
@@ -1355,7 +1358,7 @@ const [showPins, setShowPins] = useState(true);
 
           <TileLayer
             attribution="&copy; OpenStreetMap contributors"
-            url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
+            url="https://tile.openstreetmap.jp/{z}/{x}/{y}.png"
           />
 
 {showPins && cafes.map((cafe) => (

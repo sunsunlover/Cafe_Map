@@ -6,10 +6,11 @@ import {
   FaMapMarkedAlt,
   FaHeart,
   FaSearch,
-  FaCalendarAlt,
   FaRegQuestionCircle,
   FaUser
 } from "react-icons/fa";
+
+import {BsCalendar3} from "react-icons/bs";
 
 function BottomNav() {
   const navigate = useNavigate();
@@ -30,7 +31,7 @@ function BottomNav() {
       </button>
 
       <button onClick={() => navigate("/Memory")}>
-        <FaCalendarAlt size={28} />
+        <BsCalendar3 size={28} />
       </button>
 
       <button onClick={() => navigate("/Help")}>
