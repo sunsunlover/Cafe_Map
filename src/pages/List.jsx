@@ -17,8 +17,8 @@ function List() {
         Cafe
       </button>
 
-      <button onClick={() => navigate("/category/sweets")}>
-        Sweets
+      <button onClick={() => navigate("/category/kissa")}>
+        喫茶店
       </button>
 
       <button onClick={() => navigate("/category/bakery")}>
