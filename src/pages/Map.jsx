@@ -652,15 +652,17 @@ function Map() {
   ///ここまで文京区
 
   ///ここから板橋区
+
 {
     id: 450,
-    name: "",
+    name: "Wa-CAFE -Matcha&Coffee-",
     category: "cafe",
     area: "板橋区",
-    position: [],
+    position: [35.74682465095454, 139.7164077598854],
     image: "/images/homerogo.png",
     description: "カフェ・喫茶",
   }, 
+
   ///ここまで板橋区
 
   ///ここから杉並区
@@ -1379,7 +1381,7 @@ function Map() {
     name: "Hummingbird coffee",
     category: "cafe",
     area: "目黒区",
-    position: [35.62970016547641, 139.68785234183363],
+    position: [35.62968242367119, 139.68784945225434],
     image: "/images/homerogo.png" ,
     description: "カフェ・喫茶",
   },{
@@ -1597,39 +1599,8 @@ function Map() {
     position: [35.542922818035514, 139.79001367858336],
     image: "/images/homerogo.png" ,
     description: "レストラン",
-},{
-    id: 708,
-    name: "",
-    category: "cafe",
-    area: "太田区",
-    position: [],
-    image: "/images/homerogo.png" ,
-    description: "カフェ・喫茶",
-},{
-    id: 709,
-    name: "",
-    category: "cafe",
-    area: "太田区",
-    position: [],
-    image: "/images/homerogo.png" ,
-    description: "カフェ・喫茶",
-},{
-    id: 709,
-    name: "",
-    category: "cafe",
-    area: "太田区",
-    position: [],
-    image: "/images/homerogo.png" ,
-    description: "カフェ・喫茶",
-},{
-    id: 710,
-    name: "",
-    category: "cafe",
-    area: "太田区",
-    position: [],
-    image: "/images/homerogo.png" ,
-    description: "カフェ・喫茶",
 },
+
     ///ここまで大田区
 
     ///ここから品川区
@@ -1707,86 +1678,6 @@ function Map() {
     position: [35.60335351232454, 139.70675969205547],
     image: "/images/homerogo.png" ,
     description: "カフェ・喫茶",
-},{
-    id: 759,
-    name: "",
-    category: "cafe",
-    area: "品川区",
-    position: [],
-    image: "/images/homerogo.png" ,
-    description: "カフェ・喫茶",
-},{
-    id: 760,
-    name: "",
-    category: "cafe",
-    area: "品川区",
-    position: [],
-    image: "/images/homerogo.png" ,
-    description: "カフェ・喫茶",
-},{
-    id: 761,
-    name: "",
-    category: "cafe",
-    area: "品川区",
-    position: [],
-    image: "/images/homerogo.png" ,
-    description: "カフェ・喫茶",
-},{
-    id: 762,
-    name: "",
-    category: "cafe",
-    area: "品川区",
-    position: [],
-    image: "/images/homerogo.png" ,
-    description: "カフェ・喫茶",
-},{
-    id: 763,
-    name: "",
-    category: "cafe",
-    area: "品川区",
-    position: [],
-    image: "/images/homerogo.png" ,
-    description: "カフェ・喫茶",
-},{
-    id: 764,
-    name: "",
-    category: "cafe",
-    area: "品川区",
-    position: [],
-    image: "/images/homerogo.png" ,
-    description: "カフェ・喫茶",
-},{
-    id: 765,
-    name: "",
-    category: "cafe",
-    area: "品川区",
-    position: [],
-    image: "/images/homerogo.png" ,
-    description: "カフェ・喫茶",
-},{
-    id: 766,
-    name: "",
-    category: "cafe",
-    area: "品川区",
-    position: [],
-    image: "/images/homerogo.png" ,
-    description: "カフェ・喫茶",
-},{
-    id: 767,
-    name: "",
-    category: "cafe",
-    area: "品川区",
-    position: [],
-    image: "/images/homerogo.png" ,
-    description: "カフェ・喫茶",
-},{
-    id: 768,
-    name: "",
-    category: "cafe",
-    area: "品川区",
-    position: [],
-    image: "/images/homerogo.png" ,
-    description: "カフェ・喫茶",
 },
 
     ///ここまで品川区
@@ -1794,23 +1685,112 @@ function Map() {
     ///ここから新宿区
 {
     id: 800,
-    name: "",
+    name: "Arbor Coffee",
     category: "cafe",
     area: "新宿区",
-    position: [],
+    position: [35.70717818984431, 139.7379452066471],
     image: "/images/homerogo.png" ,
     description: "カフェ・喫茶",
 },
-
+{
+    id: 801,
+    name: "AKHA AMA COFFEE KAGURAZAKA/アカアマコーヒー",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.70473784444403, 139.73718598130623],
+    image: "/images/homerogo.png" ,
+    description: "カフェ・喫茶",
+},
+{
+    id: 802,
+    name: "elm green coffee",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.70483568012811, 139.7346415413367],
+    image: "/images/homerogo.png" ,
+    description: "カフェ・喫茶",
+},{
+    id: 803,
+    name: "latte All day diner",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.70201090649546, 139.74118084118035],
+    image: "/images/homerogo.png" ,
+    description: "カフェ・喫茶",
+},{
+    id: 804,
+    name: "CANAL CAFE",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.70002920199309, 139.74275773904228],
+    image: "/images/homerogo.png" ,
+    description: "カフェ・喫茶",
+},{
+    id: 805,
+    name: "400℃ PIZZA TOKYO",
+    category: "restaurant",
+    area: "新宿区",
+    position: [35.700232221473726, 139.73934704266432],
+    image: "/images/homerogo.png" ,
+    description: "レストラン",
+},{
+    id: 806,
+    name: "CRAZY BRAVO",
+    category: "restaurant",
+    area: "新宿区",
+    position: [35.70486208390556, 139.7309077447231],
+    image: "/images/homerogo.png" ,
+    description: "レストラン",
+},{
+    id: 807,
+    name: "珈琲ロン COFFEE LAWN",
+    category: "kissa",
+    area: "新宿区",
+    position: [35.685834081208526, 139.7288072934378],
+    image: "/images/homerogo.png" ,
+    description: "喫茶店",
+},{
+    id: 808,
+    name: "バンダラ ランカ",
+    category: "restaurant",
+    area: "新宿区",
+    position: [35.68428400948382, 139.71792098989624],
+    image: "/images/homerogo.png" ,
+    description: "レストラン",
+},{
+    id: 809,
+    name: "marron papier of seoul 新宿",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.68336535607103, 139.71615380110921],
+    image: "/images/homerogo.png" ,
+    description: "カフェ・喫茶",
+},{
+    id: 810,
+    name: "夏目坂珈琲",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.702917013092055, 139.7200998899654],
+    image: "/images/homerogo.png" ,
+    description: "カフェ・喫茶",
+},{
+    id: 811,
+    name: "JHONDEE COFFEE",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.710722064373485, 139.7126037073258],
+    image: "/images/homerogo.png" ,
+    description: "カフェ・喫茶",
+},
     ///ここまで新宿区
 
     ///ここから渋谷区
 {
     id: 900,
-    name: "",
+    name: "UPLIGHT COFFEE",
     category: "cafe",
     area: "渋谷区",
-    position: [],
+    position: [35.65924368186307, 139.7020891390485],
     image: "/images/homerogo.png" ,
     description: "カフェ・喫茶",
 },
@@ -2502,7 +2482,7 @@ function Map() {
     description: "カフェ・喫茶",
   },
   {
-    id: 1177,
+    id: 1178,
     name: "La Patisserie by Aman Tokyo",
     category: "cafe",
     area: "千代田区",
@@ -2776,23 +2756,8 @@ function Map() {
     position: [35.69529897851223, 139.7836350053149],
     image: "/images/homerogo.png",
     description: "カフェ・喫茶",
-  },{
-    id: 1232,
-    name: "",
-    category: "cafe",
-    area: "中央区",
-    position: [],
-    image: "/images/homerogo.png",
-    description: "カフェ・喫茶",
-  },{
-    id: 1233,
-    name: "",
-    category: "cafe",
-    area: "中央区",
-    position: [],
-    image: "/images/homerogo.png",
-    description: "カフェ・喫茶",
   },
+  
     ///ここまで中央区
 
     ///ここから港区

@@ -15,6 +15,10 @@ function VisitedList() {
       <button onClick={() => navigate("/visited/cafe")}>
         Cafe
       </button>
+      
+     <button onClick={() => navigate("/category/kissa")}>
+        喫茶店
+      </button>
 
       <button onClick={() => navigate("/visited/bakery")}>
         Bakery
