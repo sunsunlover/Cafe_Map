@@ -1,13 +1,16 @@
 import { useNavigate } from "react-router-dom";
 
+import "./BottomNav.css";
+
 import {
   FaMapMarkedAlt,
   FaHeart,
   FaSearch,
-  FaCalendarAlt,
-  FaBookOpen,
+  FaRegQuestionCircle,
   FaUser
 } from "react-icons/fa";
+
+import {BsCalendar3} from "react-icons/bs";
 
 function BottomNav() {
   const navigate = useNavigate();
@@ -28,11 +31,11 @@ function BottomNav() {
       </button>
 
       <button onClick={() => navigate("/Memory")}>
-        <FaCalendarAlt size={28} />
+        <BsCalendar3 size={28} />
       </button>
 
       <button onClick={() => navigate("/Help")}>
-        <FaBookOpen size={28} />
+        <FaRegQuestionCircle size={28} />
       </button>
 
       <button onClick={() => navigate("/Account")}>
