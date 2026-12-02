@@ -298,3 +298,9 @@ button:active {
 .back-button {
   margin-top: 25px;
 }
+
+.memory-comment {
+  touch-action: pan-y;
+  position: relative;
+  z-index: 10;
+}
