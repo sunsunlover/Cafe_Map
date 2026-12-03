@@ -25,9 +25,8 @@ function List() {
         <span>Cafe</span>
       </button>
 
-      <button onClick={() => navigate("/category/sweets")}>
-        <BsCupHotFill size={25} />
-        <span>Sweets</span>
+      <button onClick={() => navigate("/category/kissa")}>
+        喫茶店
       </button>
 
       <button onClick={() => navigate("/category/bakery")}>
@@ -64,8 +63,8 @@ function List() {
           Cafe
         </button>
 
-        <button onClick={() => navigate("/visited/sweets")}>
-          Sweets
+        <button onClick={() => navigate("/visited/kissa")}>
+          喫茶店
         </button>
 
         <button onClick={() => navigate("/visited/bakery")}>
