@@ -384,3 +384,94 @@
 .memory-bubble h3 {
   margin-bottom: 20px;
 }
+
+/* 年月表示 */
+.calendar-title {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+}
+
+.calendar-title span {
+  cursor: pointer;
+}
+
+/* 前月・次月ボタン */
+.month-change-btn {
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+  padding: 5px 10px;
+}
+
+/* 年月選択 */
+.month-picker {
+  width: 260px;
+  padding: 15px;
+  margin: 10px auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.15);
+  position: relative;
+  z-index: 10;
+}
+
+.month-picker-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.month-picker-header button {
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.month-picker-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.month-picker-grid button {
+  padding: 10px 5px;
+  border: none;
+  border-radius: 8px;
+  background: #f1f3ef;
+  cursor: pointer;
+}
+
+.month-picker-grid .month-picker-selected {
+  background: #b8d3b5;
+  color: #315d38;
+  font-weight: bold;
+}
+
+.month-picker-close {
+  display: block;
+  margin: 12px auto 0;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* 思い出が登録されている日付 */
+.memory-circle.has-memory {
+  border: 2px solid #e57373;
+  background-color: #fdeaea;
+  color: #c94c4c;
+  box-sizing: border-box;
+}
+
+/* 選択中の日付は黄色を優先 */
+.memory-circle.selected-circle {
+  background-color: #ffe58a;
+  border: 2px solid #e5bd45;
+  color: #333;
+}

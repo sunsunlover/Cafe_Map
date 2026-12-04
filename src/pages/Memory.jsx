@@ -5,6 +5,9 @@ function Memory() {
   const [currentDate, setCurrentDate] = useState(new Date());
   const [selectedDate, setSelectedDate] = useState(new Date());
 
+  const [showMonthPicker, setShowMonthPicker] = useState(false);
+  const [pickerYear, setPickerYear] = useState(currentDate.getFullYear());
+
   // 日付ごとの思い出
   const [memories, setMemories] = useState(() => {
     const saved = localStorage.getItem("memories");
@@ -41,19 +44,44 @@ function Memory() {
     calendarDays.push(null);
   }
 
-  // 選択日
-  const selectedDay = selectedDate.getDate();
-
   // 選択中の日付をキーにする
-  const dateKey = `${year}-${String(month + 1).padStart(2, "0")}-${String(
-    selectedDay
-  ).padStart(2, "0")}`;
+const selectedDay = selectedDate.getDate();
+
+const dateKey = `${selectedDate.getFullYear()}-${String(
+  selectedDate.getMonth() + 1
+).padStart(2, "0")}-${String(selectedDay).padStart(2, "0")}`;
 
   // 選択した日の思い出
   const selectedMemory = memories[dateKey] || {
     comment: "",
     photos: [],
   };
+
+// 思い出が登録されている日付か判定
+const hasMemory = (day) => {
+  const key = `${year}-${String(month + 1).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+
+  const memory = memories[key];
+
+  if (!memory) return false;
+
+  return (
+    memory.comment?.trim() !== "" ||
+    memory.photos?.length > 0
+  );
+};
+
+// 年月を変更する関数
+const changeMonth = (year, month) => {
+  const newDate = new Date(year, month, 1);
+
+  setCurrentDate(newDate);
+  setSelectedDate(newDate);
+
+  shouldCenterRef.current = true;
+};
+
+
 
   // 日付を選択する関数
   const selectDate = (day) => {
@@ -199,7 +227,11 @@ function Memory() {
       // スワイプによる変更なので自動中央移動しない
       shouldCenterRef.current = false;
 
-      return new Date(year, month, day);
+return new Date(
+  selectedDate.getFullYear(),
+  selectedDate.getMonth(),
+  day
+);
     });
   };
 
@@ -209,10 +241,72 @@ function Memory() {
       {/* ================= カレンダー ================= */}
       <div className="memory-calendar">
 
-        {/* 年月 */}
-        <div className="calendar-title">
-          {year}年{month + 1}月
-        </div>
+<div className="calendar-title">
+  <button
+    className="month-change-btn"
+    onClick={() => changeMonth(year, month - 1)}
+  >
+    〈
+  </button>
+
+  <span onClick={() => {
+    setPickerYear(year);
+    setShowMonthPicker(true);
+  }}>
+    {year}年{month + 1}月
+  </span>
+
+  <button
+    className="month-change-btn"
+    onClick={() => changeMonth(year, month + 1)}
+  >
+    〉
+  </button>
+</div>
+
+{showMonthPicker && (
+  <div className="month-picker">
+
+    <div className="month-picker-header">
+      <button onClick={() => setPickerYear(prev => prev - 1)}>
+        〈
+      </button>
+
+      <span>{pickerYear}年</span>
+
+      <button onClick={() => setPickerYear(prev => prev + 1)}>
+        〉
+      </button>
+    </div>
+
+    <div className="month-picker-grid">
+      {Array.from({ length: 12 }, (_, index) => (
+        <button
+          key={index}
+          className={
+            year === pickerYear && month === index
+              ? "month-picker-selected"
+              : ""
+          }
+          onClick={() => {
+            changeMonth(pickerYear, index);
+            setShowMonthPicker(false);
+          }}
+        >
+          {index + 1}月
+        </button>
+      ))}
+    </div>
+
+    <button
+      className="month-picker-close"
+      onClick={() => setShowMonthPicker(false)}
+    >
+      閉じる
+    </button>
+
+  </div>
+)}
 
         {/* 曜日 */}
         <div className="calendar-week">
@@ -273,10 +367,11 @@ function Memory() {
                 ref={(el) => {
                   circleRefs.current[day - 1] = el;
                 }}
-                className={`
-                  memory-circle
-                  ${isSelected ? "selected-circle" : ""}
-                `}
+              className={`
+               memory-circle
+                ${isSelected ? "selected-circle" : ""}
+                ${hasMemory(day) ? "has-memory" : ""}
+              `}
                 onClick={() => selectDate(day)}
               >
                 {day}
