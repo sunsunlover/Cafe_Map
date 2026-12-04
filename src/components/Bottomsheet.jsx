@@ -1,7 +1,7 @@
+
 import { Sheet } from "react-modal-sheet";
 import { useState, useEffect } from "react";
 import "./BottomSheet.css";
-
 
 import { FiHeart } from "react-icons/fi";
 import { FaHeart } from "react-icons/fa";
@@ -19,8 +19,7 @@ function BottomSheet({
   const [saved, setSaved] = useState(false);
   const [visited, setVisited] = useState(false);
 
-  // カフェを選択したとき、
-  // お気に入り・行ったところの保存状態を確認
+  // カフェを選択したとき、保存状態を確認
   useEffect(() => {
     if (!selectedCafe) {
       setSaved(false);
@@ -28,7 +27,6 @@ function BottomSheet({
       return;
     }
 
-    // お気に入りを確認
     const savedCafes =
       JSON.parse(localStorage.getItem("savedCafes")) || [];
 
@@ -38,7 +36,6 @@ function BottomSheet({
 
     setSaved(alreadySaved);
 
-    // 行ったところを確認
     const visitedCafes =
       JSON.parse(localStorage.getItem("visitedCafes")) || [];
 
@@ -49,7 +46,6 @@ function BottomSheet({
     setVisited(alreadyVisited);
 
   }, [selectedCafe]);
-
 
   // ❤️ お気に入りボタン
   const handleSave = () => {
@@ -63,7 +59,6 @@ function BottomSheet({
     );
 
     if (alreadySaved) {
-      // 保存解除
       const newSavedCafes = savedCafes.filter(
         (cafe) => cafe.id !== selectedCafe.id
       );
@@ -76,7 +71,6 @@ function BottomSheet({
       setSaved(false);
 
     } else {
-      // 保存
       savedCafes.push(selectedCafe);
 
       localStorage.setItem(
@@ -87,7 +81,6 @@ function BottomSheet({
       setSaved(true);
     }
   };
-
 
   // 📍 行ったところボタン
   const handleVisited = () => {
@@ -101,7 +94,6 @@ function BottomSheet({
     );
 
     if (alreadyVisited) {
-      // 保存解除
       const newVisitedCafes = visitedCafes.filter(
         (cafe) => cafe.id !== selectedCafe.id
       );
@@ -114,7 +106,6 @@ function BottomSheet({
       setVisited(false);
 
     } else {
-      // 保存
       visitedCafes.push(selectedCafe);
 
       localStorage.setItem(
@@ -151,91 +142,129 @@ function BottomSheet({
           {selectedCafe ? (
             <div style={{ padding: "20px" }}>
 
-
-
-
-
-<div
-  className="cafe-image-list"
-  style={{
-    display: "flex",
-    gap: "10px",
-    overflowX: "auto",
-    overflowY: "hidden",
-    scrollSnapType: "x mandatory",
-    WebkitOverflowScrolling: "touch",
-    width: "100%",
-  }}
->
-  {images.map((image, index) => {
-    const imagePath = image.startsWith("/")
-      ? image
-      : `/${image}`;
-
-    return (
-     
-      <img className="cafe-image"
-        key={`${selectedCafe.id}-${index}`}
-        src={imagePath}
-        alt={`${selectedCafe.name}の写真${index + 1}`}
-        style={{
-          flex: "0 0 100%",
-          minWidth: 0,
-          height: "220px",
-          objectFit: "cover",
-          borderRadius: "10px",
-          scrollSnapAlign: "start",
-        }}
-      />
-    );
-  })}
-</div>
-
-
-
-
-
+              {/* 写真とスポット情報 */}
               <div
                 style={{
                   display: "flex",
-                  justifyContent: "space-between",
-                  alignItems: "center",
+                  gap: "15px",
+                  alignItems: "flex-start",
                 }}
               >
 
-                <h2>{selectedCafe.name}</h2>
-
-                {/* ❤️ お気に入り */}
-                <button
-                  onClick={handleSave}
+                {/* 左側：写真 */}
+                <div
+                  className="cafe-image-list"
                   style={{
-                    background: "none",
-                    border: "none",
-                    cursor: "pointer",
-                    fontSize: "28px",
-                    color: saved ? "red" : "gray",
+                    display: "flex",
+                    gap: "10px",
+                    overflowX: "auto",
+                    overflowY: "hidden",
+                    scrollSnapType: "x mandatory",
+                    WebkitOverflowScrolling: "touch",
+                    width: "42%",
+                    flex: "0 0 42%",
                   }}
                 >
-                  {saved ? <FaHeart /> : <FiHeart />}
-                </button>
+                  {images.map((image, index) => {
+                    const imagePath = image.startsWith("/")
+                      ? image
+                      : `/${image}`;
 
-                {/* 📍 行ったところ */}
-                <button
-                  onClick={handleVisited}
+                    return (
+                      <img
+                        className="cafe-image"
+                        key={`${selectedCafe.id}-${index}`}
+                        src={imagePath}
+                        alt={`${selectedCafe.name}の写真${index + 1}`}
+                        style={{
+                          flex: "0 0 100%",
+                          width: "100%",
+                          minWidth: 0,
+                          height: "220px",
+                          objectFit: "cover",
+                          borderRadius: "10px",
+                          scrollSnapAlign: "start",
+                        }}
+                      />
+                    );
+                  })}
+                </div>
+
+                {/* 右側：スポット情報 */}
+                <div
                   style={{
-                    background: "none",
-                    border: "none",
-                    cursor: "pointer",
-                    fontSize: "28px",
-                    color: visited ? "green" : "gray",
+                    flex: 1,
+                    minWidth: 0,
+                    display: "flex",
+                    flexDirection: "column",
+                    alignItems: "center",
                   }}
                 >
-                 {visited ? <ImCheckmark /> : <ImCheckmark2 />}
-                </button>
+
+                  {/* スポット名 */}
+                  <h2
+                    style={{
+                      margin: "0 0 12px",
+                      textAlign: "center",
+                    }}
+                  >
+                    {selectedCafe.name}
+                  </h2>
+
+                  {/* description */}
+                  <p
+                    style={{
+                      margin: "0 0 15px",
+                      width: "100%",
+                    }}
+                  >
+                    {selectedCafe.description}
+                  </p>
+
+                  {/* お気に入り・行ったところ */}
+                  <div
+                    style={{
+                      display: "flex",
+                      justifyContent: "center",
+                      alignItems: "center",
+                      gap: "20px",
+                      width: "100%",
+                    }}
+                  >
+
+                    {/* ❤️ お気に入り */}
+                    <button
+                      onClick={handleSave}
+                      style={{
+                        background: "none",
+                        border: "none",
+                        cursor: "pointer",
+                        fontSize: "28px",
+                        color: saved ? "red" : "gray",
+                      }}
+                    >
+                      {saved ? <FaHeart /> : <FiHeart />}
+                    </button>
+
+                    {/* 📍 行ったところ */}
+                    <button
+                      onClick={handleVisited}
+                      style={{
+                        background: "none",
+                        border: "none",
+                        cursor: "pointer",
+                        fontSize: "28px",
+                        color: visited ? "green" : "gray",
+                      }}
+                    >
+                      {visited ? <ImCheckmark /> : <ImCheckmark2 />}
+                    </button>
+
+                  </div>
+
+                </div>
 
               </div>
-
-              <p>{selectedCafe.description}</p>
 
             </div>
 
