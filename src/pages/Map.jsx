@@ -35,17 +35,30 @@ function MapClickHandler({ setSelectedCafe }) {
   return null;
 }
 
+// ズームレベルを取得
+function ZoomHandler({ setZoomLevel }) {
+  useMapEvents({
+    zoom(e) {
+      setZoomLevel(e.target.getZoom());
+    },
+  });
+
+  return null;
+}
+
 function Map() {
 
   const location = useLocation();
   const [sheetOpen, setSheetOpen] = useState(false);
   const [selectedCafe, setSelectedCafe] = useState(null);
   const [snapIndex, setSnapIndex] = useState(2);
+  const [zoomLevel, setZoomLevel] = useState(13);
 
   // ピンの表示・非表示
 const [showPins, setShowPins] = useState(true);
 
-  const createCafeIcon = (category, selected) => {
+
+const createCafeIcon = (category, selected, zoom) => {
   const iconMap = {
     coffee: FaCoffee,
     cafe: FaStore,
@@ -58,18 +71,39 @@ const [showPins, setShowPins] = useState(true);
 
   const Icon = iconMap[category] || FaStore;
 
+  // ズームに合わせて大きさを変更
+const size = Math.max(
+  22,
+  Math.min(46, 46 - Math.max(0, 13 - zoom) * 4)
+);
+
   return L.divIcon({
     html: renderToStaticMarkup(
-      <Icon
+      <div
         style={{
-          color: selected ? "red" : "black",
-          fontSize: "32px",
+          width: `${size}px`,
+          height: `${size}px`,
+          borderRadius: "50%",
+          backgroundColor: "white",
+          display: "flex",
+          justifyContent: "center",
+          alignItems: "center",
+          boxShadow: "0 2px 6px rgba(0,0,0,0.25)",
+          border: "1px solid #eeeeee",
+          boxSizing: "border-box",
         }}
-      />
+      >
+        <Icon
+          style={{
+            color: selected ? "red" : "black",
+            fontSize: `${size * 0.52}px`,
+          }}
+        />
+      </div>
     ),
     className: "",
-    iconSize: [40, 40],
-    iconAnchor: [20, 40],
+    iconSize: [size, size],
+    iconAnchor: [size / 2, size / 2],
   });
 };
 
@@ -3125,25 +3159,30 @@ const [showPins, setShowPins] = useState(true);
 
         <MapContainer
           center={[35.681236, 139.767125]}
-          zoom={13}
+          zoom={zoomLevel}
           style={{ height: "100vh", width: "100%" }}
         >
 
-          <MapClickHandler setSelectedCafe={setSelectedCafe} />  
+          <MapClickHandler setSelectedCafe={setSelectedCafe} /> 
+
+          <ZoomHandler setZoomLevel={setZoomLevel} /> 
 
           <TileLayer
             attribution="&copy; OpenStreetMap contributors"
             url="https://tile.openstreetmap.jp/{z}/{x}/{y}.png"
           />
 
+          
+
 {showPins && cafes.map((cafe) => (
   <Marker
     key={cafe.id}
     position={cafe.position}
-    icon={createCafeIcon(
-      cafe.category,
-      selectedCafe?.id === cafe.id
-    )}
+icon={createCafeIcon(
+  cafe.category,
+  selectedCafe?.id === cafe.id,
+  zoomLevel
+)}
     eventHandlers={{
       click: () => {
         setSelectedCafe(cafe);

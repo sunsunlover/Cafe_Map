@@ -304,3 +304,6 @@ button:active {
   position: relative;
   z-index: 10;
 }
+.leaflet-marker-icon {
+  transition: width 0.15s ease, height 0.15s ease;
+}
