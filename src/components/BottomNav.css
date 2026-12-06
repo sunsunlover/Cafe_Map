@@ -8,3 +8,13 @@
 
   background-color: white;
 }
+
+
+.bottom-nav button {
+  transition: transform 0.25s ease;
+  transform: scale(1);
+}
+
+.bottom-nav button.active {
+  transform: scale(1.3);
+}

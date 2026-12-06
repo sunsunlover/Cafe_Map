@@ -25,10 +25,11 @@ import { LuCroissant } from "react-icons/lu";
 
 import './cafehome.css';
 
-function MapClickHandler({ setSelectedCafe }) {
+function MapClickHandler({ setSelectedCafe, setSheetOpen }) {
   useMapEvents({
     click() {
       setSelectedCafe(null);
+      setSheetOpen(false);
     },
   });
 
@@ -73,8 +74,8 @@ const createCafeIcon = (category, selected, zoom) => {
 
   // ズームに合わせて大きさを変更
 const size = Math.max(
-  22,
-  Math.min(46, 46 - Math.max(0, 13 - zoom) * 4)
+  18,
+  Math.min(38, 38 - Math.max(0, 13 - zoom) * 3)
 );
 
   return L.divIcon({
@@ -3163,7 +3164,10 @@ const size = Math.max(
           style={{ height: "100vh", width: "100%" }}
         >
 
-          <MapClickHandler setSelectedCafe={setSelectedCafe} /> 
+          <MapClickHandler
+  setSelectedCafe={setSelectedCafe}
+  setSheetOpen={setSheetOpen}
+/>
 
           <ZoomHandler setZoomLevel={setZoomLevel} /> 
 

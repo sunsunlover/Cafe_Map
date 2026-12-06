@@ -1,5 +1,5 @@
-import { useNavigate } from "react-router-dom";
 
+import { useNavigate, useLocation } from "react-router-dom";
 import "./BottomNav.css";
 
 import {
@@ -10,39 +10,61 @@ import {
   FaUser
 } from "react-icons/fa";
 
-import {BsCalendar3} from "react-icons/bs";
+import { BsCalendar3 } from "react-icons/bs";
 
 function BottomNav() {
   const navigate = useNavigate();
+  const location = useLocation();
+
+  const currentPath = location.pathname.toLowerCase();
 
   return (
     <div className="bottom-nav">
 
-      <button onClick={() => navigate("/Map")}>
+      <button
+        className={currentPath === "/map" ? "active" : ""}
+        onClick={() => navigate("/Map")}
+      >
         <FaMapMarkedAlt size={28} />
       </button>
 
-      <button onClick={() => navigate("/List")}>
+      <button
+        className={currentPath === "/list" ? "active" : ""}
+        onClick={() => navigate("/List")}
+      >
         <FaHeart size={28} />
       </button>
 
-      <button onClick={() => navigate("/Search")}>
+      <button
+        className={currentPath === "/search" ? "active" : ""}
+        onClick={() => navigate("/Search")}
+      >
         <FaSearch size={28} />
       </button>
 
-      <button onClick={() => navigate("/Memory")}>
+      <button
+        className={currentPath === "/memory" ? "active" : ""}
+        onClick={() => navigate("/Memory")}
+      >
         <BsCalendar3 size={28} />
       </button>
 
-      <button onClick={() => navigate("/Help")}>
+      <button
+        className={currentPath === "/help" ? "active" : ""}
+        onClick={() => navigate("/Help")}
+      >
         <FaRegQuestionCircle size={28} />
       </button>
 
-      <button onClick={() => navigate("/Account")}>
+      <button
+        className={currentPath === "/account" ? "active" : ""}
+        onClick={() => navigate("/Account")}
+      >
         <FaUser size={28} />
       </button>
 
     </div>
   );
 }
+
 export default BottomNav;

@@ -127,7 +127,10 @@ function BottomSheet({
   return (
     <Sheet
       isOpen={open}
-      onClose={() => setOpen(false)}
+        onClose={() => {
+        setOpen(false);
+        setSelectedCafe(null);
+      }}
       snapPoints={[0, 0.12, 0.45, 0.8, 1]}
       initialSnap={2}
       snap={snapIndex}
