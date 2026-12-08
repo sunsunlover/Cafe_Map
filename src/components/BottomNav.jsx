@@ -21,12 +21,12 @@ function BottomNav() {
   return (
     <div className="bottom-nav">
 
-      <button
-        className={currentPath === "/map" ? "active" : ""}
-        onClick={() => navigate("/Map")}
-      >
-        <FaMapMarkedAlt size={28} />
-      </button>
+<button
+  className={currentPath === "/map" ? "active" : ""}
+  onClick={() => navigate("/Map", { state: null })}
+>
+  <FaMapMarkedAlt size={28} />
+</button>
 
       <button
         className={currentPath === "/list" ? "active" : ""}

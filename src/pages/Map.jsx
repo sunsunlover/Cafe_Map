@@ -3174,6 +3174,20 @@ const size = Math.max(
 
 ];
 
+const searchFilters = location.state?.searchFilters;
+
+const filteredCafes = cafes.filter((cafe) => {
+  const categoryMatch =
+    !searchFilters?.categories?.length ||
+    searchFilters.categories.includes(cafe.category);
+
+  const areaMatch =
+    !searchFilters?.areas?.length ||
+    searchFilters.areas.includes(cafe.area);
+
+  return categoryMatch && areaMatch;
+});
+
   useEffect(() => {
     const cafeId = location.state?.cafeId;
 
@@ -3212,7 +3226,7 @@ const size = Math.max(
 
           
 
-{showPins && cafes.map((cafe) => (
+{showPins && filteredCafes.map((cafe) => (
   <Marker
     key={cafe.id}
     position={cafe.position}
