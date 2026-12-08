@@ -392,49 +392,52 @@ return new Date(
 
         <div className="memory-bubble-content">
 
-          {/* 左側：写真 */}
-          <div className="memory-photo-section">
+{/* 左側：写真 */}
+<div className="memory-photo-section">
 
-            {/* 写真追加 */}
-            <label className="memory-photo-add">
-              ＋ 写真を追加
+  <div className="memory-photo-label">
+    今日の写真
+  </div>
 
-              <input
-                type="file"
-                accept="image/*"
-                multiple
-                onChange={(e) => {
-                  Array.from(e.target.files).forEach(addPhoto);
-                  e.target.value = "";
-                }}
-              />
-            </label>
+  <div className="memory-photo-slider">
 
-            {/* 写真一覧 */}
-            <div className="memory-photo-list">
-              {selectedMemory.photos.map((photo, index) => (
-                <div
-                  className="memory-photo-item"
-                  key={index}
-                >
-                  <img
-                    src={photo}
-                    alt={`${selectedDay}日の思い出`}
-                  />
+    {selectedMemory.photos.map((photo, index) => (
+      <div
+        className="memory-photo-item"
+        key={index}
+      >
+        <img
+          src={photo}
+          alt={`${selectedDay}日の思い出`}
+        />
 
-                  {/* 写真削除 */}
-                  <button
-                    className="memory-photo-delete"
-                    onClick={() => deletePhoto(index)}
-                  >
-                    ×
-                  </button>
-                </div>
-              ))}
-            </div>
+        {/* 写真削除 */}
+        <button
+          className="memory-photo-delete"
+          onClick={() => deletePhoto(index)}
+        >
+          ×
+        </button>
+      </div>
+    ))}
 
-          </div>
+    {/* 写真追加 */}
+    <label className="memory-photo-add">
+      ＋
+      <input
+        type="file"
+        accept="image/*"
+        multiple
+        onChange={(e) => {
+          Array.from(e.target.files).forEach(addPhoto);
+          e.target.value = "";
+        }}
+      />
+    </label>
 
+  </div>
+
+</div>
 
           {/* 右側：感想 */}
           <div className="memory-comment-section">

@@ -235,31 +235,34 @@
 .memory-photo-section {
   display: flex;
   flex-direction: column;
-  gap: 8px;
-
+  gap: 7px;
   min-width: 0;
+  height: 100%;
+  /* margin-top: 30px; を削除 */
 }
 
 /* 写真追加 */
 .memory-photo-add {
-  width: 95%;
-  height: 100%;
-  box-sizing: border-box;
+  flex: 0 0 48px;
+  width: 48px;
+  height: 48px;
+  min-height: 48px;
+
   display: flex;
   align-items: center;
   justify-content: center;
-  margin-top: 30px;
 
-  min-height: 40px;
+  align-self: center;
 
   border: 1px dashed #000000;
-  border-radius: 12px;
+  border-radius: 10px;
 
-  background: #ffffff;
-  color: #000000;
+  background: white;
+  color: black;
+  font-size: 22px;
 
-  font-size: 12px;
   cursor: pointer;
+  box-sizing: border-box;
 }
 
 /* input非表示 */
@@ -272,12 +275,23 @@
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 6px;
+
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
 }
 
-/* 写真 */
 .memory-photo-item {
   position: relative;
-  aspect-ratio: 1 / 1;
+
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+
+  aspect-ratio: auto;
+  scroll-snap-align: start;
 }
 
 .memory-photo-item img {
@@ -291,13 +305,13 @@
 /* 写真削除 */
 .memory-photo-delete {
   position: absolute;
-  top: 5px;
+  top: 3px;
   right: 5px;
 
   width: 28px;
-  height: 28px;
+  height: 35px;
   min-width: 28px;
-  min-height: 28px;
+  min-height: 35px;
   padding: 0;
 
   border: none;
@@ -331,18 +345,28 @@
   min-width: 0;
 }
 
-/* 感想タイトル */
 .memory-comment-label {
-  font-size: 13px;
+  font-size: 15px;
   font-weight: bold;
-  color: #000000;
+  color: #000;
+}
+
+/* 感想タイトル */
+.memory-photo-label {
+  width: 100%;
+  text-align: center;
+  font-size: 15px;
+  font-weight: bold;
+  color: #000;
+  flex-shrink: 0;
 }
 
 /* 感想入力 */
 .memory-comment {
   width: 100%;
-  flex: 1;
-  min-height: 120px;
+  height: 180px;
+  min-height: 180px;
+  flex: none;
 
   border: 1px solid #000000;
   border-radius: 12px;
@@ -474,4 +498,25 @@
   background-color: #ffe58a;
   border: 2px solid #e5bd45;
   color: #333;
+}
+
+.memory-photo-slider {
+  display: flex;
+  gap: 8px;
+
+  width: 100%;
+  flex: 1;
+  min-height: 0;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+
+  scrollbar-width: none;
+}
+
+.memory-photo-slider::-webkit-scrollbar {
+  display: none;
 }

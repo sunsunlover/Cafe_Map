@@ -1,0 +1,88 @@
+
+.search-container {
+  width: 100%;
+  min-height: 100vh;
+  height: auto;
+  padding: 20px 20px 140px;
+  box-sizing: border-box;
+  background: white;
+  overflow: visible;
+}
+
+/* タブ全体 */
+.search-tabs {
+  display: flex;
+  align-items: flex-end;
+  position: relative;
+}
+
+/* タブの下の横線 */
+.search-tabs::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  border-bottom: 4px solid black;
+  z-index: 0;
+}
+
+/* タブ共通 */
+.search-tab {
+  flex: 1;
+  height: 75px;
+  background: white;
+  border: 1px solid black;
+  border-bottom: none;
+  border-radius: 0;
+  font-size: 24px;
+  color: black;
+  cursor: pointer;
+  box-sizing: border-box;
+  transform: none;
+  box-shadow: none;
+}
+
+/* 選択中のタブ */
+.search-tab.active {
+  border: 4px solid black;
+  border-bottom: none;
+  border-radius: 0;
+  font-weight: bold;
+  height: 85px;
+  margin-bottom: 0;
+  position: relative;
+  z-index: 2;
+}
+
+/* ホバー・クリック時 */
+.search-tab:hover,
+.search-tab:active,
+.search-tab:focus {
+  transform: none;
+  box-shadow: none;
+}
+
+/* 画面部分 */
+.search-content {
+  min-height: 500px;
+  border: 4px solid black;
+  border-top: none;
+  background: white;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+.search-content h2 {
+  font-size: 22px;
+  color: black;
+}
+
+/* ページ全体のスクロール */
+html,
+body,
+#root {
+  min-height: 100%;
+  overflow-y: auto;
+}
