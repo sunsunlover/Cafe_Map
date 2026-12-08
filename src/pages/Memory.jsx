@@ -1,6 +1,8 @@
 import { useState, useEffect, useRef } from "react";
 import "./Memory.css";
 
+import { BsXCircle } from "react-icons/bs";
+
 function Memory() {
   const [currentDate, setCurrentDate] = useState(new Date());
   const [selectedDate, setSelectedDate] = useState(new Date());
@@ -416,7 +418,7 @@ return new Date(
           className="memory-photo-delete"
           onClick={() => deletePhoto(index)}
         >
-          ×
+           <BsXCircle />
         </button>
       </div>
     ))}

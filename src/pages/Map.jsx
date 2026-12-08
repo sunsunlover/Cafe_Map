@@ -8,19 +8,18 @@ import L from "leaflet";
 import { renderToStaticMarkup } from "react-dom/server";
 
 import {
-  FaCoffee,
-  FaStore,
-  FaFire,
-  FaLandmark,
+  FaCoffee
 } from "react-icons/fa";
 
-import {
-  FaCookie
-} from "react-icons/fa6";
-
-import{ BsForkKnife} from "react-icons/bs";
+import{ BsForkKnife, BsTree} from "react-icons/bs";
 
 import { LuCroissant } from "react-icons/lu";
+
+import { PiBank, PiMountainsFill, PiCoffeeBold } from "react-icons/pi";
+
+import { SlCup } from "react-icons/sl";
+
+import { GoCloud } from "react-icons/go";
 
 
 import './cafehome.css';
@@ -61,16 +60,17 @@ const [showPins, setShowPins] = useState(true);
 
 const createCafeIcon = (category, selected, zoom) => {
   const iconMap = {
-    coffee: FaCoffee,
-    cafe: FaStore,
-    kissa: FaCookie,
+    coffee: PiCoffeeBold,
+    cafe: FaCoffee,
+    kissa: SlCup,
     bakery: LuCroissant,
-    roastery: FaFire,
-    attraction: FaLandmark,
+    nature: BsTree,
+    museum: PiBank,
     restaurant: BsForkKnife,
+    nightview: PiMountainsFill,
   };
 
-  const Icon = iconMap[category] || FaStore;
+  const Icon = iconMap[category] || GoCloud; //カテゴリ―にないもの用のアイコン//
 
   // ズームに合わせて大きさを変更
 const size = Math.max(
@@ -109,7 +109,39 @@ const size = Math.max(
 };
 
   const cafes = [
-    
+  ///ここから自然、博物館、夜景（仮）　エラー起きちゃうからとりあえずおいた
+  {
+    id: 20001,
+    name: "新宿御苑",
+    category: "nature",
+    area: "新宿区",
+    position: [35.686937, 139.709006],
+    images:  ["/images/homerogo.png",],
+    description: "自然",
+  },
+
+  {
+    id: 20002,
+    name: "東京国立博物館",
+    category: "museum",
+    area: "台東区",
+    position: [35.718944, 139.776489],
+    images:  ["/images/homerogo.png",],
+    description: "博物館",
+  },
+
+  {
+    id: 20003,
+    name: "東京スカイツリー",
+    category: "nightview",
+    area: "墨田区",
+    position: [35.710082, 139.810754],
+    images:  ["/images/homerogo.png",],
+    description: "夜景",
+  },
+
+  
+  ///ここまで自然、博物館、夜景（仮）
 
   ///ここから足立区  
 
@@ -302,7 +334,7 @@ const size = Math.max(
   {
     id: 62,
     name: "SINGLE O RYOGOKU ROASTWORKS/CAFE",
-    category: "roastery",
+    category: "cafe",
     area: "墨田区",
     position: [35.69798603318385, 139.8032566070799],
     images:  ["/images/homerogo.png",],
@@ -347,7 +379,7 @@ const size = Math.max(
   {
     id: 67,
     name: "Leaves Coffee Roasters",
-    category: "roastery",
+    category: "cafe",
     area: "墨田区",
     position: [35.702708355664285, 139.7978320352652],
     images:  ["/images/homerogo.png",],
@@ -522,7 +554,7 @@ const size = Math.max(
   {
     id: 252,
     name: "Granary’s Coffee",
-    category: "roastery",
+    category: "cafe",
     area: "北区",
     position: [35.75692888501654, 139.73930380891574],
     images:  ["/images/homerogo.png",],
@@ -2315,7 +2347,7 @@ const size = Math.max(
   },{
     id: 1152,
     name: "Sta.神田",
-    category: "resutaurant",
+    category: "restaurant",
     area: "千代田区",
     position: [35.69724711602648, 139.7700194484066],
     image: "/images/homerogo.png",
@@ -2685,7 +2717,7 @@ const size = Math.max(
   },{
     id: 1218,
     name: "Pizza Tane",
-    category: "restauraant",
+    category: "restaurant",
     area: "中央区",
     position: [35.68642056788848, 139.77992325592862],
     image: "/images/homerogo.png",
@@ -3137,6 +3169,8 @@ const size = Math.max(
     description: "カフェ・喫茶",
   },
     ///ここまで港区
+
+
 
 ];
 

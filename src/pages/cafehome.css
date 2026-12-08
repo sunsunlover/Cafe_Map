@@ -261,7 +261,7 @@ button:active {
 /* 保存リストのカテゴリー配置 */
 .category-grid {
   display: grid;
-  grid-template-columns: repeat(3, 90px);
+  grid-template-columns: repeat(3, 110px);
   gap: 0px;
 
   justify-content: center;
@@ -270,7 +270,7 @@ button:active {
 
 /* list.jsxのボタン */
 .category-grid button {
-  width: 80px;
+  width: 90px;
   aspect-ratio: 1 / 1;
 
   display: flex;
@@ -285,7 +285,8 @@ button:active {
   background-color: white;
   color: black;
 
-  font-size: 12px;
+  font-size: 10px;
+  white-space: nowrap;/*文字を一行に収める*/
   cursor: pointer;
 }
 

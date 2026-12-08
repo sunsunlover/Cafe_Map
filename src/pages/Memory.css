@@ -305,32 +305,20 @@
 /* 写真削除 */
 .memory-photo-delete {
   position: absolute;
-  top: 3px;
+  top: 5px;
   right: 5px;
-
-  width: 28px;
-  height: 35px;
-  min-width: 28px;
-  min-height: 35px;
-  padding: 0;
-
+  background: white;
+  color: black;
   border: none;
   border-radius: 50%;
-
-  background: rgba(255, 255, 255, 0.9);
-  color: #333;
-
-  font-size: 18px;
-
+  width: 28px;
+  height: 28px;
   display: flex;
   align-items: center;
   justify-content: center;
-
-  box-sizing: border-box;
-  flex-shrink: 0;
-  aspect-ratio: 1 / 1;
-
+  font-size: 20px;
   cursor: pointer;
+  padding: 0;
 }
 
 /* =========================
