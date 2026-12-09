@@ -87,7 +87,7 @@ function Search() {
           <div className="search-form">
 
             <h2>カテゴリー</h2>
-            <p>気になるカテゴリーを選択してね</p>
+            <p></p>
 
             <div className="category-check-list">
               {categories.map((category) => (
@@ -103,7 +103,8 @@ function Search() {
             </div>
 
             <h2>地区</h2>
-            <p>行きたい地区を選択してね</p>
+            <p></p>
+
 
             <div className="area-check-list">
               {areas.map((area) => (

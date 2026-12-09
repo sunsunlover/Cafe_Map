@@ -89,7 +89,7 @@ body,
 
 
 .search-form {
-  padding: 15px;
+  padding: 5px 15px 15px;
 }
 
 .search-form h2 {
@@ -117,16 +117,22 @@ body,
 }
 
 .search-check-item {
-  display: flex;
+  display: grid;
+  grid-template-columns: 20px 1fr;
   align-items: center;
   gap: 7px;
+  width: 120px;
+  margin: 0 auto;
   font-size: 14px;
+  color: #222222;
+  font-weight: 500;
   cursor: pointer;
 }
 
 .search-check-item input {
   width: 17px;
   height: 17px;
+  margin: 0;
   accent-color: #e58b83;
   cursor: pointer;
 }
