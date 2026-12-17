@@ -32,8 +32,8 @@ function VisitedList() {
         博物館
       </button>
 
-      <button onClick={() => navigate("/visited/nightview")}>
-        夜景
+      <button onClick={() => navigate("/visited/view")}>
+        展望
       </button>
 
     </div>

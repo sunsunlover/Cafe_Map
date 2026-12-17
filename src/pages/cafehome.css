@@ -308,3 +308,50 @@ button:active {
 .leaflet-marker-icon {
   transition: width 0.15s ease, height 0.15s ease;
 }
+
+.suggest-result-panel {
+  position: fixed;
+  top: 80px;
+  left: 12px;
+  right: 12px;
+  z-index: 1100;
+  max-height: 35vh;
+  overflow-y: auto;
+  background: white;
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.2);
+}
+
+.suggest-result-panel h3 {
+  margin: 0 0 5px;
+  font-size: 18px;
+}
+
+.suggest-result-panel p {
+  font-size: 13px;
+  margin: 5px 0 12px;
+}
+
+.suggest-result-item {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 3px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.suggest-result-item span {
+  flex: 1;
+  font-size: 14px;
+}
+
+.suggest-result-item small {
+  color: #777;
+}
+
+.suggest-selected-count {
+  text-align: right;
+  font-weight: bold;
+}
