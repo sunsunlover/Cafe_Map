@@ -8,10 +8,6 @@ function VisitedList() {
     <div className="list-container">
       <h1>行ったところ</h1>
 
-      <button onClick={() => navigate("/visited/coffee")}>
-        Coffee
-      </button>
-
       <button onClick={() => navigate("/visited/cafe")}>
         Cafe
       </button>
@@ -21,16 +17,25 @@ function VisitedList() {
       </button>
 
       <button onClick={() => navigate("/visited/bakery")}>
-        Bakery
+        ベーカリー
       </button>
 
       <button onClick={() => navigate("/visited/restaurant")}>
-        Restaurant
+        レストラン
       </button>
       
-      <button onClick={() => navigate("/visited/roastery")}>
-        Roastery
+      <button onClick={() => navigate("/visited/nature")}>
+        自然
       </button>
+
+      <button onClick={() => navigate("/visited/museum")}>
+        博物館
+      </button>
+
+      <button onClick={() => navigate("/visited/nightview")}>
+        夜景
+      </button>
+
     </div>
   );
 }
