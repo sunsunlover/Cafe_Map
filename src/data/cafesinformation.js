@@ -23,17 +23,17 @@ export const cafes = [
   {
     id: 20003,
     name: "東京スカイツリー",
-    category: "view",
+    category: "nightview",
     area: "墨田区",
     position: [35.710082, 139.810754],
     images:  ["/images/homerogo.png",],
-    description: "展望",
+    description: "夜景",
   },
 
-  
+ 
   ///ここまで自然、博物館、夜景（仮）
 
-  ///ここから足立区  
+  ///ここから足立区 
 
   {
     id: 1,
@@ -70,7 +70,7 @@ export const cafes = [
     position: [35.74153470192527535,139.7986937417006],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
 
   {
     id: 5,
@@ -80,7 +80,7 @@ export const cafes = [
     position: [35.764752566817386, 139.80521162178653],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
+  }, 
   {
     id: 6,
     name: "Ogiso cafe",
@@ -89,7 +89,7 @@ export const cafes = [
     position: [35.76808156956642, 139.77293785081744],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶店",
-  }, 
+  },
   {
     id: 7,
     name: "パンいつぞ",
@@ -98,7 +98,7 @@ export const cafes = [
     position: [35.78122377652729, 139.7737212319573],
     images:  ["/images/homerogo.png",],
     description: "ベーカリー",
-  },    
+  },   
   {
     id: 8,
     name: "カフェ・サンクチュアリ",
@@ -107,7 +107,7 @@ export const cafes = [
     position: [35.781699506722006, 139.78897276345475],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },    
+  },   
   {
     id: 9,
     name: "縁側カフェ（昭和の家）",
@@ -116,8 +116,8 @@ export const cafes = [
     position: [35.800175720686006, 139.7982984623274],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
-  
+  }, 
+ 
   ///ここまで足立区
 
   ///ここから墨田区
@@ -342,7 +342,7 @@ export const cafes = [
     position: [35.65363949467704, 139.79331238716418],
     images:  ["/images/homerogo.png",],
     description: "コーヒーショップ・喫茶店",
-  },                        
+  },                       
   {
     id: 105,
     name: "soko station 146",
@@ -360,8 +360,8 @@ export const cafes = [
     position: [35.6275556840388, 139.77253749420356],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
-  
+  }, 
+ 
     ///ここまで江東区
 
     ///ここから葛飾区
@@ -374,7 +374,7 @@ export const cafes = [
     position: [35.76364206526425, 139.83966633006796],
     images:  ["/images/homerogo.png",],
     description: "コーヒーショップ・喫茶店",
-  },  
+  }, 
   {
     id: 151,
     name: "カフェ こぼれび",
@@ -383,7 +383,7 @@ export const cafes = [
     position: [35.764815980847885, 139.84875656815976],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
+  }, 
   {
     id: 152,
     name: "GURA",
@@ -392,7 +392,7 @@ export const cafes = [
     position: [35.76841951710792, 139.86806283913657],
     images:  ["/images/homerogo.png",],
     description: "レストラン",
-  },  
+  }, 
   {
     id: 153,
     name: "アオトコーヒー",
@@ -401,7 +401,7 @@ export const cafes = [
     position: [35.75323398879645, 139.8513672636453],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
+  }, 
 
     ///ここまで葛飾区
 
@@ -415,12 +415,12 @@ export const cafes = [
     position: [35.74341182588929, 139.8900643582228],
     images:  ["/images/homerogo.png",],
     description: "コーヒーショップ・喫茶店",
-  },  
+  }, 
 
-    ///ここまで江戸川区 
+    ///ここまで江戸川区
 
 
-    ///ここから北区  
+    ///ここから北区 
 
 
   {
@@ -431,7 +431,7 @@ export const cafes = [
     position: [35.76279104278823, 139.72024361161914],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
   {
     id: 251,
     name: "New Again Espresso",
@@ -440,7 +440,7 @@ export const cafes = [
     position: [35.76130080626927, 139.7179159564252],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },   
+  },  
   {
     id: 252,
     name: "Granary’s Coffee",
@@ -449,7 +449,7 @@ export const cafes = [
     position: [35.75692888501654, 139.73930380891574],
     images:  ["/images/homerogo.png",],
     description: "コーヒー焙煎所",
-  }, 
+  },
   {
     id: 253,
     name: "ココフル",
@@ -458,7 +458,7 @@ export const cafes = [
     position: [35.74348675647755, 139.7461624440663],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
 
     ///ここまで北区
 
@@ -472,7 +472,7 @@ export const cafes = [
     position: [35.74130272298908, 139.65593270223067],
     images:  ["/images/homerogo.png",],
     description: "洋菓子店",
-  }, 
+  },
 
     ///ここまで練馬区
 
@@ -486,7 +486,7 @@ export const cafes = [
     position: [35.73309551964873, 139.70384877758937],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
   {
     id: 351,
     name: "gelato pique cafe creperie ルミネ池袋店",
@@ -495,7 +495,7 @@ export const cafes = [
     position: [35.72898572937235, 139.7092540657096],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
   {
     id: 352,
     name: "lili",
@@ -504,7 +504,7 @@ export const cafes = [
     position: [35.726421881324754, 139.71217393205464],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
   {
     id: 353,
     name: "vitto.",
@@ -513,7 +513,7 @@ export const cafes = [
     position: [35.72647366246738, 139.71807050978902],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
   {
     id: 354,
     name: "iZ COFFEE ROASTER",
@@ -522,7 +522,7 @@ export const cafes = [
     position: [35.73071466039908, 139.72448267822594],
     images:  ["/images/homerogo.png",],
     description: "コーヒーショップ・喫茶店",
-  }, 
+  },
   {
     id: 355,
     name: "signe",
@@ -531,7 +531,7 @@ export const cafes = [
     position: [35.738739375960385, 139.7461561743596],
     images:  ["/images/homerogo.png",],
     description: "コーヒーショップ・喫茶店",
-  }, 
+  },
   {
     id: 356,
     name: "Moi mimi",
@@ -540,7 +540,7 @@ export const cafes = [
     position: [35.73832791703761, 139.74853304676745],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
 
   ///ここまで豊島区
 
@@ -554,7 +554,7 @@ export const cafes = [
     position: [35.72760931462276, 139.7456837592029],
     images:  ["/images/homerogo.png",],
     description: "コーヒーショップ・喫茶店",
-  }, 
+  },
   {
     id: 401,
     name: "駒込カフェ",
@@ -563,7 +563,7 @@ export const cafes = [
     position: [35.726319229314704, 139.75566264967583],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
   {
     id: 402,
     name: "CIBI TOKYO",
@@ -572,7 +572,7 @@ export const cafes = [
     position: [35.72517941179584, 139.764126387828],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
   {
     id: 403,
     name: "HANARE COFFEE STUDIO",
@@ -581,7 +581,7 @@ export const cafes = [
     position: [35.719799836038796, 139.76287450490508],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
   {
     id: 404,
     name: "COFFEE STAIN - 根津 -",
@@ -590,7 +590,7 @@ export const cafes = [
     position: [35.71777353487007, 139.764772038255],
     images:  ["/images/homerogo.png",],
     description: "コーヒーショップ・喫茶店",
-  }, 
+  },
   {
     id: 405,
     name: "MATCHA&ESPRESSO MIYANO-YU",
@@ -599,7 +599,7 @@ export const cafes = [
     position: [35.71832802647161, 139.76522740551766],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
   {
     id: 406,
     name: "trevo COFFEE&MEALS",
@@ -608,7 +608,7 @@ export const cafes = [
     position: [35.70450973685989, 139.75626423763444],
     images:  ["/images/homerogo.png",],
     description: "ブランチ・レストラン",
-  }, 
+  },
 
 
   ///ここまで文京区
@@ -623,7 +623,7 @@ export const cafes = [
     position: [35.74682465095454, 139.7164077598854],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
 
   ///ここまで板橋区
 
@@ -637,7 +637,7 @@ export const cafes = [
     position: [35.717486592845425, 139.58859416728404],
     images:  ["/images/homerogo.png",],
     description: "コーヒースタンド",
-  },   
+  },  
   {
     id: 501,
     name: "MELTIM TOKYO",
@@ -646,7 +646,7 @@ export const cafes = [
     position: [35.70125274161524, 139.64752677631108],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
   {
     id: 502,
     name: "NEYO KOENJI park side studio and coffee",
@@ -655,7 +655,7 @@ export const cafes = [
     position: [35.70380326017269, 139.6519156252309],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
   {
     id: 503,
     name: "RAD BROS CAFE",
@@ -664,7 +664,7 @@ export const cafes = [
     position: [35.705682454145276, 139.6553533118214],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },       
+  },      
   {
     id: 504,
     name: "Margaret house（マーガレット ハウス）",
@@ -673,7 +673,7 @@ export const cafes = [
     position: [35.707988554917776, 139.64980293420103],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },   
+  },  
   {
     id: 505,
     name: "dirty spoon",
@@ -683,10 +683,10 @@ export const cafes = [
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
   },
-  
+ 
     ///ここまで杉並区
 
-    ///ここから中野区  
+    ///ここから中野区 
 
   {
     id: 550,
@@ -696,7 +696,7 @@ export const cafes = [
     position: [35.70937296936628, 139.65137504807714],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },   
+  },  
   {
     id: 551,
     name: "algorithm (アルゴリズム)",
@@ -705,7 +705,7 @@ export const cafes = [
     position: [35.71445287607182, 139.6661341860655],
     images:  ["/images/homerogo.png",],
     description: "ベーカリー",
-  },   
+  },  
   {
     id: 552,
     name: "Butter Coffee Stand",
@@ -714,7 +714,7 @@ export const cafes = [
     position: [35.7100803100654, 139.6646696923199],
     images:  ["/images/homerogo.png",],
     description: "コーヒーショップ・喫茶店",
-  }, 
+  },
   {
     id: 553,
     name: "純喫茶ジンガロ",
@@ -732,7 +732,7 @@ export const cafes = [
     position: [35.7091716609905, 139.66653401982134],
     images:  ["/images/homerogo.png",],
     description: "コーヒーショップ・喫茶店",
-  },   
+  },  
   {
     id: 555,
     name: "cafe nom.",
@@ -741,11 +741,11 @@ export const cafes = [
     position: [35.7028874637743, 139.68545421859898],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
 
     ///ここまで中野区
 
-    ///ここから世田谷区  
+    ///ここから世田谷区 
   {
     id: 600,
     name: "HEIM Coffee（ハイム）",
@@ -754,7 +754,7 @@ export const cafes = [
     position: [35.66654233159445, 139.64181313299053],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
   {
     id: 601,
     name: "愛騒",
@@ -763,7 +763,7 @@ export const cafes = [
     position: [35.65691684548391, 139.64512238873408],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
   {
     id: 602,
     name: "coen cafe&bar 月日",
@@ -781,7 +781,7 @@ export const cafes = [
     position: [35.66296047701528, 139.66636860236343],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
+  }, 
   {
     id: 604,
     name: "サンデーブランチ 下北沢店",
@@ -790,7 +790,7 @@ export const cafes = [
     position: [35.66298464254926, 139.66679412768335],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
+  }, 
   {
     id: 605,
     name: "OGAWA COFFEE LABORATORY 下北沢",
@@ -799,7 +799,7 @@ export const cafes = [
     position: [35.66333812176572, 139.66986417970637],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
   {
     id: 606,
     name: "KISSA RAY",
@@ -808,7 +808,7 @@ export const cafes = [
     position: [35.66398785836966, 139.6697543529446],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
   {
     id: 607,
     name: "レコードカフェレココ下北沢",
@@ -826,7 +826,7 @@ export const cafes = [
     position: [35.660140959098285, 139.66500556923063],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  }, 
+  },
   {
     id: 609,
     name: "TOGO SHIMOKITAZAWA",
@@ -835,7 +835,7 @@ export const cafes = [
     position: [35.65937725487706, 139.66446325814792],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },    
+  },   
   {
     id: 610,
     name: "珈琲おーるど",
@@ -862,7 +862,7 @@ export const cafes = [
     position: [35.65331208167317, 139.67208961556727],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
+  }, 
   {
     id: 613,
     name: "nukumuku breadstore 三軒茶屋本店",
@@ -871,7 +871,7 @@ export const cafes = [
     position: [35.64968162109682, 139.6676220708273],
     images:  ["/images/homerogo.png",],
     description: "ベーカリー",
-  },  
+  }, 
   {
     id: 614,
     name: "GUUUTARA COFFEE(ぐうたらこーひー)",
@@ -916,7 +916,7 @@ export const cafes = [
     position: [35.64320501682607, 139.66983385199086],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
+  }, 
   {
     id: 619,
     name: "MOON FACTORY COFFEE",
@@ -988,7 +988,7 @@ export const cafes = [
     position: [35.64274706161752, 139.64757784242903],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },      
+  },     
 
   {
     id: 627,
@@ -1007,7 +1007,7 @@ export const cafes = [
     position: [35.652672694010725, 139.637940884753],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
+  }, 
   {
     id: 629,
     name: "OGAWA COFFEE LABORATORY 桜新町",
@@ -1016,7 +1016,7 @@ export const cafes = [
     position: [35.632921149406606, 139.64580087050314],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
+  }, 
   {
     id: 630,
     name: "YELLOW KOMAZAWA KOEN",
@@ -1025,7 +1025,7 @@ export const cafes = [
     position: [35.6250189844479, 139.65558315141325],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
+  }, 
   {
     id: 631,
     name: "Relief coffee stand",
@@ -1034,16 +1034,16 @@ export const cafes = [
     position: [35.59975042237825, 139.66976503392104],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
+  }, 
   {
     id: 632,
-    name: "PÂTISSERIE ASAKO IWAYANAGI",
+    name: "PÂTISSERIE ASAKO IWAYANAGI",
     category: "cafe",
     area: "世田谷区",
     position: [35.60804978302706, 139.6501478044779],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
+  }, 
   {
     id: 633,
     name: "VENUTS 用賀店",
@@ -1052,7 +1052,7 @@ export const cafes = [
     position: [35.628430776694195, 139.63603462247212],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
+  }, 
   {
     id: 634,
     name: "チチカフェ",
@@ -1061,7 +1061,7 @@ export const cafes = [
     position: [35.608325759489425, 139.63051827235782],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
+  }, 
   {
     id: 635,
     name: "Soul Tree",
@@ -1070,7 +1070,7 @@ export const cafes = [
     position: [35.6181816971721, 139.61801783693284],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
+  }, 
   {
     id: 636,
     name: "cafe imagine",
@@ -1082,8 +1082,8 @@ export const cafes = [
   },
 
     ///ここまで世田谷区
-    
-    ///ここから目黒区   
+   
+    ///ここから目黒区  
 
 {
     id: 650,
@@ -1744,6 +1744,296 @@ export const cafes = [
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
 },
+{
+    id: 812,
+    name: "omotenashamoji",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.71156807587331, 139.71039605705283],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 813,
+    name: "CaD カド",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.72329591608903, 139.70240742382637],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 814,
+    name: "Alternative Coffee Works",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.706354390093864, 139.6941728386189],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 815,
+    name: "LAMBERT",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.70449674855984, 139.69729168792256],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 816,
+    name: "TheCookie594",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.70118942879298, 139.69977819581848],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 817,
+    name: "MoveMove",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.70147144636974, 139.70206792179255],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 818,
+    name: "kaffe daisy",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.70142116791966, 139.7029609126237],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 819,
+    name: "アックジョン(압구정) APGUJEONG cafe&bar",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.70041964944781, 139.70303049054988],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 820,
+    name: "CAFE SECRET WINDOW",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.7015131168306, 139.70439101484786],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 821,
+    name: "HOTEL CEN",
+    category: "restaurant",
+    area: "新宿区",
+    position: [35.69946439390127, 139.70136978666483],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},{
+    id: 822,
+    name: "MOO:D 카페 무디 ムディ",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.700183349356784, 139.70426129126258],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 823,
+    name: "BAM BI COFFEE",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.699773710365555, 139.7040414129328],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 824,
+    name: "111churros",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.699199135268515, 139.70410692474525],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 825,
+    name: "cafe guum",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.698339053603405, 139.70261905169312],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 826,
+    name: "Cafe & Bar Hasira",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.69991416819194, 139.70764286685488],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 827,
+    name: "ICE MOUNTAIN & Guesthouse",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.69918565898574, 139.7103633941531],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 828,
+    name: "roof top bar & terrace G",
+    category: "restaurant",
+    area: "新宿区",
+    position: [35.69665390247182, 139.70550594325263],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},{
+    id: 829,
+    name: "喫茶 自家焙煎珈琲 凡 新宿",
+    category: "喫茶",
+    area: "新宿区",
+    position: [35.6926891456169, 139.70069884282273],
+    images:  ["/images/homerogo.png",],
+    description: "喫茶店",
+},{
+    id: 830,
+    name: "Pacific BAKE HOUSE",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.69125622716977, 139.70110847697555],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 831,
+    name: "珈琲タイムス",
+    category: "喫茶",
+    area: "新宿区",
+    position: [35.69021162134353, 139.7024520899511],
+    images:  ["/images/homerogo.png",],
+    description: "喫茶店",
+},{
+    id: 832,
+    name: "花のある棲家",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.6915413905925, 139.70588530077364],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 833,
+    name: "POSS COFFEE",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.690069445387024, 139.70787047620615],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 834,
+    name: "PARKER",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.68936239198954, 139.70679567739177],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 835,
+    name: "cafe dalcomhada",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.692647022378004, 139.71270606871462],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 836,
+    name: "Coffee House eLu ［コーヒーハウスエル］",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.690158608184475, 139.7104808491689],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 837,
+    name: "SOLEW",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.68897409828386, 139.70968843606207],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 838,
+    name: "Cois Espresso Club 本店",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.688344998477525, 139.71057143856007],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 839,
+    name: "W Studio 新宿御苑駅前",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.68813110341315, 139.71090191902715],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 840,
+    name: "GRIN",
+    category: "restaurant",
+    area: "新宿区",
+    position: [35.68817621783546, 139.71014131859454],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},{
+    id: 841,
+    name: "ajura翹璹欏 新宿御苑",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.689892973552574, 139.71453210315792],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 842,
+    name: "Heavenly Grey Coffee ヘブンリーグレーコーヒー",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.68949430636604, 139.7147168633696],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 843,
+    name: "AfterAllCoffee アフターオールコーヒー",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.695309861205175, 139.6976746611405],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 844,
+    name: "星空の中へ",
+    category: "restaurant",
+    area: "新宿区",
+    position: [35.693045522787926, 139.69532530279022],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},{
+    id: 845,
+    name: "天空MURA（石原グループ）",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.69331331410091, 139.6886874344654],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 846,
+    name: "BAM BI COFFEE バムビコーヒー西新宿店",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.68887708405258, 139.68788179355028],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 847,
+    name: "シーシャカフェema./hookah lounge エマ新宿店",
+    category: "cafe",
+    area: "新宿区",
+    position: [35.688947060408786, 139.6971460989398],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
     ///ここまで新宿区
 
     ///ここから渋谷区
@@ -1753,6 +2043,791 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.65924368186307, 139.7020891390485],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 901,
+    name: "GINGER GRASS modern thai vietnamese",
+    category: "restaurant",
+    area: "渋谷区",
+    position: [35.68634596385964, 139.70052798066058],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},
+{
+    id: 902,
+    name: "FarmMart & Friends",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.683583896822064, 139.6960159109685],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 903,
+    name: "DIMLIGHT ESPRESSO Coffee Roasters",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.682421922151605, 139.69970285203925],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 904,
+    name: "SAM woodfired",
+    category: "",
+    area: "渋谷区",
+    position: [35.679281256410086, 139.69067308060735],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 905,
+    name: "Cyōdo",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.68091475921229, 139.67665834032908],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 906,
+    name: "LEGAL COFFEE",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.6747793503819, 139.67951039637143],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 907,
+    name: "ナドヤノカッテ",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.67093297683273, 139.68073486969888],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 908,
+    name: "higher",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.66851512343672, 139.6797999338759],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 909,
+    name: "Acid Coffee Tokyo",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.66836356899519, 139.6799777397462],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 910,
+    name: "No.",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.66903783454783, 139.6807040968278],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 911,
+    name: "dish-tokyogastronomycafe",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.66938705177967, 139.68104713487142],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 912,
+    name: "小楽園 TEA SALON&BOUTIQUE",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.67008800805669, 139.68475027784794],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 913,
+    name: "Vacant/Centre",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.670656110436255, 139.68615095307683],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 914,
+    name: "almond hostel & cafe",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.670012843903535, 139.6875429068228],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 915,
+    name: "カフェ バルネ",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.66947301726715, 139.68903173806274],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 916,
+    name: "Sanva",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.66895283297238, 139.68955036848473],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 917,
+    name: "nephew",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.669020684627, 139.69010470312944],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 918,
+    name: "WR.Yoyogi Park",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.66674456561806, 139.691551185431],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 919,
+    name: "L’OMBELICO／TRUNK(HOTEL) YOYOGI PARK",
+    category: "restaurant",
+    area: "渋谷区",
+    position: [35.66680871494566, 139.69235283681584],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},
+{
+    id: 920,
+    name: "FUGLEN TOKYO",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.6666380579876, 139.69237924695224],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 921,
+    name: "YUSUAL",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.66627465287823, 139.691814085966],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 922,
+    name: "かかん 富ヶ谷店",
+    category: "restaurant",
+    area: "渋谷区",
+    position: [35.66642714055178, 139.69239718929106],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},
+{
+    id: 923,
+    name: "Beasty Coffee [ cafe laboratory ]",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.666078590723465, 139.69195687757968],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 924,
+    name: "PORT tomigaya",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.66256372812202, 139.68733245881887],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 925,
+    name: "Lilium&Coffee",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.65935395287086, 139.6941034032214],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 926,
+    name: "tar（タァ）渋谷店",
+    category: "retaurant",
+    area: "渋谷区",
+    position: [35.65773110841789, 139.69492462519506],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},
+{
+    id: 927,
+    name: "カフェレガート",
+    category: "retaurant",
+    area: "渋谷区",
+    position: [35.65749183659346, 139.69556951158177],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},
+{
+    id: 928,
+    name: "BLOODY ANGLE DOUGEN TONG",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.658189948286335, 139.6961736408657],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 929,
+    name: "Polysection 渋谷シーシャ喫茶｜Hookah cafe lounge",
+    category: "kissa",
+    area: "渋谷区",
+    position: [35.65898101247608, 139.6974183844912],
+    images:  ["/images/homerogo.png",],
+    description: "喫茶店",
+},
+{
+    id: 930,
+    name: "トウキョウ サロナード カフェ ダブ",
+    category: "kissa",
+    area: "渋谷区",
+    position: [35.657573112523565, 139.69876843731743],
+    images:  ["/images/homerogo.png",],
+    description: "喫茶店",
+},
+{
+    id: 931,
+    name: "Shibrewya（しぶるや）",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.65988820863422, 139.697193477967],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 932,
+    name: "YGYG 渋谷道玄坂通店",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.65988177108338, 139.69734717797735],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 933,
+    name: "＃802 CAFE&DINER 渋谷店",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.660254723101275, 139.69818128181853],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 934,
+    name: "yoL",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.66063523030003, 139.69818128181853],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 935,
+    name: "THE SMASH SCRAMBLE",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.660127886964304, 139.6990748665547],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 936,
+    name: "RESTAURANT & SKY BAR 渋谷Blue bird",
+    category: "restaurant",
+    area: "渋谷区",
+    position: [35.661227622938796, 139.69708745508626],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},
+{
+    id: 937,
+    name: "CONA 渋谷宇田川町店",
+    category: "restaurant",
+    area: "渋谷区",
+    position: [35.662450105298355, 139.69696043956029],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},
+{
+    id: 938,
+    name: "CAFE:MONOCHROME",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.66263097890332, 139.6974988538412],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 939,
+    name: "SHARK COFFEE",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.663643119318124, 139.69876196808252],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 940,
+    name: "SUZUCAFE jinnan",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.66170414944466, 139.70016488303],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 941,
+    name: "STEREO RESTAURANT＆MUSIC LOUNGE",
+    category: "retaurant",
+    area: "渋谷区",
+    position: [35.657179440192216, 139.701912376692],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},{
+    id: 942,
+    name: "Ciel Pizza",
+    category: "restaurant",
+    area: "渋谷区",
+    position: [35.656542126401334, 139.70247390911067],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},{
+    id: 943,
+    name: "RURU SHIBUYA",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.65596761483621, 139.70269837452375],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 944,
+    name: "WHITE GLASS COFFEE",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.65585954065853, 139.69976358995504],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 945,
+    name: "mum coffee",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.65435840028507, 139.7023492821267],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 946,
+    name: "PIZZA SLICE",
+    category: "retaurant",
+    area: "渋谷区",
+    position: [35.65355649204007, 139.705093203468],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},{
+    id: 947,
+    name: "Potato Crush",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.65172844106926, 139.7056842049213],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 948,
+    name: "Caffè NODO",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.651557734546834, 139.70123998108153],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 949,
+    name: "enne daikanyama",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.651316997132625, 139.7016914306999],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 950,
+    name: "アシエンダ デル シエロ",
+    category: "restaurant",
+    area: "渋谷区",
+    position: [35.65048014238148, 139.70259432993666],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},{
+    id: 951,
+    name: "カフェ ミケランジェロ",
+    category: "restaurant",
+    area: "渋谷区",
+    position: [35.64857866718057, 139.69938415159268],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},{
+    id: 952,
+    name: "Blacksheep Espresso",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.64850659380451, 139.70289712884352],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 953,
+    name: "DUCT COFFEE LAB",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.64677426812515, 139.70291261282486],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 954,
+    name: "mi:ne",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.64484324007078, 139.70477864671787],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 955,
+    name: "or COFFEE",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.64551748419254, 139.70637218451975],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 956,
+    name: "Sputnik",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.64958502344795, 139.7052185503489],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 957,
+    name: "DOLCE TACUBO 代官山",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.64982529417914, 139.70545413267158],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 958,
+    name: "epulor on the winding path",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.64889946634989, 139.70613328959615],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 959,
+    name: "恵比寿の焚き火Cafe&Bar CityCamp",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.64550208439706, 139.71032108117964],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 960,
+    name: "Caf'e MID STAMP ebisu",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.64376144387043, 139.71052546898858],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 961,
+    name: "Pile Cafe Ebisu パイル カフェ エビス",
+    category: "restaurant",
+    area: "渋谷区",
+    position: [35.64775304724525, 139.70825654516693],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},{
+    id: 962,
+    name: "GARDEN WHITE",
+    category: "restaurant",
+    area: "渋谷区",
+    position: [35.64652767858274, 139.70967754584066],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},{
+    id: 963,
+    name: "pizza marumo",
+    category: "restaurant",
+    area: "渋谷区",
+    position: [35.64529523629828, 139.70850853123096],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},{
+    id: 964,
+    name: "CAFE GITANE",
+    category: "restaurant",
+    area: "渋谷区",
+    position: [35.64445743641283, 139.70936969344],
+    images:  ["/images/homerogo.png",],
+    description: "レストラン",
+},{
+    id: 965,
+    name: "泥人形",
+    category: "kissa",
+    area: "渋谷区",
+    position: [35.68106018707925, 139.70739246068047],
+    images:  ["/images/homerogo.png",],
+    description: "喫茶店",
+},{
+    id: 966,
+    name: "KITASANDO COFFEE",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.67889733984444, 139.70643387353448],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 967,
+    name: "MAME Tokyo Sendagaya",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.67952241917399, 139.70973159824825],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 968,
+    name: "CIBI corner store Kitasando",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.67690206463415, 139.70668619559865],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 969,
+    name: "MASONO / wabi",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.67679493119192, 139.71008326684694],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 970,
+    name: "THE PATH COFFEE",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.67473914235606, 139.7090344463196],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 971,
+    name: "Cafe1008",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.67400465562387, 139.7065213836012],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 972,
+    name: "neel神宮前 origin",
+    category: "cafe",
+    area: "渋谷区",
+    position: [35.67362194345973, 139.7107277872001],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 973,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 974,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 975,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},
+{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+},{
+    id: 9,
+    name: "",
+    category: "cafe",
+    area: "渋谷区",
+    position: [],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
 },
@@ -1922,7 +2997,7 @@ export const cafes = [
     position: [35.70405274356082, 139.78971532973281],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },  
+  }, 
   {
     id: 1068,
     name: "Coffee & Bar gg GENIE",
@@ -1958,8 +3033,7 @@ export const cafes = [
     position: [35.705431536980875, 139.79185935928282],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },
-  {
+  },{
     id: 1072,
     name: "コフィノワ",
     category: "cafe",
@@ -1967,8 +3041,7 @@ export const cafes = [
     position: [35.70519497798, 139.79165668057382],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },
-  {
+  },{
     id: 1073,
     name: "BARK BAKE & ROAST",
     category: "cafe",
@@ -1976,8 +3049,7 @@ export const cafes = [
     position: [35.70468000319559, 139.79204934025609],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },
-  {
+  },{
     id: 1074,
     name: "ambers",
     category: "cafe",
@@ -1985,8 +3057,7 @@ export const cafes = [
     position: [35.70565660535303, 139.79244323374587],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },
-  {
+  },{
     id: 1075,
     name: "トロワ",
     category: "cafe",
@@ -1994,8 +3065,7 @@ export const cafes = [
     position: [35.70704941818297, 139.79150332538245],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },
-  {
+  },{
     id: 1076,
     name: "FEBRUARY CAFE",
     category: "cafe",
@@ -2003,8 +3073,7 @@ export const cafes = [
     position: [35.70833984012545, 139.7946691136675],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },
-  {
+  },{
     id: 1077,
     name: "MOCCA COFFEE Asakusa Cafe",
     category: "cafe",
@@ -2012,8 +3081,7 @@ export const cafes = [
     position: [35.707655660247255, 139.7951832916791],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },
-  {
+  },{
     id: 1078,
     name: "KIELO COFFEE ASAKUSA",
     category: "cafe",
@@ -2021,8 +3089,7 @@ export const cafes = [
     position: [35.70990826973117, 139.79546348872242],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },
-  {
+  },{
     id: 1079,
     name: "ORTIGA オルティガ",
     category: "cafe",
@@ -2030,8 +3097,7 @@ export const cafes = [
     position: [35.710552895711004, 139.79480564508563],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },
-  {
+  },{
     id: 1080,
     name: "Alchemist Asakusa",
     category: "cafe",
@@ -2057,8 +3123,7 @@ export const cafes = [
     position: [35.71593305762925, 139.79850756297535],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },
-  {
+  },{
     id: 1083,
     name: "annorum / annorum cafe",
     category: "cafe",
@@ -2066,8 +3131,7 @@ export const cafes = [
     position: [35.718068403315314, 139.79756900887708],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },
-  {
+  },{
     id: 1084,
     name: "CU",
     category: "cafe",
@@ -2075,8 +3139,7 @@ export const cafes = [
     position: [35.71534368629337, 139.7930318616245],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },
-  {
+  },{
     id: 1085,
     name: "CAFE / Sensing Touch of Earth",
     category: "cafe",
@@ -2084,8 +3147,7 @@ export const cafes = [
     position: [35.71510217550083, 139.78883860383763],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },
-  {
+  },{
     id: 1086,
     name: "hitoma コーヒーとお酒",
     category: "cafe",
@@ -2093,8 +3155,7 @@ export const cafes = [
     position: [35.711047451006785, 139.7814555327818],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },
-  {
+  },{
     id: 1087,
     name: "ヨコオカフェ",
     category: "cafe",
@@ -2102,8 +3163,7 @@ export const cafes = [
     position: [35.70965278250637, 139.78234147847755],
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
-  },
-  {
+  },{
     id: 1088,
     name: "[Cafe&Lunch] TOE LIBRARY PARC",
     category: "cafe",
@@ -2734,7 +3794,7 @@ export const cafes = [
     images:  ["/images/homerogo.png",],
     description: "カフェ・喫茶",
   },
-  
+ 
     ///ここまで中央区
 
     ///ここから港区
@@ -3075,7 +4135,18 @@ export const cafes = [
   },
     ///ここまで港区
 
+    ///ここから荒川区
+{
+    id: 1300,
+    name: "Cafe 浮(ウユ)",
+    category: "cafe",
+    area: "港区",
+    position: [35.74286775662007, 139.76687483674837],
+    images:  ["/images/homerogo.png",],
+    description: "カフェ・喫茶",
+  },
 
+    ///ここまで荒川区
 
 
 ];
