@@ -52,9 +52,9 @@ function List() {
         <span>博物館</span>
       </button>
 
-      <button onClick={() => navigate("/category/nightview")}>
+      <button onClick={() => navigate("/category/view")}>
         <PiMountainsFill size={25} />
-        <span>夜景</span>
+        <span>展望</span>
       </button>
 
 
@@ -100,9 +100,9 @@ function List() {
           <span>博物館</span>
         </button>
 
-        <button onClick={() => navigate("/visited/nightview")}>
+        <button onClick={() => navigate("/visited/view")}>
           <PiMountainsFill size={25} />
-          <span>夜景</span>
+          <span>展望</span>
         </button>
 
 
