@@ -23,7 +23,7 @@ export const cafes = [
   {
     id: 20003,
     name: "東京スカイツリー",
-    category: "nightview",
+    category: "view",
     area: "墨田区",
     position: [35.710082, 139.810754],
     images:  ["/images/homerogo.png",],
