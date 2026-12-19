@@ -49,7 +49,7 @@ function List() {
 
       <button onClick={() => navigate("/category/museum")}>
         <PiBank size={25} />
-        <span>博物館</span>
+        <span>博物館・美術館</span>
       </button>
 
       <button onClick={() => navigate("/category/view")}>
@@ -97,7 +97,8 @@ function List() {
 
         <button onClick={() => navigate("/visited/museum")}>
           <PiBank size={25} />
-          <span>博物館</span>
+          <span>博物館・美術館
+          </span>
         </button>
 
         <button onClick={() => navigate("/visited/view")}>

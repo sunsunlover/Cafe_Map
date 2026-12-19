@@ -38,7 +38,7 @@ function MapClickHandler({ setSelectedCafe, setSheetOpen }) {
 // ズームレベルを取得
 function ZoomHandler({ setZoomLevel }) {
   useMapEvents({
-    zoom(e) {
+    zoomend(e) {
       setZoomLevel(e.target.getZoom());
     },
   });
