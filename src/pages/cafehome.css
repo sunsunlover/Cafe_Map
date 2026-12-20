@@ -355,3 +355,28 @@ button:active {
   text-align: right;
   font-weight: bold;
 }
+
+.cafe-card-image-wrapper {
+  position: relative;
+  width: 130px;
+  height: 130px;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.cafe-card-image-wrapper .cafe-card-image {
+  display: block;
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+}
+
+.cafe-image-credit {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+  color: white;
+  font-size: 10px;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9);
+  pointer-events: none;
+}

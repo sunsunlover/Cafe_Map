@@ -15,6 +15,13 @@ function Search() {
   const [selectedSuggestionIds, setSelectedSuggestionIds] = useState([]);
   const [selectedCafeTimes, setSelectedCafeTimes] = useState({});
   const [showRouteProposal, setShowRouteProposal] = useState(false);
+
+// 表示するスポットの種類
+const [suggestionMode, setSuggestionMode] = useState("mood");
+
+// 保存リストのスポット
+const [savedCafes, setSavedCafes] = useState([]);
+
   const [draggingCafeId, setDraggingCafeId] = useState(null);
   const [routeOrders, setRouteOrders] = useState({});
   const longPressTimer = useRef(null);
@@ -44,10 +51,10 @@ function Search() {
   ];
 
   const moods = [
-    { label: "ゆっくりしたい", value: "relax", icon: "☕" },
-    { label: "甘いものが食べたい", value: "sweets", icon: "🍰" },
-    { label: "自然を感じたい", value: "nature", icon: "🌳" },
-    { label: "写真を撮りたい", value: "photo", icon: "📸" },
+    { label: "ゆっくりしたい", value: "relax"},
+    { label: "甘いものが食べたい", value: "sweets"},
+    { label: "自然を感じたい", value: "nature"},
+    { label: "写真を撮りたい", value: "photo"},
   ];
 
 const moodCategoryMap = {
@@ -112,6 +119,32 @@ const toggleCafeTime = (cafeId, time) => {
   return matchedCategories.includes(cafe.category);
 });
 
+// 表示するスポットを切り替える
+const displayCafes =
+  suggestionMode === "saved"
+    ? savedCafes.map((savedCafe) => {
+        const currentCafe = cafes.find(
+          (cafe) => String(cafe.id) === String(savedCafe.id)
+        );
+
+        return {
+          ...savedCafe,
+          imageCredit:
+            currentCafe?.imageCredit || savedCafe.imageCredit,
+        };
+      })
+    : suggestedCafes;
+
+// カテゴリーごとに分類
+const categoryGroups = categories
+  .map((category) => ({
+    ...category,
+    cafes: displayCafes.filter(
+      (cafe) => cafe.category === category.value
+    ),
+  }))
+  .filter((group) => group.cafes.length > 0);
+
   const handleSearch = () => {
     navigate("/Map", {
       state: {
@@ -124,6 +157,24 @@ const toggleCafeTime = (cafeId, time) => {
   };
 
 const handleMoodSearch = () => {
+  setShowSuggestions(true);
+};
+
+// 行きたい場所ありを押したとき
+const handleSavedCafeSearch = () => {
+  const saved = JSON.parse(
+    localStorage.getItem("savedCafes") || "[]"
+  );
+
+  setSavedCafes(saved);
+  setSuggestionMode("saved");
+
+  // 前回の時間帯選択をリセット
+  setSelectedCafeTimes({});
+  setRouteOrders({});
+
+  // 保存スポット一覧に切り替え
+  setShowMoodSelection(true);
   setShowSuggestions(true);
 };
 
@@ -285,7 +336,7 @@ const handleDragEnd = () => {
     <h2>ルート提案</h2>
 
 {["朝", "昼", "夜"].map((time) => {
-  const timeCafes = cafes
+  const timeCafes = displayCafes
     .filter((cafe) =>
       (selectedCafeTimes[cafe.id] || []).includes(time)
     )
@@ -321,11 +372,19 @@ const handleDragEnd = () => {
               onPointerLeave={handleDragCancel}
               onContextMenu={(e) => e.preventDefault()}
             >
-              <img
-                src={cafe.images?.[0]}
-                alt={cafe.name}
-                className="route-cafe-image"
-              />
+<div className="route-cafe-image-wrapper">
+  <img
+    src={cafe.images?.[0]}
+    alt={cafe.name}
+    className="route-cafe-image"
+  />
+
+  {cafe.imageCredit && (
+    <span className="cafe-image-credit">
+      {cafe.imageCredit}
+    </span>
+  )}
+</div>
 
               <div className="route-cafe-info">
                 <h4>{cafe.name}</h4>
@@ -373,7 +432,7 @@ const handleDragEnd = () => {
 
 <button
   className="suggest-start-btn has-place"
-  onClick={() => {}}
+  onClick={handleSavedCafeSearch}
 >
   行きたい場所あり
 </button>
@@ -426,57 +485,103 @@ const handleDragEnd = () => {
 
 
 <>
-  <h2>おすすめスポット</h2>
+<h2>
+  {suggestionMode === "saved"
+    ? "保存したスポット"
+    : "おすすめスポット"}
+</h2>
 
-  {suggestedCafes.length > 0 ? (
-    <div className="suggest-cafe-grid">
-      {suggestedCafes.map((cafe) => (
-        <div
-          key={cafe.id}
-          className={`suggest-cafe-card ${
-            selectedCafeTimes[cafe.id]?.length > 0
-              ? "selected"
-              : ""
-          }`}
-        >
-          {/* 時間帯チェック */}
-          <div className="suggest-cafe-times">
-            {["朝", "昼", "夜"].map((time) => (
-              <label key={time} className="suggest-time-item">
-                <input
-                  type="checkbox"
-                  checked={(selectedCafeTimes[cafe.id] || []).includes(time)}
-                  onChange={() => toggleCafeTime(cafe.id, time)}
-                />
-                <span>{time}</span>
-              </label>
-            ))}
-          </div>
+{categoryGroups.length > 0 ? (
+  <div className="suggest-category-groups">
+    {categoryGroups.map((group) => (
+      <div key={group.value} className="suggest-category-section">
 
-          {/* 写真 */}
-          <img
-            src={cafe.images?.[0]}
-            alt={cafe.name}
-            className="suggest-cafe-image"
-          />
+        {/* カテゴリー見出し */}
+        <h3 className="suggest-category-title">
+          {group.label}
+        </h3>
 
-          {/* スポット情報 */}
-          <div className="suggest-cafe-info">
-            <h3>{cafe.name}</h3>
-            <p>{cafe.description}</p>
-          </div>
-        </div>
-      ))}
-    </div>
-  ) : (
-    <p>おすすめスポットが見つからなかったよ。</p>
+        {/* スポット一覧 */}
+        <div className="suggest-cafe-grid">
+          {group.cafes.map((cafe) => (
+            <div
+              key={cafe.id}
+              className={`suggest-cafe-card ${
+                selectedCafeTimes[cafe.id]?.length > 0
+                  ? "selected"
+                  : ""
+              }`}
+            >
+              {/* 時間帯チェック */}
+              <div className="suggest-cafe-times">
+                {["朝", "昼", "夜"].map((time) => (
+                  <label key={time} className="suggest-time-item">
+                    <input
+                      type="checkbox"
+                      checked={(selectedCafeTimes[cafe.id] || []).includes(time)}
+                      onChange={() => toggleCafeTime(cafe.id, time)}
+                    />
+                    <span>{time}</span>
+                  </label>
+                ))}
+              </div>
+
+{/* 写真 */}
+<div className="suggest-cafe-image-wrapper">
+  <img
+    src={cafe.images?.[0]}
+    alt={cafe.name}
+    className="suggest-cafe-image"
+  />
+
+  {cafe.imageCredit && (
+    <span className="cafe-image-credit">
+      {cafe.imageCredit}
+    </span>
   )}
+</div>
+
+              {/* スポット情報 */}
+              <div className="suggest-cafe-info">
+                <h3 className={
+                  cafe.name.length > 12
+                  ? "long-name"
+                  : cafe.name.length > 8
+                  ? "middle-name"
+                  : ""
+                   }>
+                 {cafe.name}
+               </h3>
+                <p>{cafe.description}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+
+      </div>
+    ))}
+  </div>
+) : (
+  <p>おすすめスポットが見つからなかったよ。</p>
+)}
 
 <button
   className="search-submit"
-  onClick={() => setShowSuggestions(false)}
+  onClick={() => {
+    if (suggestionMode === "saved") {
+      setShowSuggestions(false);
+      setShowMoodSelection(false);
+    } else {
+      setShowSuggestions(false);
+    }
+
+    setSelectedCafeTimes({});
+    setRouteOrders({});
+  }}
 >
-  気分を選び直す
+  {suggestionMode === "saved"
+    ? "最初に戻る"
+    : "気分を選び直す"}
 </button>
 
 <button
