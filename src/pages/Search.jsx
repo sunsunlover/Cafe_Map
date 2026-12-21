@@ -1,5 +1,4 @@
-
-import { useState, useRef } from "react";
+import { useState, useRef, useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import { cafes } from "../data/cafesinformation";
 import "./Search.css";
@@ -9,7 +8,7 @@ function Search() {
   const [selectedCategories, setSelectedCategories] = useState([]);
   const [selectedAreas, setSelectedAreas] = useState([]);
   const [selectedMoods, setSelectedMoods] = useState([]);
-
+  const [draggingCafeTime, setDraggingCafeTime] = useState(null);
   const [showSuggestions, setShowSuggestions] = useState(false);
   const [showMoodSelection, setShowMoodSelection] = useState(false);
   const [selectedSuggestionIds, setSelectedSuggestionIds] = useState([]);
@@ -22,9 +21,16 @@ const [suggestionMode, setSuggestionMode] = useState("mood");
 // 保存リストのスポット
 const [savedCafes, setSavedCafes] = useState([]);
 
-  const [draggingCafeId, setDraggingCafeId] = useState(null);
-  const [routeOrders, setRouteOrders] = useState({});
-  const longPressTimer = useRef(null);
+const [draggingCafeId, setDraggingCafeId] = useState(null);
+const [routeItems, setRouteItems] = useState({
+  朝: [],
+  昼: [],
+  夜: [],
+});
+const [dropTarget, setDropTarget] = useState(null);
+
+const longPressTimer = useRef(null);
+const dragStartPosition = useRef(null);
 
   const navigate = useNavigate();
 
@@ -129,6 +135,7 @@ const displayCafes =
 
         return {
           ...savedCafe,
+          ...(currentCafe || {}),
           imageCredit:
             currentCafe?.imageCredit || savedCafe.imageCredit,
         };
@@ -187,86 +194,202 @@ const handleShowSelectedOnMap = () => {
 };
 
 const handleConfirmRoute = () => {
+  const initialItems = {
+    朝: [],
+    昼: [],
+    夜: [],
+  };
+
+  ["朝", "昼", "夜"].forEach((time) => {
+    initialItems[time] = displayCafes
+      .filter((cafe) =>
+        (selectedCafeTimes[cafe.id] || []).includes(time)
+      )
+      .map((cafe) => ({
+        instanceId: `${cafe.id}-${time}`,
+        cafeId: cafe.id,
+      }));
+  });
+
+  setRouteItems(initialItems);
   setShowRouteProposal(true);
 };
 
-const removeCafeFromRoute = (cafeId) => {
-  setSelectedCafeTimes((prev) => {
+const removeCafeFromRoute = (instanceId) => {
+  setRouteItems((prev) => {
     const updated = { ...prev };
-    delete updated[cafeId];
+
+    ["朝", "昼", "夜"].forEach((time) => {
+      updated[time] = updated[time].filter(
+        (item) => item.instanceId !== instanceId
+      );
+    });
+
     return updated;
   });
 };
 
 // 長押しでドラッグ開始
-const handleDragStart = (cafeId) => {
+const handleDragStart = (cafeId, time, e) => {
+  dragStartPosition.current = {
+    x: e.clientX,
+    y: e.clientY,
+  };
+
   longPressTimer.current = setTimeout(() => {
     setDraggingCafeId(cafeId);
+    setDraggingCafeTime(time);
   }, 450);
 };
 
-// 長押しが成立しなかった場合はキャンセル
+// ドラッグ開始前に大きく動いたらキャンセル
+const handleDragMoveBeforeStart = (e) => {
+  if (!dragStartPosition.current || draggingCafeId !== null) return;
+
+  const dx = Math.abs(e.clientX - dragStartPosition.current.x);
+  const dy = Math.abs(e.clientY - dragStartPosition.current.y);
+
+  if (dx > 10 || dy > 10) {
+    clearTimeout(longPressTimer.current);
+  }
+};
+
+// 長押しキャンセル
 const handleDragCancel = () => {
   clearTimeout(longPressTimer.current);
 };
 
-// スポットを別の時間帯・順番に移動
-const moveCafe = (targetTime, targetCafeId = null) => {
+// ドラッグ中の移動先を取得
+useEffect(() => {
   if (draggingCafeId === null) return;
 
-  const cafeId = draggingCafeId;
+  const handlePointerMove = (e) => {
+    const element = document.elementFromPoint(e.clientX, e.clientY);
+    const section = element?.closest("[data-route-time]");
 
-  // 移動先の時間帯だけに割り当てる
-  setSelectedCafeTimes((prev) => ({
-    ...prev,
-    [cafeId]: [targetTime],
-  }));
+    if (!section) {
+      setDropTarget(null);
+      return;
+    }
 
-  // すべての時間帯から移動元を取り除く
-  // 移動先の指定位置に挿入する
-setRouteOrders((prev) => {
-  const updated = { ...prev };
+    const targetTime = section.dataset.routeTime;
+    const card = element.closest("[data-route-cafe-id]");
 
-  // 移動先の並び順を取得
-  const targetOrder = [...(updated[targetTime] || [])];
+    if (!card) {
+      setDropTarget({
+        time: targetTime,
+        cafeId: null,
+        after: false,
+      });
+      return;
+    }
 
-  // 移動先の位置を先に取得しておく
-  const targetIndex = targetCafeId === null
-    ? -1
-    : targetOrder.indexOf(targetCafeId);
+    const targetId = card.dataset.routeCafeId;
 
-  // すべての時間帯から移動元を取り除く
-  ["朝", "昼", "夜"].forEach((time) => {
-    updated[time] = (updated[time] || []).filter(
-      (id) => id !== cafeId
-    );
-  });
+    if (targetId === draggingCafeId) {
+      setDropTarget(null);
+      return;
+    }
 
-  // 移動先の並び順を取得し直す
-  const newTargetOrder = updated[targetTime] || [];
+    const rect = card.getBoundingClientRect();
 
-  // 指定した場所に挿入
-  if (targetIndex >= 0) {
-    newTargetOrder.splice(targetIndex, 0, cafeId);
-  } else {
-    newTargetOrder.push(cafeId);
-  }
+    setDropTarget({
+      time: targetTime,
+      cafeId: targetId,
+      after: e.clientY > rect.top + rect.height / 2,
+    });
+  };
 
-  updated[targetTime] = newTargetOrder;
+  const handlePointerUp = (e) => {
+    const element = document.elementFromPoint(e.clientX, e.clientY);
+    const section = element?.closest("[data-route-time]");
 
-  return updated;
-});
+    if (section) {
+      const targetTime = section.dataset.routeTime;
+      const card = element.closest("[data-route-cafe-id]");
 
-  handleDragEnd();
-};
+      const targetId = card
+        ? card.dataset.routeCafeId
+        : null;
 
-// ドラッグ終了
-const handleDragEnd = () => {
-  clearTimeout(longPressTimer.current);
-  setDraggingCafeId(null);
-};
+      const rect = card?.getBoundingClientRect();
 
-  return (
+      const after = rect
+        ? e.clientY > rect.top + rect.height / 2
+        : false;
+
+      // 自分自身のカードに戻した場合は何もしない
+      if (targetId !== draggingCafeId) {
+        setRouteItems((prev) => {
+          const updated = {
+            朝: [...prev.朝],
+            昼: [...prev.昼],
+            夜: [...prev.夜],
+          };
+
+          // 移動するカードを取り出す
+          const sourceItems = updated[draggingCafeTime];
+
+          const movingItem = sourceItems.find(
+            (item) => item.instanceId === draggingCafeId
+          );
+
+          if (!movingItem) return prev;
+
+          // 元の時間帯からカードを削除
+          updated[draggingCafeTime] = sourceItems.filter(
+            (item) => item.instanceId !== draggingCafeId
+          );
+
+          // 移動先の時間帯に挿入
+          const targetItems = [...updated[targetTime]];
+
+          let insertIndex = targetItems.length;
+
+          if (targetId !== null) {
+            const index = targetItems.findIndex(
+              (item) => item.instanceId === targetId
+            );
+
+            if (index !== -1) {
+              insertIndex = index + (after ? 1 : 0);
+            }
+          }
+
+          targetItems.splice(insertIndex, 0, movingItem);
+
+          updated[targetTime] = targetItems;
+
+          return updated;
+        });
+
+        // 時間帯のチェック状態も更新
+        if (draggingCafeTime !== targetTime) {
+          setSelectedCafeTimes((prev) => {
+            const currentTimes = prev[draggingCafeId.split("-")[0]] || [];
+
+            return prev;
+          });
+        }
+      }
+    }
+
+    setDraggingCafeId(null);
+    setDraggingCafeTime(null);
+    setDropTarget(null);
+    dragStartPosition.current = null;
+  };
+
+  window.addEventListener("pointermove", handlePointerMove);
+  window.addEventListener("pointerup", handlePointerUp);
+
+  return () => {
+    window.removeEventListener("pointermove", handlePointerMove);
+    window.removeEventListener("pointerup", handlePointerUp);
+  };
+}, [draggingCafeId, draggingCafeTime]);
+
+return (
     <div className="search-container">
 
       <div className="search-tabs">
@@ -336,42 +459,56 @@ const handleDragEnd = () => {
     <h2>ルート提案</h2>
 
 {["朝", "昼", "夜"].map((time) => {
-  const timeCafes = displayCafes
-    .filter((cafe) =>
-      (selectedCafeTimes[cafe.id] || []).includes(time)
-    )
-    .sort((a, b) => {
-      const order = routeOrders[time] || [];
-      return (
-        (order.indexOf(a.id) === -1 ? 9999 : order.indexOf(a.id)) -
-        (order.indexOf(b.id) === -1 ? 9999 : order.indexOf(b.id))
+  const timeCafes = (routeItems[time] || [])
+    .map((item) => {
+      const cafe = displayCafes.find(
+        (c) => String(c.id) === String(item.cafeId)
       );
-    });
+
+      return cafe
+        ? {
+            ...cafe,
+            instanceId: item.instanceId,
+            cafeId: item.cafeId,
+          }
+        : null;
+    })
+    .filter(Boolean);
 
   return (
-    <div
-      key={time}
-      className={`route-time-section route-${time}`}
-      onPointerUp={() => moveCafe(time)}
-    >
+<div
+  key={time}
+  data-route-time={time}
+  className={`route-time-section route-${time} ${
+    draggingCafeId !== null && dropTarget?.time === time
+      ? "drag-over"
+      : ""
+  }`}
+>
       <h3>{time}</h3>
 
       {timeCafes.length > 0 ? (
         <div className="route-cafe-list">
           {timeCafes.map((cafe) => (
-            <div
-              key={cafe.id}
-              className={`route-cafe-card ${
-                draggingCafeId === cafe.id ? "dragging" : ""
-              }`}
-              onPointerDown={() => handleDragStart(cafe.id)}
-              onPointerUp={(e) => {
-                e.stopPropagation();
-                moveCafe(time, cafe.id);
-              }}
-              onPointerLeave={handleDragCancel}
-              onContextMenu={(e) => e.preventDefault()}
-            >
+<div
+  key={cafe.instanceId}
+  data-route-cafe-id={cafe.instanceId}
+className={`route-cafe-card ${
+  draggingCafeId === cafe.instanceId &&
+  draggingCafeTime === time
+    ? "dragging"
+    : ""
+} ${
+dropTarget?.cafeId === cafe.instanceId &&
+dropTarget?.time === time
+      ? "drop-target"
+      : ""
+  }`}
+  onPointerDown={(e) => handleDragStart(cafe.instanceId, time, e)}
+  onPointerMove={handleDragMoveBeforeStart}
+  onPointerCancel={handleDragCancel}
+  onContextMenu={(e) => e.preventDefault()}
+>
 <div className="route-cafe-image-wrapper">
   <img
     src={cafe.images?.[0]}
@@ -393,7 +530,7 @@ const handleDragEnd = () => {
                 <button
                   className="route-remove-btn"
                   onPointerDown={(e) => e.stopPropagation()}
-                  onClick={() => removeCafeFromRoute(cafe.id)}
+                  onClick={() => removeCafeFromRoute(cafe.instanceId)}
                 >
                   削除
                 </button>

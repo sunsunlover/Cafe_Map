@@ -544,3 +544,33 @@ body,
   pointer-events: none;
   z-index: 1;
 }
+
+/* ドラッグ中のカード */
+.route-cafe-card.dragging {
+  opacity: 0.4;
+  transform: scale(0.97);
+  border: 2px dashed #555;
+}
+
+/* 移動先の時間帯 */
+.route-time-section.drag-over {
+  outline: 2px dashed #888;
+  outline-offset: -3px;
+}
+
+/* カードの挿入先 */
+.route-cafe-card.drop-target {
+  border-top: 4px solid black;
+  transition: border-top 0.1s ease;
+}
+
+.route-cafe-card {
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: none;
+}
+
+.route-cafe-card.dragging {
+  cursor: grabbing;
+}
