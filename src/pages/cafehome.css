@@ -7,9 +7,9 @@
 }
 
 .photo-box {
-  width: 300px;
-  height: 200px;
-  background-image: url("../assets/rogo.jpg");
+  width: 350px;
+  height: 250px;
+  background-image: url("../assets/startrogo.png");
   background-size: cover;
   background-position: center;
 }
