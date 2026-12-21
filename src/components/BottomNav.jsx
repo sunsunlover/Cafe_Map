@@ -6,8 +6,7 @@ import {
   FaMapMarkedAlt,
   FaHeart,
   FaSearch,
-  FaRegQuestionCircle,
-  FaUser
+  FaRegQuestionCircle
 } from "react-icons/fa";
 
 import { BsCalendar3 } from "react-icons/bs";
@@ -21,46 +20,39 @@ function BottomNav() {
   return (
     <div className="bottom-nav">
 
-<button
-  className={currentPath === "/map" ? "active" : ""}
-  onClick={() => navigate("/Map", { state: null })}
->
-  <FaMapMarkedAlt size={28} />
-</button>
+      <button
+        className={currentPath === "/map" ? "active" : ""}
+        onClick={() => navigate("/map", { state: null })}
+      >
+        <FaMapMarkedAlt size={28} />
+      </button>
 
       <button
         className={currentPath === "/list" ? "active" : ""}
-        onClick={() => navigate("/List")}
+        onClick={() => navigate("/list")}
       >
         <FaHeart size={28} />
       </button>
 
       <button
         className={currentPath === "/search" ? "active" : ""}
-        onClick={() => navigate("/Search")}
+        onClick={() => navigate("/search")}
       >
         <FaSearch size={28} />
       </button>
 
       <button
         className={currentPath === "/memory" ? "active" : ""}
-        onClick={() => navigate("/Memory")}
+        onClick={() => navigate("/memory")}
       >
         <BsCalendar3 size={28} />
       </button>
 
       <button
         className={currentPath === "/help" ? "active" : ""}
-        onClick={() => navigate("/Help")}
+        onClick={() => navigate("/help")}
       >
         <FaRegQuestionCircle size={28} />
-      </button>
-
-      <button
-        className={currentPath === "/account" ? "active" : ""}
-        onClick={() => navigate("/Account")}
-      >
-        <FaUser size={28} />
       </button>
 
     </div>
