@@ -1,3 +1,5 @@
+const BASE_URL = import.meta.env.BASE_URL;
+
 export const cafes = [
   ///ここから自然
   {
@@ -6,7 +8,7 @@ export const cafes = [
     category: "nature",
     area: "新宿区",
     position: [35.686937, 139.709006],
-    images:  ["/images/homerogo.png",],
+    images:  ["${BASE_URL}/images/homerogo.png",],
     description: "自然",
   },
 
