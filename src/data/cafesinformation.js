@@ -112,7 +112,7 @@ export const cafes = [
     category: "museum",
     area: "台東区",
     position: [35.718944, 139.776489],
-    images:  ["/images/東京国立博物館.jpg",],
+    images:  [`${BASE_URL}images/東京国立博物館.jpg`],
     description: "博物館",
     imageCredit: "Googleマップより",
   },
