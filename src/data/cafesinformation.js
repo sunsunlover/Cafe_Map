@@ -8,7 +8,7 @@ export const cafes = [
     category: "nature",
     area: "新宿区",
     position: [35.686937, 139.709006],
-    images:  ["${BASE_URL}/images/homerogo.png",],
+    images: [`${BASE_URL}images/homerogo.png`],
     description: "自然",
   },
 
