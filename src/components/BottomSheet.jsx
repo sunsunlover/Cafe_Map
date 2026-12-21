@@ -298,4 +298,4 @@ function BottomSheet({
   );
 }
 
-export default BottomSheet;
+export default BottomSheet
