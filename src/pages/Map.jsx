@@ -62,14 +62,16 @@ const [showPins, setShowPins] = useState(true);
 
 const createCafeIcon = (category, selected, zoom) => {
   const iconMap = {
-    coffee: PiCoffeeBold,
     cafe: FaCoffee,
     kissa: SlCup,
     bakery: LuCroissant,
     nature: BsTree,
     museum: PiBank,
     restaurant: BsForkKnife,
+    noodle: PiCoffeeBold,
     view: PiMountainsFill,
+    amusement: PiCoffeeBold,
+
   };
 
   const Icon = iconMap[category] || GoCloud; //カテゴリ―にないもの用のアイコン//

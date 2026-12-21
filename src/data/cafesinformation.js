@@ -270,7 +270,35 @@ export const cafes = [
     images:  [`${BASE_URL}images/homerogo.png`],
     description: "展望",
   }, 
-    ///ここまで展望  
+    ///ここまで展望
+
+    ///ここからラーメン
+    
+  {
+    id: 20027,
+    name: "炭火焼濃厚中華そば 海富道",
+    category: "noodle",
+    area: "千代田区",
+    position: [35.69359929602015, 139.7709011877308],
+    images:  [`${BASE_URL}images/しーふうどう.jpg`],
+    description: "ラーメン",
+  }, 
+    ///ここまでラーメン
+    
+    ///ここからアミューズメント
+    
+  {
+    id: 20028,
+    name: "サンシャイン水族館",
+    category: "amusement",
+    area: "豊島区",
+    position: [35.7289689803383, 139.72017879208843],
+    images:  [`${BASE_URL}images/しーふうどう.jpg`],
+    description: "水族館",
+  }, 
+    ///ここまでアミューズメント  
+    
+    
 
   ///ここから足立区 
 
@@ -364,7 +392,7 @@ export const cafes = [
   {
     id: 51,
     name: "ROCA Coffee Rosters",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.71736501267831,139.81575338322745],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -373,7 +401,7 @@ export const cafes = [
   {
     id: 52,
     name: "haydEn",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.71225524221233, 139.80943909370612],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -391,7 +419,7 @@ export const cafes = [
   {
     id: 54,
     name: "Mr.Bakeman Bake&coffee",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.708827441907374, 139.81498600082057],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -400,7 +428,7 @@ export const cafes = [
   {
     id: 55,
     name: "PERK SHOP COFFEE & PLANTS",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.70838351263704, 139.81147217909455],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -427,7 +455,7 @@ export const cafes = [
   {
     id: 58,
     name: "私立珈琲小学校 Coffee Elementary School",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.6977021933204, 139.81799167028916],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -445,7 +473,7 @@ export const cafes = [
   {
     id: 60,
     name: "Shanty",
-    category: "coffee",
+    category: "cafe",
     area: "足立区",
     position: [35.74825802362632, 139.8019848837611835],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -454,7 +482,7 @@ export const cafes = [
   {
     id: 61,
     name: "morning vegan waffle & coffee 「mute」",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.694593336425335, 139.80767325462918],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -472,7 +500,7 @@ export const cafes = [
   {
     id: 63,
     name: "MMC",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.69700278558489, 139.8026526640665],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -481,7 +509,7 @@ export const cafes = [
   {
     id: 64,
     name: "CHILL OUT COFFEE &...RECORDS",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.69486900976421, 139.8007249945142],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -490,7 +518,7 @@ export const cafes = [
   {
     id: 65,
     name: "o2 COFFEE CLUB",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.69383102052366, 139.7968169106943],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -526,7 +554,7 @@ export const cafes = [
   {
     id: 69,
     name: "I'll",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.70552861671571, 139.79719140574178],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -567,7 +595,7 @@ export const cafes = [
   {
     id: 103,
     name: "MONNAKA COFFEE",
-    category: "coffee",
+    category: "cafe",
     area: "江東区",
     position: [35.67261107541043, 139.79558138820028],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -576,7 +604,7 @@ export const cafes = [
   {
     id: 104,
     name: "ブルーボトルコーヒー 豊洲パークカフェ",
-    category: "coffee",
+    category: "cafe",
     area: "江東区",
     position: [35.65363949467704, 139.79331238716418],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -608,7 +636,7 @@ export const cafes = [
   {
     id: 150,
     name: "TAWKS",
-    category: "coffee",
+    category: "cafe",
     area: "葛飾区",
     position: [35.76364206526425, 139.83966633006796],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -649,7 +677,7 @@ export const cafes = [
   {
     id: 200,
     name: "coffee house takizawake",
-    category: "coffee",
+    category: "cafe",
     area: "江戸川区",
     position: [35.74341182588929, 139.8900643582228],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -756,7 +784,7 @@ export const cafes = [
   {
     id: 354,
     name: "iZ COFFEE ROASTER",
-    category: "coffee",
+    category: "cafe",
     area: "豊島区",
     position: [35.73071466039908, 139.72448267822594],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -765,7 +793,7 @@ export const cafes = [
   {
     id: 355,
     name: "signe",
-    category: "coffee",
+    category: "cafe",
     area: "豊島区",
     position: [35.738739375960385, 139.7461561743596],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -788,7 +816,7 @@ export const cafes = [
   {
     id: 400,
     name: "八百コーヒー店",
-    category: "coffee",
+    category: "cafe",
     area: "文京区",
     position: [35.72760931462276, 139.7456837592029],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -824,7 +852,7 @@ export const cafes = [
   {
     id: 404,
     name: "COFFEE STAIN - 根津 -",
-    category: "coffee",
+    category: "cafe",
     area: "文京区",
     position: [35.71777353487007, 139.764772038255],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -871,7 +899,7 @@ export const cafes = [
   {
     id: 500,
     name: "nido",
-    category: "coffee",
+    category: "cafe",
     area: "杉並区",
     position: [35.717486592845425, 139.58859416728404],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -948,7 +976,7 @@ export const cafes = [
   {
     id: 552,
     name: "Butter Coffee Stand",
-    category: "coffee",
+    category: "cafe",
     area: "中野区",
     position: [35.7100803100654, 139.6646696923199],
     images:  [`${BASE_URL}images/homerogo.png`],
@@ -966,7 +994,7 @@ export const cafes = [
   {
     id: 554,
     name: "LOU",
-    category: "coffee",
+    category: "cafe",
     area: "中野区",
     position: [35.7091716609905, 139.66653401982134],
     images:  [`${BASE_URL}images/homerogo.png`],
