@@ -7,6 +7,8 @@ import { ImCheckmark } from "react-icons/im";
 import { LuCroissant} from "react-icons/lu";
 import { PiBank, PiMountainsFill, PiCoffeeBold } from "react-icons/pi";
 import { SlCup } from "react-icons/sl";
+import { GiNoodles } from "react-icons/gi";
+import { LuFerrisWheel } from "react-icons/lu";
 function List() {
   const navigate = useNavigate();
  
@@ -27,11 +29,6 @@ function List() {
         <span>喫茶店</span>
       </button>
 
-      <button onClick={() => navigate("/category/coffee")}>
-        <PiCoffeeBold size={25} />
-        <span>コーヒー</span>
-      </button>
-
       <button onClick={() => navigate("/category/bakery")}>
         <LuCroissant size={25} />
         <span>ベーカリー</span>
@@ -40,6 +37,11 @@ function List() {
       <button onClick={() => navigate("/category/restaurant")}>
         <BsForkKnife size={25} />
         <span>レストラン</span>
+      </button>
+
+      <button onClick={() => navigate("/category/noodle")}>
+        <GiNoodles size={25} />
+        <span>ラーメン</span>
       </button>
 
       <button onClick={() => navigate("/category/nature")}>
@@ -56,6 +58,11 @@ function List() {
         <PiMountainsFill size={25} />
         <span>展望</span>
       </button>
+
+      <button onClick={() => navigate("/category/amusement")}>
+        <LuFerrisWheel size={25} />
+        <span>アミューズメント</span>
+      </button>      
 
 
     </div>
@@ -75,11 +82,6 @@ function List() {
           <span>喫茶店</span>
         </button>
 
-        <button onClick={() => navigate("/visited/coffee")}>
-          <PiCoffeeBold size={25} />
-          <span>コーヒー</span>
-        </button>
-
         <button onClick={() => navigate("/visited/bakery")}>
           <LuCroissant size={25} />
           <span>ベーカリー</span>
@@ -89,6 +91,11 @@ function List() {
           <BsForkKnife size={25} />
           <span>レストラン</span>
         </button>
+
+      <button onClick={() => navigate("/category/noodle")}>
+        <PiCoffeeBold size={25} />
+        <span>ラーメン</span>
+      </button>
 
         <button onClick={() => navigate("/visited/nature")}>
           <BsTree size={25} />
@@ -105,6 +112,11 @@ function List() {
           <PiMountainsFill size={25} />
           <span>展望</span>
         </button>
+
+      <button onClick={() => navigate("/category/amusement")}>
+        <PiMountainsFill size={25} />
+        <span>アミューズメント</span>
+      </button>          
 
 
       </div>

@@ -1,3 +1,5 @@
+const BASE_URL = import.meta.env.BASE_URL;
+
 export const cafes = [
   ///ここから自然
   {
@@ -6,7 +8,11 @@ export const cafes = [
     category: "nature",
     area: "新宿区",
     position: [35.686937, 139.709006],
-    images:  ["/images/homerogo.jpg",],
+<<<<<<< HEAD
+    images:  [`${BASE_URL}images/homerogo.png`],
+=======
+    images: [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "自然",
   },
 
@@ -16,7 +22,7 @@ export const cafes = [
     category: "nature",
     area: "渋谷区",
     position: [35.675642, 139.699974],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "自然",
   },
 
@@ -26,7 +32,7 @@ export const cafes = [
     category: "nature",
     area: "渋谷区",
     position: [35.670122, 139.694871],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "自然",
   },
  
@@ -36,7 +42,7 @@ export const cafes = [
     category: "nature",
     area: "中央区",
     position: [35.659675, 139.763359],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "自然",
   },
 
@@ -46,7 +52,7 @@ export const cafes = [
     category: "nature",
     area: " 港区",
     position: [35.63882, 139.719694],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "自然",
   },
 
@@ -56,7 +62,7 @@ export const cafes = [
     category: "nature",
     area: " 武蔵野区",
     position: [35.699946, 139.573695],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "自然",
   },
 
@@ -66,7 +72,7 @@ export const cafes = [
     category: "nature",
     area: " 江戸川区",
     position: [35.641992, 139.860215],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "自然",
   }, 
 
@@ -76,7 +82,7 @@ export const cafes = [
     category: "nature",
     area: "大田区",
     position: [35.580384, 139.785411],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "自然",
   }, 
 
@@ -86,7 +92,7 @@ export const cafes = [
     category: "nature",
     area: "世田谷区",
     position: [35.605247, 139.645613],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "自然",
   },    
 
@@ -96,7 +102,7 @@ export const cafes = [
     category: "nature",
     area: "葛飾区",
     position: [35.784889, 139.870003],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "自然",
   },     
 
@@ -110,7 +116,7 @@ export const cafes = [
     category: "museum",
     area: "台東区",
     position: [35.718944, 139.776489],
-    images:  ["/images/東京国立博物館.jpg",],
+    images:  [`${BASE_URL}images/東京国立博物館.jpg`],
     description: "博物館",
     imageCredit: "Googleマップより",
   },
@@ -121,7 +127,7 @@ export const cafes = [
     category: "museum",
     area: "台東区",
     position: [35.717856, 139.776585],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "博物館",
   },
 
@@ -131,7 +137,7 @@ export const cafes = [
     category: "museum",
     area: "港区",
     position: [35.665361, 139.726405],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "美術館",
   },
 
@@ -141,7 +147,7 @@ export const cafes = [
     category: "museum",
     area: "千代田区",
     position: [35.69063, 139.754606],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "美術館",
   },
 
@@ -151,7 +157,7 @@ export const cafes = [
     category: "museum",
     area: "台東区",
     position: [35.712749, 139.774739],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "美術館",
   },  
 
@@ -161,7 +167,7 @@ export const cafes = [
     category: "museum",
     area: "台東区",
     position: [35.71537, 139.775862],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "美術館",
   },  
 
@@ -171,7 +177,7 @@ export const cafes = [
     category: "museum",
     area: "台東区",
     position: [35.71537, 139.775862],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "美術館",
   }, 
 
@@ -185,7 +191,11 @@ export const cafes = [
     category: "view",
     area: "墨田区",
     position: [35.710082, 139.810754],
-    images:  ["/images/homerogo.jpg",],
+<<<<<<< HEAD
+    images:  [`${BASE_URL}images/homerogo.png`],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "展望",
   },
 
@@ -195,7 +205,7 @@ export const cafes = [
     category: "view",
     area: "豊島区",
     position: [35.729309, 139.718297],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "展望",
   },  
 
@@ -205,7 +215,7 @@ export const cafes = [
     category: "view",
     area: "港区",
     position: [35.660114, 139.729262],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "展望",
   },  
 
@@ -215,7 +225,7 @@ export const cafes = [
     category: "view",
     area: "港区",
     position: [35.664493, 139.762495],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "展望",
   },
 
@@ -225,7 +235,7 @@ export const cafes = [
     category: "view",
     area: "江東区",
     position: [35.617507, 139.780241],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "展望",
   },
  
@@ -235,7 +245,7 @@ export const cafes = [
     category: "view",
     area: "江東区",
     position: [35.64385, 139.66927],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "展望",
   },
 
@@ -245,7 +255,7 @@ export const cafes = [
     category: "view",
     area: "千代田区",
     position: [35.681018, 139.763744],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "展望",
   },  
 
@@ -255,7 +265,7 @@ export const cafes = [
     category: "view",
     area: "渋谷区",
     position: [35.658696, 139.702007],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "展望",
   },  
 
@@ -265,10 +275,38 @@ export const cafes = [
     category: "view",
     area: "千代田区",
     position: [35.679565, 139.765379],
-    images:  ["/images/homerogo.png",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "展望",
   }, 
-    ///ここまで展望  
+    ///ここまで展望
+
+    ///ここからラーメン
+    
+  {
+    id: 20027,
+    name: "炭火焼濃厚中華そば 海富道",
+    category: "noodle",
+    area: "千代田区",
+    position: [35.69359929602015, 139.7709011877308],
+    images:  [`${BASE_URL}images/しーふうどう.jpg`],
+    description: "ラーメン",
+  }, 
+    ///ここまでラーメン
+    
+    ///ここからアミューズメント
+    
+  {
+    id: 20028,
+    name: "サンシャイン水族館",
+    category: "amusement",
+    area: "豊島区",
+    position: [35.7289689803383, 139.72017879208843],
+    images:  [`${BASE_URL}images/しーふうどう.jpg`],
+    description: "水族館",
+  }, 
+    ///ここまでアミューズメント  
+    
+    
 
   ///ここから足立区 
 
@@ -278,7 +316,11 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.74657679970388, 139.80116339404577],
+<<<<<<< HEAD
     images:  ["/images/takuru.jpg",],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "カフェ・喫茶",
   },
   {
@@ -287,7 +329,11 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.74461828414724, 139.804045147145],
+<<<<<<< HEAD
     images:  ["/images/kiki.jpg",],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "カフェ・喫茶",
   },
   {
@@ -296,7 +342,11 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.74349828160191, 139.80219025866762],
+<<<<<<< HEAD
     images:  ["/images/BUoY.jpg",],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "カフェ・喫茶",
   },
   {
@@ -305,7 +355,11 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.74153470192527535,139.7986937417006],
+<<<<<<< HEAD
     images:  ["/images/mils.jpg",],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "カフェ・喫茶",
   },
 
@@ -315,7 +369,11 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.764752566817386, 139.80521162178653],
+<<<<<<< HEAD
     images:  ["/images/きつね.jpg",],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "カフェ・喫茶",
   }, 
   {
@@ -324,7 +382,11 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.76808156956642, 139.77293785081744],
+<<<<<<< HEAD
     images:  ["/images/ogiso.jpg",],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "カフェ・喫茶店",
   },
   {
@@ -333,7 +395,11 @@ export const cafes = [
     category: "bakery",
     area: "足立区",
     position: [35.78122377652729, 139.7737212319573],
+<<<<<<< HEAD
     images:  ["/images/いつぞ.jpg",],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "ベーカリー",
   },   
   {
@@ -342,7 +408,11 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.781699506722006, 139.78897276345475],
+<<<<<<< HEAD
     images:  ["/images/サンクチュアリ.jpg",],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "カフェ・喫茶",
   },   
   {
@@ -351,7 +421,11 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.800175720686006, 139.7982984623274],
+<<<<<<< HEAD
     images:  ["/images/縁側.jpg",],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "カフェ・喫茶",
   }, 
   {
@@ -371,19 +445,27 @@ export const cafes = [
   {
     id: 51,
     name: "ROCA Coffee Rosters",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.71736501267831,139.81575338322745],
-    images:  ["/images/homerogo.jpg",],
+<<<<<<< HEAD
+    images:  [`${BASE_URL}images/homerogo.png`],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "コーヒーショップ・喫茶店",
   },
   {
     id: 52,
     name: "haydEn",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.71225524221233, 139.80943909370612],
-    images:  ["/images/homerogo.jpg",],
+<<<<<<< HEAD
+    images:  [`${BASE_URL}images/homerogo.png`],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -392,25 +474,37 @@ export const cafes = [
     category: "bakery",
     area: "墨田区",
     position: [35.71098178813709, 139.80401030817305],
-    images:  ["/images/homerogo.jpg",],
+<<<<<<< HEAD
+    images:  [`${BASE_URL}images/homerogo.png`],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "ベーカリー",
   },
   {
     id: 54,
     name: "Mr.Bakeman Bake&coffee",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.708827441907374, 139.81498600082057],
-    images:  ["/images/homerogo.jpg",],
+<<<<<<< HEAD
+    images:  [`${BASE_URL}images/homerogo.png`],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "コーヒーショップ・喫茶店",
   },
   {
     id: 55,
     name: "PERK SHOP COFFEE & PLANTS",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.70838351263704, 139.81147217909455],
-    images:  ["/images/homerogo.jpg",],
+<<<<<<< HEAD
+    images:  [`${BASE_URL}images/homerogo.png`],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -419,7 +513,11 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.70451056457074, 139.81472930371817],
-    images:  ["/images/homerogo.jpg",],
+<<<<<<< HEAD
+    images:  [`${BASE_URL}images/homerogo.png`],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "カフェ・喫茶",
   },
   {
@@ -428,16 +526,20 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.70201399460244, 139.81803018048376],
-    images:  ["/images/homerogo.jpg",],
+<<<<<<< HEAD
+    images:  [`${BASE_URL}images/homerogo.png`],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "カフェ・喫茶",
   },
   {
     id: 58,
     name: "私立珈琲小学校 Coffee Elementary School",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.6977021933204, 139.81799167028916],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -446,17 +548,25 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.69800214954656, 139.81184055830968],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
-  
+  {
+    id: 60,
+    name: "Shanty",
+    category: "cafe",
+    area: "足立区",
+    position: [35.74825802362632, 139.8019848837611835],
+    images:  [`${BASE_URL}images/homerogo.png`],
+    description: "コーヒーショップ・喫茶店",
+  },
   {
     id: 61,
     name: "morning vegan waffle & coffee 「mute」",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.694593336425335, 139.80767325462918],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -465,34 +575,34 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.69798603318385, 139.8032566070799],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒー焙煎所",
   },
   {
     id: 63,
     name: "MMC",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.69700278558489, 139.8026526640665],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒーショップ・喫茶店",
   },
   {
     id: 64,
     name: "CHILL OUT COFFEE &...RECORDS",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.69486900976421, 139.8007249945142],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒーショップ・喫茶店",
   },
   {
     id: 65,
     name: "o2 COFFEE CLUB",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.69383102052366, 139.7968169106943],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -501,7 +611,7 @@ export const cafes = [
     category: "bakery",
     area: "墨田区",
     position: [35.7021864021552, 139.79623151516685],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "ベーカリー",
   },
   {
@@ -510,7 +620,7 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.702708355664285, 139.7978320352652],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒー焙煎所",
   },
   {
@@ -519,16 +629,16 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.70487272090671, 139.80011256860243],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
     id: 69,
     name: "I'll",
-    category: "coffee",
+    category: "cafe",
     area: "墨田区",
     position: [35.70552861671571, 139.79719140574178],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒーショップ・喫茶店",
   },
 
@@ -542,7 +652,7 @@ export const cafes = [
     category: "cafe",
     area: "江東区",
     position: [35.700886194635196, 139.83416212858134],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -551,25 +661,34 @@ export const cafes = [
     category: "bakery",
     area: "江東区",
     position: [35.6876624140193, 139.80040744307772],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "ベーカリー",
+  },
+  {
+    id: 102,
+    name: "PARK STAND TOKYO 木場",
+    category: "cafe",
+    area: "江東区",
+    position: [35.67616032235468, 139.80660391425874],
+    images:  [`${BASE_URL}images/homerogo.png`],
+    description: "カフェ・喫茶",
   },
   {
     id: 103,
     name: "MONNAKA COFFEE",
-    category: "coffee",
+    category: "cafe",
     area: "江東区",
     position: [35.67261107541043, 139.79558138820028],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
     id: 104,
     name: "ブルーボトルコーヒー 豊洲パークカフェ",
-    category: "coffee",
+    category: "cafe",
     area: "江東区",
     position: [35.65363949467704, 139.79331238716418],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒーショップ・喫茶店",
   },                       
   {
@@ -578,7 +697,7 @@ export const cafes = [
     category: "cafe",
     area: "江東区",
     position: [35.64410658946624, 139.82438291142014],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -587,7 +706,7 @@ export const cafes = [
     category: "cafe",
     area: "江東区",
     position: [35.6275556840388, 139.77253749420356],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   }, 
  
@@ -598,10 +717,14 @@ export const cafes = [
   {
     id: 150,
     name: "TAWKS",
-    category: "coffee",
+    category: "cafe",
     area: "葛飾区",
     position: [35.76364206526425, 139.83966633006796],
-    images:  ["/images/homerogo.jpg",],
+<<<<<<< HEAD
+    images:  [`${BASE_URL}images/homerogo.png`],
+=======
+    images:  [`${BASE_URL}images/homerogo.png`],
+>>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "コーヒーショップ・喫茶店",
   }, 
   {
@@ -610,7 +733,7 @@ export const cafes = [
     category: "cafe",
     area: "葛飾区",
     position: [35.764815980847885, 139.84875656815976],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   }, 
   {
@@ -619,7 +742,7 @@ export const cafes = [
     category: "restaurant",
     area: "葛飾区",
     position: [35.76841951710792, 139.86806283913657],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   }, 
   {
@@ -628,7 +751,7 @@ export const cafes = [
     category: "cafe",
     area: "葛飾区",
     position: [35.75323398879645, 139.8513672636453],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   }, 
 
@@ -639,10 +762,10 @@ export const cafes = [
   {
     id: 200,
     name: "coffee house takizawake",
-    category: "coffee",
+    category: "cafe",
     area: "江戸川区",
     position: [35.74341182588929, 139.8900643582228],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒーショップ・喫茶店",
   }, 
 
@@ -658,7 +781,7 @@ export const cafes = [
     category: "cafe",
     area: "北区",
     position: [35.76279104278823, 139.72024361161914],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -667,7 +790,7 @@ export const cafes = [
     category: "cafe",
     area: "北区",
     position: [35.76130080626927, 139.7179159564252],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },  
   {
@@ -676,7 +799,7 @@ export const cafes = [
     category: "cafe",
     area: "北区",
     position: [35.75692888501654, 139.73930380891574],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒー焙煎所",
   },
   {
@@ -685,7 +808,7 @@ export const cafes = [
     category: "cafe",
     area: "北区",
     position: [35.74348675647755, 139.7461624440663],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 
@@ -699,7 +822,7 @@ export const cafes = [
     category: "kissa",
     area: "練馬区",
     position: [35.74130272298908, 139.65593270223067],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "洋菓子店",
   },
 
@@ -713,7 +836,7 @@ export const cafes = [
     category: "cafe",
     area: "豊島区",
     position: [35.73309551964873, 139.70384877758937],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -722,7 +845,7 @@ export const cafes = [
     category: "cafe",
     area: "豊島区",
     position: [35.72898572937235, 139.7092540657096],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -731,7 +854,7 @@ export const cafes = [
     category: "cafe",
     area: "豊島区",
     position: [35.726421881324754, 139.71217393205464],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -740,25 +863,25 @@ export const cafes = [
     category: "cafe",
     area: "豊島区",
     position: [35.72647366246738, 139.71807050978902],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
     id: 354,
     name: "iZ COFFEE ROASTER",
-    category: "coffee",
+    category: "cafe",
     area: "豊島区",
     position: [35.73071466039908, 139.72448267822594],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒーショップ・喫茶店",
   },
   {
     id: 355,
     name: "signe",
-    category: "coffee",
+    category: "cafe",
     area: "豊島区",
     position: [35.738739375960385, 139.7461561743596],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -767,7 +890,7 @@ export const cafes = [
     category: "cafe",
     area: "豊島区",
     position: [35.73832791703761, 139.74853304676745],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 
@@ -778,10 +901,10 @@ export const cafes = [
   {
     id: 400,
     name: "八百コーヒー店",
-    category: "coffee",
+    category: "cafe",
     area: "文京区",
     position: [35.72760931462276, 139.7456837592029],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -790,7 +913,7 @@ export const cafes = [
     category: "cafe",
     area: "文京区",
     position: [35.726319229314704, 139.75566264967583],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -799,7 +922,7 @@ export const cafes = [
     category: "cafe",
     area: "文京区",
     position: [35.72517941179584, 139.764126387828],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -808,16 +931,16 @@ export const cafes = [
     category: "cafe",
     area: "文京区",
     position: [35.719799836038796, 139.76287450490508],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
     id: 404,
     name: "COFFEE STAIN - 根津 -",
-    category: "coffee",
+    category: "cafe",
     area: "文京区",
     position: [35.71777353487007, 139.764772038255],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -826,7 +949,7 @@ export const cafes = [
     category: "cafe",
     area: "文京区",
     position: [35.71832802647161, 139.76522740551766],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -835,7 +958,7 @@ export const cafes = [
     category: "restaurant",
     area: "文京区",
     position: [35.70450973685989, 139.75626423763444],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "ブランチ・レストラン",
   },
 
@@ -850,7 +973,7 @@ export const cafes = [
     category: "cafe",
     area: "板橋区",
     position: [35.74682465095454, 139.7164077598854],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 
@@ -861,10 +984,10 @@ export const cafes = [
   {
     id: 500,
     name: "nido",
-    category: "coffee",
+    category: "cafe",
     area: "杉並区",
     position: [35.717486592845425, 139.58859416728404],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒースタンド",
   },  
   {
@@ -873,7 +996,7 @@ export const cafes = [
     category: "cafe",
     area: "杉並区",
     position: [35.70125274161524, 139.64752677631108],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -882,7 +1005,7 @@ export const cafes = [
     category: "cafe",
     area: "杉並区",
     position: [35.70380326017269, 139.6519156252309],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -891,7 +1014,7 @@ export const cafes = [
     category: "cafe",
     area: "杉並区",
     position: [35.705682454145276, 139.6553533118214],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },      
   {
@@ -900,7 +1023,7 @@ export const cafes = [
     category: "cafe",
     area: "杉並区",
     position: [35.707988554917776, 139.64980293420103],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },  
   {
@@ -909,7 +1032,7 @@ export const cafes = [
     category: "cafe",
     area: "杉並区",
     position: [35.66768496663404, 139.6384739408805],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
  
@@ -923,7 +1046,7 @@ export const cafes = [
     category: "cafe",
     area: "中野区",
     position: [35.70937296936628, 139.65137504807714],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },  
   {
@@ -932,16 +1055,16 @@ export const cafes = [
     category: "bakery",
     area: "中野区",
     position: [35.71445287607182, 139.6661341860655],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "ベーカリー",
   },  
   {
     id: 552,
     name: "Butter Coffee Stand",
-    category: "coffee",
+    category: "cafe",
     area: "中野区",
     position: [35.7100803100654, 139.6646696923199],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -950,16 +1073,16 @@ export const cafes = [
     category: "cafe",
     area: "中野区",
     position: [35.70953862649058, 139.66579181018],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
     id: 554,
     name: "LOU",
-    category: "coffee",
+    category: "cafe",
     area: "中野区",
     position: [35.7091716609905, 139.66653401982134],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "コーヒーショップ・喫茶店",
   },  
   {
@@ -968,7 +1091,7 @@ export const cafes = [
     category: "cafe",
     area: "中野区",
     position: [35.7028874637743, 139.68545421859898],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 
@@ -981,7 +1104,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.66654233159445, 139.64181313299053],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -990,7 +1113,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.65691684548391, 139.64512238873408],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -999,7 +1122,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.66340868651867, 139.66532947984902],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1008,7 +1131,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.66296047701528, 139.66636860236343],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   }, 
   {
@@ -1017,7 +1140,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.66298464254926, 139.66679412768335],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   }, 
   {
@@ -1026,7 +1149,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.66333812176572, 139.66986417970637],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1035,7 +1158,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.66398785836966, 139.6697543529446],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1044,7 +1167,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.6618771049675, 139.66873762000145],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1053,7 +1176,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.660140959098285, 139.66500556923063],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1062,7 +1185,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.65937725487706, 139.66446325814792],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },   
   {
@@ -1071,8 +1194,8 @@ export const cafes = [
     category: "kissa",
     area: "世田谷区",
     position: [35.65963083335335, 139.66672572977433],
-    images:  ["/images/homerogo.jpg",],
-    description: "喫茶店",
+    images:  [`${BASE_URL}images/homerogo.png`],
+    description: "カフェ・喫茶",
   },
   {
     id: 611,
@@ -1080,7 +1203,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.65918013159627, 139.66756005260868],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "喫茶店",
   },
   {
@@ -1089,7 +1212,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.65331208167317, 139.67208961556727],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   }, 
   {
@@ -1098,7 +1221,7 @@ export const cafes = [
     category: "bakery",
     area: "世田谷区",
     position: [35.64968162109682, 139.6676220708273],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "ベーカリー",
   }, 
   {
@@ -1107,7 +1230,16 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.64806026137865, 139.66881913774645],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
+    description: "カフェ・喫茶",
+  },
+  {
+    id: 615,
+    name: "SOMEWHERE",
+    category: "cafe",
+    area: "世田谷区",
+    position: [35.6464147932616, 139.67077930475267],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   
@@ -1117,7 +1249,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.64470771023262, 139.67918707312342],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1126,7 +1258,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.640941552858955, 139.68517223135936],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1135,7 +1267,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.64320501682607, 139.66983385199086],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   }, 
   {
@@ -1144,7 +1276,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.64267119616137, 139.668427504252],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1153,7 +1285,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.642558246811944, 139.67043227714223],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1162,7 +1294,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.63905495346564, 139.66832719876885],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1171,7 +1303,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.6398845590564, 139.66439651565304],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1180,7 +1312,25 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.64214975047869, 139.66068995388915],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
+    description: "カフェ・喫茶",
+  },
+  {
+    id: 624,
+    name: "McQUEEN COFFEE SHOP",
+    category: "cafe",
+    area: "世田谷区",
+    position: [35.643714226244356, 139.6551603020187],
+    images:  [`${BASE_URL}images/homerogo.png`],
+    description: "カフェ・喫茶",
+  },
+  {
+    id: 625,
+    name: "喫茶 mammal",
+    category: "cafe",
+    area: "世田谷区",
+    position: [35.643472055633126, 139.64945491826728],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1189,7 +1339,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.64274706161752, 139.64757784242903],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },     
 
@@ -1199,7 +1349,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.64313378706993, 139.64479461437074],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1208,7 +1358,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.652672694010725, 139.637940884753],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   }, 
   {
@@ -1217,7 +1367,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.632921149406606, 139.64580087050314],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   }, 
   {
@@ -1226,7 +1376,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.6250189844479, 139.65558315141325],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   }, 
   {
@@ -1235,7 +1385,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.59975042237825, 139.66976503392104],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   }, 
   {
@@ -1244,7 +1394,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.60804978302706, 139.6501478044779],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   }, 
   {
@@ -1253,7 +1403,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.628430776694195, 139.63603462247212],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   }, 
   {
@@ -1262,7 +1412,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.608325759489425, 139.63051827235782],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   }, 
   {
@@ -1271,7 +1421,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.6181816971721, 139.61801783693284],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   }, 
   {
@@ -1280,7 +1430,7 @@ export const cafes = [
     category: "cafe",
     area: "世田谷区",
     position: [35.61664519390327, 139.6137907300458],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 
@@ -1294,7 +1444,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.65534976841954, 139.687050557729],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 {
@@ -1303,7 +1453,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.65396388959106, 139.68904524529063],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 652,
@@ -1311,7 +1461,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.651757294288785, 139.69129160051668],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 653,
@@ -1319,7 +1469,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.65014872631927, 139.69083291865465],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 654,
@@ -1327,7 +1477,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.65016834319694, 139.69123124764008],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 655,
@@ -1335,7 +1485,7 @@ export const cafes = [
     category: "restaurant",
     area: "目黒区",
     position: [35.64871668123846, 139.6919675527343],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 656,
@@ -1343,7 +1493,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.64964637431426, 139.687558866944],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 657,
@@ -1351,7 +1501,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.65053902086359, 139.686605436047],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 658,
@@ -1359,7 +1509,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.65055630208726, 139.6859514688792],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 659,
@@ -1367,7 +1517,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.65022887278424, 139.68534574316672],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1376,7 +1526,7 @@ export const cafes = [
     category: "restaurant",
     area: "目黒区",
     position: [35.650264648598196, 139.68526355962416],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 661,
@@ -1384,7 +1534,7 @@ export const cafes = [
     category: "restaurant",
     area: "目黒区",
     position: [35.64808687592879, 139.6954581434173],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 662,
@@ -1392,7 +1542,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.64804155865686, 139.6954141165168],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 663,
@@ -1400,7 +1550,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.6474008543308, 139.6954761470319],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 664,
@@ -1408,7 +1558,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.64636520107533, 139.69675060246473],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 665,
@@ -1416,7 +1566,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.646562469387675, 139.69807225994634],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 666,
@@ -1424,7 +1574,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.6446472299723, 139.6973287540848],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 667,
@@ -1432,7 +1582,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.644623409603106, 139.69842795653423],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 668,
@@ -1440,7 +1590,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.64443284644633, 139.69935128659867],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 669,
@@ -1448,7 +1598,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.64374544284094, 139.6977579016833],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 670,
@@ -1456,7 +1606,7 @@ export const cafes = [
     category: "restaurant",
     area: "目黒区",
     position: [35.64558597741231, 139.70184642311804],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 671,
@@ -1464,7 +1614,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.64381715276978, 139.70181700929484],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 672,
@@ -1472,7 +1622,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.642858555009646, 139.6990490142242],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 673,
@@ -1480,7 +1630,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.64128085128319, 139.69506521855868],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1489,7 +1639,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.638415270586215, 139.69216077324353],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1498,7 +1648,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.63797440290822, 139.6924885122056],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 676,
@@ -1506,7 +1656,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.63713858459267, 139.69226248533522],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 677,
@@ -1514,7 +1664,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.638669234974245, 139.69793579537955],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 678,
@@ -1522,7 +1672,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.63860682683168, 139.697981171503],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 679,
@@ -1530,7 +1680,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.635628954398726, 139.70133112759507],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 680,
@@ -1538,7 +1688,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.63188805687863, 139.68639902498134],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 {
@@ -1547,7 +1697,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.62968242367119, 139.68784945225434],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 682,
@@ -1555,7 +1705,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.629374481538385, 139.68601554446275],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 683,
@@ -1563,7 +1713,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.628898942412825, 139.6889116061794],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 684,
@@ -1571,7 +1721,7 @@ export const cafes = [
     category: "restaurant",
     area: "目黒区",
     position: [35.62847180004894, 139.68503664932],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 685,
@@ -1579,7 +1729,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.6281046532636, 139.6846790544193],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 686,
@@ -1587,7 +1737,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.62738565259159, 139.68426499716585],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 687,
@@ -1595,7 +1745,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.628127712642076, 139.68583590480478],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 688,
@@ -1603,7 +1753,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.621041122659996, 139.68158556315475],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 689,
@@ -1611,7 +1761,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.62282019840669, 139.6735749033669],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 690,
@@ -1619,7 +1769,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.6087137245816, 139.66888949268775],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 691,
@@ -1627,7 +1777,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.60818250645637, 139.6660528115776],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 692,
@@ -1635,7 +1785,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.60736623758302, 139.66788549882025],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 693,
@@ -1643,7 +1793,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.607210756855004, 139.66669026801543],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 694,
@@ -1651,7 +1801,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.618533636948136, 139.69913021865287],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 695,
@@ -1659,7 +1809,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.62842749330999, 139.6940458639843],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -1668,7 +1818,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.63163700831736, 139.6999317158154],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 697,
@@ -1676,7 +1826,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.631402446322504, 139.70280971210784],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 698,
@@ -1684,7 +1834,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.633606446462785, 139.71016652504056],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 699,
@@ -1692,7 +1842,7 @@ export const cafes = [
     category: "cafe",
     area: "目黒区",
     position: [35.63112844036683, 139.71231045386867],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
     ///ここまで目黒区
@@ -1705,7 +1855,7 @@ export const cafes = [
     category: "restaurant",
     area: "太田区",
     position: [35.596659819909235, 139.66692509731095],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -1714,7 +1864,7 @@ export const cafes = [
     category: "cafe",
     area: "太田区",
     position: [35.58695974655467, 139.68287581764181],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 702,
@@ -1722,7 +1872,7 @@ export const cafes = [
     category: "cafe",
     area: "太田区",
     position: [35.573935460910604, 139.70142388615125],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 703,
@@ -1730,7 +1880,7 @@ export const cafes = [
     category: "cafe",
     area: "太田区",
     position: [35.57689242760596, 139.70646525933662],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 704,
@@ -1738,7 +1888,7 @@ export const cafes = [
     category: "cafe",
     area: "太田区",
     position: [35.57002482248591, 139.71737091195422],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 705,
@@ -1746,7 +1896,7 @@ export const cafes = [
     category: "cafe",
     area: "太田区",
     position: [35.561871041910315, 139.72900324870417],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 706,
@@ -1754,7 +1904,7 @@ export const cafes = [
     category: "kissa",
     area: "太田区",
     position: [35.586058886144244, 139.7268160653046],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "喫茶店",
 },{
     id: 707,
@@ -1762,7 +1912,7 @@ export const cafes = [
     category: "restaurant",
     area: "太田区",
     position: [35.542922818035514, 139.79001367858336],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },
 
@@ -1776,7 +1926,7 @@ export const cafes = [
     category: "cafe",
     area: "品川区",
     position: [35.627754076187514, 139.71200425579826],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -1785,7 +1935,7 @@ export const cafes = [
     category: "cafe",
     area: "品川区",
     position: [35.632790241592886, 139.71542542765545],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 752,
@@ -1793,7 +1943,7 @@ export const cafes = [
     category: "restaurant",
     area: "品川区",
     position: [35.63340148176718, 139.71745421617115],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 753,
@@ -1801,7 +1951,7 @@ export const cafes = [
     category: "cafe",
     area: "品川区",
     position: [35.622469527259724, 139.72152928274275],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 754,
@@ -1809,7 +1959,7 @@ export const cafes = [
     category: "cafe",
     area: "品川区",
     position: [35.62196119753274, 139.74803381923056],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 755,
@@ -1817,7 +1967,7 @@ export const cafes = [
     category: "cafe",
     area: "品川区",
     position: [35.61641789940054, 139.7108672160311],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 756,
@@ -1825,7 +1975,7 @@ export const cafes = [
     category: "cafe",
     area: "品川区",
     position: [35.610045186930684, 139.70822229731002],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 757,
@@ -1833,7 +1983,7 @@ export const cafes = [
     category: "cafe",
     area: "品川区",
     position: [35.6045666824513, 139.70245086367476],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 758,
@@ -1841,7 +1991,7 @@ export const cafes = [
     category: "cafe",
     area: "品川区",
     position: [35.60335351232454, 139.70675969205547],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 
@@ -1854,7 +2004,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.70717818984431, 139.7379452066471],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -1863,7 +2013,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.70473784444403, 139.73718598130623],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -1872,7 +2022,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.70483568012811, 139.7346415413367],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 803,
@@ -1880,7 +2030,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.70201090649546, 139.74118084118035],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 804,
@@ -1888,7 +2038,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.70002920199309, 139.74275773904228],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 805,
@@ -1896,7 +2046,7 @@ export const cafes = [
     category: "restaurant",
     area: "新宿区",
     position: [35.700232221473726, 139.73934704266432],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 806,
@@ -1904,7 +2054,7 @@ export const cafes = [
     category: "restaurant",
     area: "新宿区",
     position: [35.70486208390556, 139.7309077447231],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 807,
@@ -1912,7 +2062,7 @@ export const cafes = [
     category: "kissa",
     area: "新宿区",
     position: [35.685834081208526, 139.7288072934378],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "喫茶店",
 },{
     id: 808,
@@ -1920,7 +2070,7 @@ export const cafes = [
     category: "restaurant",
     area: "新宿区",
     position: [35.68428400948382, 139.71792098989624],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 809,
@@ -1928,7 +2078,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.68336535607103, 139.71615380110921],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 810,
@@ -1936,7 +2086,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.702917013092055, 139.7200998899654],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 811,
@@ -1944,7 +2094,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.710722064373485, 139.7126037073258],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -1953,7 +2103,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.71156807587331, 139.71039605705283],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -1962,7 +2112,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.72329591608903, 139.70240742382637],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 814,
@@ -1970,7 +2120,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.706354390093864, 139.6941728386189],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 815,
@@ -1978,7 +2128,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.70449674855984, 139.69729168792256],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 816,
@@ -1986,7 +2136,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.70118942879298, 139.69977819581848],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 817,
@@ -1994,7 +2144,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.70147144636974, 139.70206792179255],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 818,
@@ -2002,7 +2152,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.70142116791966, 139.7029609126237],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 819,
@@ -2010,7 +2160,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.70041964944781, 139.70303049054988],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 820,
@@ -2018,7 +2168,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.7015131168306, 139.70439101484786],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 821,
@@ -2026,7 +2176,7 @@ export const cafes = [
     category: "restaurant",
     area: "新宿区",
     position: [35.69946439390127, 139.70136978666483],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 822,
@@ -2034,7 +2184,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.700183349356784, 139.70426129126258],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 823,
@@ -2042,7 +2192,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.699773710365555, 139.7040414129328],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 824,
@@ -2050,7 +2200,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.699199135268515, 139.70410692474525],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 825,
@@ -2058,7 +2208,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.698339053603405, 139.70261905169312],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 826,
@@ -2066,7 +2216,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.69991416819194, 139.70764286685488],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 827,
@@ -2074,7 +2224,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.69918565898574, 139.7103633941531],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 828,
@@ -2082,7 +2232,7 @@ export const cafes = [
     category: "restaurant",
     area: "新宿区",
     position: [35.69665390247182, 139.70550594325263],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 829,
@@ -2090,7 +2240,7 @@ export const cafes = [
     category: "喫茶",
     area: "新宿区",
     position: [35.6926891456169, 139.70069884282273],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "喫茶店",
 },{
     id: 830,
@@ -2098,7 +2248,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.69125622716977, 139.70110847697555],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 831,
@@ -2106,7 +2256,7 @@ export const cafes = [
     category: "喫茶",
     area: "新宿区",
     position: [35.69021162134353, 139.7024520899511],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "喫茶店",
 },{
     id: 832,
@@ -2114,7 +2264,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.6915413905925, 139.70588530077364],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 833,
@@ -2122,7 +2272,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.690069445387024, 139.70787047620615],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 834,
@@ -2130,7 +2280,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.68936239198954, 139.70679567739177],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 835,
@@ -2138,7 +2288,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.692647022378004, 139.71270606871462],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 836,
@@ -2146,7 +2296,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.690158608184475, 139.7104808491689],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 837,
@@ -2154,7 +2304,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.68897409828386, 139.70968843606207],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 838,
@@ -2162,7 +2312,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.688344998477525, 139.71057143856007],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 839,
@@ -2170,7 +2320,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.68813110341315, 139.71090191902715],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 840,
@@ -2178,7 +2328,7 @@ export const cafes = [
     category: "restaurant",
     area: "新宿区",
     position: [35.68817621783546, 139.71014131859454],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 841,
@@ -2186,7 +2336,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.689892973552574, 139.71453210315792],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 842,
@@ -2194,7 +2344,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.68949430636604, 139.7147168633696],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 843,
@@ -2202,7 +2352,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.695309861205175, 139.6976746611405],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 844,
@@ -2210,7 +2360,7 @@ export const cafes = [
     category: "restaurant",
     area: "新宿区",
     position: [35.693045522787926, 139.69532530279022],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 845,
@@ -2218,7 +2368,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.69331331410091, 139.6886874344654],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 846,
@@ -2226,7 +2376,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.68887708405258, 139.68788179355028],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 847,
@@ -2234,7 +2384,7 @@ export const cafes = [
     category: "cafe",
     area: "新宿区",
     position: [35.688947060408786, 139.6971460989398],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
     ///ここまで新宿区
@@ -2246,7 +2396,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.65924368186307, 139.7020891390485],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2255,7 +2405,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.68634596385964, 139.70052798066058],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },
 {
@@ -2264,7 +2414,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.683583896822064, 139.6960159109685],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2273,7 +2423,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.682421922151605, 139.69970285203925],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2282,7 +2432,7 @@ export const cafes = [
     category: "",
     area: "渋谷区",
     position: [35.679281256410086, 139.69067308060735],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2291,7 +2441,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.68091475921229, 139.67665834032908],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2300,7 +2450,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.6747793503819, 139.67951039637143],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2309,7 +2459,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.67093297683273, 139.68073486969888],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2318,7 +2468,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66851512343672, 139.6797999338759],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2327,7 +2477,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66836356899519, 139.6799777397462],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2336,7 +2486,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66903783454783, 139.6807040968278],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2345,7 +2495,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66938705177967, 139.68104713487142],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2354,7 +2504,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.67008800805669, 139.68475027784794],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2363,7 +2513,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.670656110436255, 139.68615095307683],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2372,7 +2522,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.670012843903535, 139.6875429068228],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2381,7 +2531,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66947301726715, 139.68903173806274],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2390,7 +2540,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66895283297238, 139.68955036848473],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2399,7 +2549,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.669020684627, 139.69010470312944],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2408,7 +2558,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66674456561806, 139.691551185431],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2417,7 +2567,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.66680871494566, 139.69235283681584],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },
 {
@@ -2426,7 +2576,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.6666380579876, 139.69237924695224],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2435,7 +2585,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66627465287823, 139.691814085966],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2444,7 +2594,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.66642714055178, 139.69239718929106],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },
 {
@@ -2453,7 +2603,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.666078590723465, 139.69195687757968],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2462,7 +2612,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66256372812202, 139.68733245881887],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2471,7 +2621,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.65935395287086, 139.6941034032214],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2480,7 +2630,7 @@ export const cafes = [
     category: "retaurant",
     area: "渋谷区",
     position: [35.65773110841789, 139.69492462519506],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },
 {
@@ -2489,7 +2639,7 @@ export const cafes = [
     category: "retaurant",
     area: "渋谷区",
     position: [35.65749183659346, 139.69556951158177],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },
 {
@@ -2498,7 +2648,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.658189948286335, 139.6961736408657],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2507,7 +2657,7 @@ export const cafes = [
     category: "kissa",
     area: "渋谷区",
     position: [35.65898101247608, 139.6974183844912],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "喫茶店",
 },
 {
@@ -2516,7 +2666,7 @@ export const cafes = [
     category: "kissa",
     area: "渋谷区",
     position: [35.657573112523565, 139.69876843731743],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "喫茶店",
 },
 {
@@ -2525,7 +2675,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.65988820863422, 139.697193477967],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2534,7 +2684,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.65988177108338, 139.69734717797735],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2543,7 +2693,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.660254723101275, 139.69818128181853],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2552,7 +2702,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66063523030003, 139.69818128181853],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2561,7 +2711,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.660127886964304, 139.6990748665547],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2570,7 +2720,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.661227622938796, 139.69708745508626],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },
 {
@@ -2579,7 +2729,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.662450105298355, 139.69696043956029],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },
 {
@@ -2588,7 +2738,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66263097890332, 139.6974988538412],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2597,7 +2747,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.663643119318124, 139.69876196808252],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 940,
@@ -2605,7 +2755,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66170414944466, 139.70016488303],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 941,
@@ -2613,7 +2763,7 @@ export const cafes = [
     category: "retaurant",
     area: "渋谷区",
     position: [35.657179440192216, 139.701912376692],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 942,
@@ -2621,7 +2771,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.656542126401334, 139.70247390911067],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 943,
@@ -2629,7 +2779,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.65596761483621, 139.70269837452375],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 944,
@@ -2637,7 +2787,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.65585954065853, 139.69976358995504],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 945,
@@ -2645,7 +2795,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.65435840028507, 139.7023492821267],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 946,
@@ -2653,7 +2803,7 @@ export const cafes = [
     category: "retaurant",
     area: "渋谷区",
     position: [35.65355649204007, 139.705093203468],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 947,
@@ -2661,7 +2811,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.65172844106926, 139.7056842049213],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 948,
@@ -2669,7 +2819,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.651557734546834, 139.70123998108153],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 949,
@@ -2677,7 +2827,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.651316997132625, 139.7016914306999],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 950,
@@ -2685,7 +2835,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.65048014238148, 139.70259432993666],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 951,
@@ -2693,7 +2843,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.64857866718057, 139.69938415159268],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 952,
@@ -2701,7 +2851,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.64850659380451, 139.70289712884352],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 953,
@@ -2709,7 +2859,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.64677426812515, 139.70291261282486],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 954,
@@ -2717,7 +2867,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.64484324007078, 139.70477864671787],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 955,
@@ -2725,7 +2875,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.64551748419254, 139.70637218451975],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2734,7 +2884,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.64958502344795, 139.7052185503489],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 957,
@@ -2742,7 +2892,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.64982529417914, 139.70545413267158],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 958,
@@ -2750,7 +2900,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.64889946634989, 139.70613328959615],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 959,
@@ -2758,7 +2908,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.64550208439706, 139.71032108117964],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 960,
@@ -2766,7 +2916,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.64376144387043, 139.71052546898858],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 961,
@@ -2774,7 +2924,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.64775304724525, 139.70825654516693],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 962,
@@ -2782,7 +2932,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.64652767858274, 139.70967754584066],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 963,
@@ -2790,7 +2940,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.64529523629828, 139.70850853123096],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 964,
@@ -2798,7 +2948,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.64445743641283, 139.70936969344],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 965,
@@ -2806,7 +2956,7 @@ export const cafes = [
     category: "kissa",
     area: "渋谷区",
     position: [35.68106018707925, 139.70739246068047],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "喫茶店",
 },{
     id: 966,
@@ -2814,7 +2964,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.67889733984444, 139.70643387353448],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 967,
@@ -2822,7 +2972,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.67952241917399, 139.70973159824825],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 968,
@@ -2830,7 +2980,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.67690206463415, 139.70668619559865],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 969,
@@ -2838,7 +2988,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.67679493119192, 139.71008326684694],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 970,
@@ -2846,7 +2996,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.67473914235606, 139.7090344463196],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 971,
@@ -2854,7 +3004,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.67400465562387, 139.7065213836012],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 972,
@@ -2862,7 +3012,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.67362194345973, 139.7107277872001],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 973,
@@ -2870,7 +3020,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.673471591743755, 139.708086165833],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 974,
@@ -2878,7 +3028,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.673088877046624, 139.7098696809555],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 975,
@@ -2886,7 +3036,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.672678823548964, 139.71232622065259],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 976,
@@ -2894,7 +3044,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.671906797867, 139.70970509728724],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -2903,7 +3053,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.671688277855246, 139.71214451580863],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 978,
@@ -2911,7 +3061,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.670072539147405, 139.71422728798086],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 979,
@@ -2919,7 +3069,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66795204050175, 139.71136037877042],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 980,
@@ -2927,7 +3077,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66647271306613, 139.71102063088688],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 981,
@@ -2935,7 +3085,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66664948948261, 139.71007773511406],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 982,
@@ -2943,7 +3093,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.669186110099616, 139.7082390949428],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 983,
@@ -2951,7 +3101,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66922551215913, 139.7073037187662],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 984,
@@ -2959,7 +3109,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66853315883771, 139.70753236627203],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 985,
@@ -2967,7 +3117,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.669073532664385, 139.70633369902353],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 986,
@@ -2975,7 +3125,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.67047376975124, 139.7070761661545],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 987,
@@ -2983,7 +3133,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.669387863221026, 139.70468499078618],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 988,
@@ -2991,7 +3141,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66955075014435, 139.70391268572297],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 989,
@@ -2999,7 +3149,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.670015277692734, 139.7042394301728],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 990,
@@ -3007,7 +3157,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.670015277704614, 139.70348940308259],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 991,
@@ -3015,7 +3165,7 @@ export const cafes = [
     category: "kissa",
     area: "渋谷区",
     position: [35.67119166655813, 139.7041057619763],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "喫茶店",
 },{
     id: 992,
@@ -3023,7 +3173,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.671251993723736, 139.70377159151627],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 993,
@@ -3031,7 +3181,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.671855262872135, 139.70363792333225],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -3040,7 +3190,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.672231242903734, 139.70349700825136],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -3049,7 +3199,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.667946044476736, 139.70430987306074],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },
 {
@@ -3058,7 +3208,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.667089005267265, 139.70395691100765],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },
 {
@@ -3067,7 +3217,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.66623323303854, 139.70469671127762],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },
 {
@@ -3076,7 +3226,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.66657156525329, 139.70799648549243],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },
 {
@@ -3085,7 +3235,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66778385250792, 139.70645779954347],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -3094,7 +3244,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66745266661146, 139.70685098141962],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -3103,7 +3253,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.666415620623816, 139.7050543813901],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 1002,
@@ -3111,7 +3261,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.664649102552595, 139.7022962874264],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 1003,
@@ -3119,7 +3269,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.6643800446078, 139.70394521100482],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 1004,
@@ -3127,7 +3277,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.66089595018536, 139.70242353128432],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 1005,
@@ -3135,7 +3285,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.660993551424774, 139.70762654958335],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 1006,
@@ -3143,7 +3293,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.659948455854774, 139.70684991336057],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 1007,
@@ -3151,7 +3301,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.65787899791753, 139.7044713415323],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 1008,
@@ -3159,7 +3309,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.65744114349852, 139.70764899426433],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -3168,7 +3318,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.65718006602179, 139.70795138767662],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 1010,
@@ -3176,7 +3326,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.655559415825664, 139.70650779039352],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 1011,
@@ -3184,7 +3334,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.65477255321946, 139.70512767368933],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 1012,
@@ -3192,7 +3342,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.65454671140478, 139.70626050495022],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 1013,
@@ -3200,7 +3350,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.65455956915945, 139.70639593609218],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 1014,
@@ -3208,7 +3358,7 @@ export const cafes = [
     category: "kissa",
     area: "渋谷区",
     position: [35.66046428619465, 139.70277729666697],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "喫茶店",
 },{
     id: 1015,
@@ -3216,7 +3366,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.65844832584568, 139.70216498605424],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },
 {
@@ -3225,7 +3375,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.65907653213194, 139.7045294594328],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 1017,
@@ -3233,7 +3383,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.64944812387195, 139.72055594254152],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 1018,
@@ -3241,7 +3391,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.647547969466565, 139.7149547013297],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 1019,
@@ -3249,7 +3399,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.646162501999754, 139.71397378504298],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 1020,
@@ -3257,7 +3407,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.64217154730576, 139.71476903215168],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 1021,
@@ -3265,7 +3415,7 @@ export const cafes = [
     category: "restaurant",
     area: "渋谷区",
     position: [35.6452653543657, 139.71176299781544],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
 },{
     id: 1022,
@@ -3273,7 +3423,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.648114817501295, 139.7109096947422],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 1023,
@@ -3281,7 +3431,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.64295031394587, 139.71358569170678],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 {
@@ -3290,7 +3440,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.64811235995901, 139.72048969006732],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },{
     id: 1025,
@@ -3298,7 +3448,7 @@ export const cafes = [
     category: "cafe",
     area: "渋谷区",
     position: [35.64372090101699, 139.71910574112866],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
 },
 
@@ -3312,7 +3462,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.72778946222348, 139.7653095315551],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3321,7 +3471,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.72348647304826, 139.76870177868022],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3330,7 +3480,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.723570948509256, 139.77013836264084],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3339,7 +3489,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.721167416260336, 139.77075435707894],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3348,7 +3498,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.715826669555135, 139.78252822692636],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3357,7 +3507,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.71392908856046, 139.78072499435746],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3366,7 +3516,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.7114189597793, 139.77909748213673],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3375,7 +3525,7 @@ export const cafes = [
     category: "kissa",
     area: "台東区",
     position: [35.705873762836404, 139.77053522519765],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3384,7 +3534,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70625228349862, 139.77805334625964],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3393,7 +3543,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70186706653624, 139.77600369534292],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3402,7 +3552,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.705005494226356, 139.78316068119378],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3411,7 +3561,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70412419493631, 139.78588474153236],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
  {
@@ -3420,7 +3570,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70311792976743, 139.78422830848763],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3429,7 +3579,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70311792976743, 139.78422830848763],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 {
@@ -3438,7 +3588,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70142370213179, 139.78835229889026],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 {
@@ -3447,7 +3597,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70229410008374, 139.7886886476563],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3456,7 +3606,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70375336624426, 139.7899489166558],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3465,7 +3615,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70405274356082, 139.78971532973281],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   }, 
   {
@@ -3474,7 +3624,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70403065883994, 139.79075423644963],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3483,7 +3633,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70311792976743, 139.78422830848763],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 {
@@ -3492,7 +3642,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70564847663801, 139.79133436212234],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 {
@@ -3501,7 +3651,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.705431536980875, 139.79185935928282],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1072,
@@ -3509,7 +3659,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70519497798, 139.79165668057382],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1073,
@@ -3517,7 +3667,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70468000319559, 139.79204934025609],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1074,
@@ -3525,7 +3675,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70565660535303, 139.79244323374587],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1075,
@@ -3533,7 +3683,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70704941818297, 139.79150332538245],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1076,
@@ -3541,7 +3691,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70833984012545, 139.7946691136675],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1077,
@@ -3549,7 +3699,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.707655660247255, 139.7951832916791],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1078,
@@ -3557,7 +3707,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70990826973117, 139.79546348872242],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1079,
@@ -3565,7 +3715,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.710552895711004, 139.79480564508563],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1080,
@@ -3573,7 +3723,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.711505932193035, 139.7948088620785],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3582,7 +3732,7 @@ export const cafes = [
     category: "kissa",
     area: "台東区",
     position: [35.7128487856019, 139.79697858254693],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 {
@@ -3591,7 +3741,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.71593305762925, 139.79850756297535],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1083,
@@ -3599,7 +3749,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.718068403315314, 139.79756900887708],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1084,
@@ -3607,7 +3757,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.71534368629337, 139.7930318616245],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1085,
@@ -3615,7 +3765,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.71510217550083, 139.78883860383763],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1086,
@@ -3623,7 +3773,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.711047451006785, 139.7814555327818],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1087,
@@ -3631,7 +3781,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70965278250637, 139.78234147847755],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1088,
@@ -3639,7 +3789,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.715836865879716, 139.78737246655126],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1089,
@@ -3647,7 +3797,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.71979520879524, 139.78447189928005],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1090,
@@ -3655,7 +3805,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.72222638470747, 139.7848044888178],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1091,
@@ -3663,7 +3813,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.703497309048906, 139.7914350021551],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1092,
@@ -3671,7 +3821,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.703809970690344, 139.7934490017072],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1093,
@@ -3679,7 +3829,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70287999913085, 139.79135602178056],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1094,
@@ -3687,7 +3837,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70235087250637, 139.79011208087638],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1095,
@@ -3695,7 +3845,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.702141217687604, 139.79036280672926],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1096,
@@ -3703,7 +3853,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70144502418589, 139.7883438740591],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1097,
@@ -3711,7 +3861,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.699719692795625, 139.78184170210457],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3720,7 +3870,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.69836266790219, 139.78404351875776],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 {
@@ -3729,7 +3879,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.70786424325922, 139.77147157110798],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1100,
@@ -3737,7 +3887,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.71116406371657, 139.77526783515083],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1101,
@@ -3745,7 +3895,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.71934594008799, 139.76924659551915],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1102,
@@ -3753,7 +3903,7 @@ export const cafes = [
     category: "cafe",
     area: "台東区",
     position: [35.72372829248821, 139.76749642675077],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 
@@ -3768,7 +3918,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.699433724620725, 139.7770523365921],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3777,7 +3927,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.696540898252614, 139.78032938915723],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1152,
@@ -3785,7 +3935,7 @@ export const cafes = [
     category: "restaurant",
     area: "千代田区",
     position: [35.69724711602648, 139.7700194484066],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1153,
@@ -3793,7 +3943,7 @@ export const cafes = [
     category: "kissa",
     area: "千代田区",
     position: [35.69551458125847, 139.76069158471296],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "喫茶店",
   },{
     id: 1154,
@@ -3801,7 +3951,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.695628837506696, 139.7597956282426],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1155,
@@ -3809,7 +3959,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.69581525523904, 139.75866272462645],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1156,
@@ -3817,7 +3967,7 @@ export const cafes = [
     category: "kissa",
     area: "千代田区",
     position: [35.69557471614794, 139.75859608323725],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "喫茶店",
   },{
     id: 1157,
@@ -3825,7 +3975,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.69521390614585, 139.7591588327453],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1158,
@@ -3833,7 +3983,7 @@ export const cafes = [
     category: "kissa",
     area: "千代田区",
     position: [35.6955919585279, 139.75967727557222],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "喫茶店",
   },{
     id: 1159,
@@ -3841,7 +3991,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.6995328968095, 139.75536555575377],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1160,
@@ -3849,7 +3999,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.701081552506515, 139.75426939312632],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1161,
@@ -3857,7 +4007,7 @@ export const cafes = [
     category: "restaurant",
     area: "千代田区",
     position: [35.70138640244683, 139.75108601672883],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1162,
@@ -3865,7 +4015,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.69626729428814, 139.75209783972642],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1163,
@@ -3873,7 +4023,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.69950910952992, 139.74792129563963],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1164,
@@ -3881,7 +4031,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.69233169425512, 139.7493635222659],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1165,
@@ -3889,7 +4039,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.69139060101639, 139.74688509682403],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1166,
@@ -3897,7 +4047,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.69220098752486, 139.7426685548385],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1167,
@@ -3905,7 +4055,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.6920355170941, 139.742056995314],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1168,
@@ -3913,7 +4063,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.68818485115943, 139.73598574268235],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1169,
@@ -3921,7 +4071,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.683114854158106, 139.73982840372014],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1170,
@@ -3929,7 +4079,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.673725436626356, 139.75917091716727],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1171,
@@ -3937,7 +4087,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.673543564117765, 139.760256996796],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1172,
@@ -3945,7 +4095,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.674791997469384, 139.76265542056456],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1173,
@@ -3953,7 +4103,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.67411571754136, 139.76362092565049],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1174,
@@ -3961,7 +4111,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.678541564005144, 139.767280600524],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1175,
@@ -3969,7 +4119,7 @@ export const cafes = [
     category: "restaurant",
     area: "千代田区",
     position: [35.678490282937695, 139.76500282480637],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1176,
@@ -3977,7 +4127,7 @@ export const cafes = [
     category: "restaurant",
     area: "千代田区",
     position: [35.68105622695876, 139.76405925628166],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1177,
@@ -3985,7 +4135,7 @@ export const cafes = [
     category: "restaurant",
     area: "千代田区",
     position: [35.68247729091749, 139.76450424445295],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -3994,7 +4144,7 @@ export const cafes = [
     category: "cafe",
     area: "千代田区",
     position: [35.68552766544493, 139.76528948102228],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 
@@ -4009,7 +4159,7 @@ export const cafes = [
     category: "kissa",
     area: "中央区",
     position: [35.6701818051637, 139.76506896463627],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "喫茶店",
   },
 {
@@ -4018,7 +4168,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.671771532262845, 139.7614833796178],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -4027,7 +4177,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.672146742737056, 139.76622364456279],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1203,
@@ -4035,7 +4185,7 @@ export const cafes = [
     category: "restaurant",
     area: "中央区",
     position: [35.673716683242056, 139.76594409048582],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1204,
@@ -4043,7 +4193,7 @@ export const cafes = [
     category: "restaurant",
     area: "中央区",
     position: [35.67385491551935, 139.76925012141592],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1205,
@@ -4051,7 +4201,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.6726996813036, 139.76926227594134],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1206,
@@ -4059,7 +4209,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.672272260905046, 139.7728472726828],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1207,
@@ -4067,7 +4217,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.676639734099155, 139.76971001411923],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1208,
@@ -4075,7 +4225,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.67683152376841, 139.77371527059583],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1209,
@@ -4083,7 +4233,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.67371252263082, 139.77575313657636],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1210,
@@ -4091,7 +4241,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.68197226783062, 139.77905821635593],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1211,
@@ -4099,7 +4249,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.68271804456759, 139.77799198165135],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1212,
@@ -4107,7 +4257,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.68340682504891, 139.77860778566273],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1213,
@@ -4115,7 +4265,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.68682827294573, 139.77294457847822],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1214,
@@ -4123,7 +4273,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.68730942158042, 139.7729820202201],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1215,
@@ -4131,7 +4281,7 @@ export const cafes = [
     category: "restaurant",
     area: "中央区",
     position: [35.68854368072095, 139.77454701973352],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1216,
@@ -4139,7 +4289,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.68932659640438, 139.7761233598171],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1217,
@@ -4147,7 +4297,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.6869683302785, 139.7788538234718],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1218,
@@ -4155,7 +4305,7 @@ export const cafes = [
     category: "restaurant",
     area: "中央区",
     position: [35.68642056788848, 139.77992325592862],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1219,
@@ -4163,7 +4313,7 @@ export const cafes = [
     category: "restaurant",
     area: "中央区",
     position: [35.68905366338614, 139.7774288797579],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1220,
@@ -4171,7 +4321,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.69010215157691, 139.77851326944466],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1221,
@@ -4179,7 +4329,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.68697342199173, 139.7824583824169],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1222,
@@ -4187,7 +4337,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.687996631631634, 139.78443184381513],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -4196,7 +4346,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.68404621478465, 139.78931199655588],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1224,
@@ -4204,7 +4354,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.69128624334629, 139.7768809497031],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1225,
@@ -4212,7 +4362,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.69148069631774, 139.77939489757077],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1226,
@@ -4220,7 +4370,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.69155361605556, 139.7813402143638],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1227,
@@ -4228,7 +4378,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.69149151183284, 139.78364581284018],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1228,
@@ -4236,7 +4386,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.6926120213865, 139.7837512179538],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1229,
@@ -4244,7 +4394,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.692483693020286, 139.78631582277376],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1230,
@@ -4252,7 +4402,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.69476604919711, 139.78394216674678],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -4261,7 +4411,7 @@ export const cafes = [
     category: "cafe",
     area: "中央区",
     position: [35.69529897851223, 139.7836350053149],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
  
@@ -4275,7 +4425,7 @@ export const cafes = [
     category: "restaurant",
     area: "港区",
     position: [35.66494919301578, 139.76252082104725],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },
   {
@@ -4284,7 +4434,7 @@ export const cafes = [
     category: "restaurant",
     area: "港区",
     position: [35.66494919301578, 139.76252082104725],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },
   {
@@ -4293,7 +4443,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.665954312180276, 139.75429664215721],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 {
@@ -4302,7 +4452,7 @@ export const cafes = [
     category: "restaurant",
     area: "港区",
     position: [35.66740524134157, 139.74684520435696],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1254,
@@ -4310,7 +4460,7 @@ export const cafes = [
     category: "restaurant",
     area: "港区",
     position: [35.66155971394603, 139.74351576196545],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1255,
@@ -4318,7 +4468,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.65186466664776, 139.75057217639272],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1256,
@@ -4326,7 +4476,7 @@ export const cafes = [
     category: "restaurant",
     area: "港区",
     position: [35.651724480335304, 139.74564756900816],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1257,
@@ -4334,7 +4484,7 @@ export const cafes = [
     category: "kissa",
     area: "港区",
     position: [35.65692595168521, 139.73965880608085],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "喫茶店",
   },{
     id: 1258,
@@ -4342,7 +4492,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.65611762464319, 139.7347214912214],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1259,
@@ -4350,7 +4500,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.64797402176411, 139.7467700133038],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1260,
@@ -4358,7 +4508,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.64503972611081, 139.74540672487245],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1261,
@@ -4366,7 +4516,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.64090215813364, 139.74065564452158],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1262,
@@ -4374,7 +4524,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.63969469560185, 139.74181841182127],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1263,
@@ -4382,7 +4532,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.63659792338828, 139.74012908039825],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1264,
@@ -4390,7 +4540,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.63492629383799, 139.73906119186094],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1265,
@@ -4398,7 +4548,7 @@ export const cafes = [
     category: "kissa",
     area: "港区",
     position: [35.628736019884386, 139.7422834909696],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "喫茶店",
   },{
     id: 1266,
@@ -4406,7 +4556,7 @@ export const cafes = [
     category: "restaurant",
     area: "港区",
     position: [35.6446284667775, 139.73128807814922],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1267,
@@ -4414,7 +4564,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.642264434698944, 139.72863424601434],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1268,
@@ -4422,7 +4572,7 @@ export const cafes = [
     category: "restaurant",
     area: "港区",
     position: [35.63917510684912, 139.72303583974457],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1269,
@@ -4430,7 +4580,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.67481276307686, 139.73664569778228],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1270,
@@ -4438,7 +4588,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.668642281170065, 139.7333579996835],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1271,
@@ -4446,7 +4596,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.6677524391253, 139.73339887256938],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1272,
@@ -4454,7 +4604,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.6650265001897, 139.73221477901734],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1273,
@@ -4462,7 +4612,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.66399332564146, 139.7320475068176],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1274,
@@ -4470,7 +4620,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.6640152941852, 139.73240443313966],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1275,
@@ -4478,7 +4628,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.66369015911326, 139.7315013013836],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1276,
@@ -4486,7 +4636,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.66265485274682, 139.7303974700877],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1277,
@@ -4494,7 +4644,7 @@ export const cafes = [
     category: "restaurant",
     area: "港区",
     position: [35.66119385642028, 139.72967170499177],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1278,
@@ -4502,7 +4652,7 @@ export const cafes = [
     category: "restaurant",
     area: "港区",
     position: [35.666211362125665, 139.7301921182032],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1279,
@@ -4510,7 +4660,7 @@ export const cafes = [
     category: "restaurant",
     area: "港区",
     position: [35.66543488021315, 139.7278272479395],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1280,
@@ -4518,7 +4668,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.66029936361636, 139.7246186161895],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1281,
@@ -4526,7 +4676,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.658669643659614, 139.72354141702115],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1282,
@@ -4534,7 +4684,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.66859381315667, 139.72462027069574],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 {
@@ -4543,7 +4693,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.67119383436906, 139.71645794978528],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1284,
@@ -4551,7 +4701,7 @@ export const cafes = [
     category: "restaurant",
     area: "港区",
     position: [35.67037319813166, 139.71426293652144],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1285,
@@ -4559,7 +4709,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.66703020230247, 139.71625556552215],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1286,
@@ -4567,7 +4717,7 @@ export const cafes = [
     category: "restaurant",
     area: "港区",
     position: [35.66545096304844, 139.71134536108943],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1287,
@@ -4575,7 +4725,7 @@ export const cafes = [
     category: "restaurant",
     area: "港区",
     position: [35.66285516667444, 139.71263263702454],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "レストラン",
   },{
     id: 1288,
@@ -4583,7 +4733,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.66253071806856, 139.71753968661577],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },{
     id: 1289,
@@ -4591,7 +4741,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.662216738953894, 139.7185058580021],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
   {
@@ -4600,7 +4750,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.660384311453285, 139.71445935167785],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
     ///ここまで港区
@@ -4612,7 +4762,7 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.74286775662007, 139.76687483674837],
-    images:  ["/images/homerogo.jpg",],
+    images:  [`${BASE_URL}images/homerogo.png`],
     description: "カフェ・喫茶",
   },
 

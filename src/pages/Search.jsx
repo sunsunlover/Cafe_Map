@@ -40,9 +40,11 @@ const dragStartPosition = useRef(null);
     { label: "コーヒー", value: "coffee" },
     { label: "ベーカリー", value: "bakery" },
     { label: "レストラン", value: "restaurant" },
+    { label: "ラーメン", value: "noodle" },
     { label: "自然", value: "nature" },
     { label: "博物館・美術館", value: "museum" },
     { label: "展望", value: "view" },
+    { label: "アミューズメント", value: "amusement" },
   ];
 
   const areas = [

@@ -39,7 +39,7 @@ function Layout() {
 
 function App() {
   return (
-    <Router>
+    <Router basename="/Cafe_Map">
       <Layout />
     </Router>
   );

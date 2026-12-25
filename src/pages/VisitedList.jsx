@@ -9,7 +9,7 @@ function VisitedList() {
       <h1>行ったところ</h1>
 
       <button onClick={() => navigate("/visited/cafe")}>
-        Cafe
+        カフェ
       </button>
       
      <button onClick={() => navigate("/category/kissa")}>
@@ -21,6 +21,10 @@ function VisitedList() {
       </button>
 
       <button onClick={() => navigate("/visited/restaurant")}>
+        レストラン
+      </button>
+
+      <button onClick={() => navigate("/visited/noodle")}>
         レストラン
       </button>
       
@@ -35,6 +39,10 @@ function VisitedList() {
       <button onClick={() => navigate("/visited/view")}>
         展望
       </button>
+
+      <button onClick={() => navigate("/visited/amusement")}>
+        アミューズメント
+      </button>      
 
     </div>
   );
