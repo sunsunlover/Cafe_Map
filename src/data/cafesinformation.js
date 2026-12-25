@@ -1,5 +1,5 @@
 export const cafes = [
-  ///ここから自然、博物館、夜景（仮）　エラー起きちゃうからとりあえずおいた
+  ///ここから自然
   {
     id: 20001,
     name: "新宿御苑",
@@ -12,26 +12,263 @@ export const cafes = [
 
   {
     id: 20002,
+    name: "明治神宮",
+    category: "nature",
+    area: "渋谷区",
+    position: [35.675642, 139.699974],
+    images:  ["/images/homerogo.png",],
+    description: "自然",
+  },
+
+   {
+    id: 20003,
+    name: "代々木公園",
+    category: "nature",
+    area: "渋谷区",
+    position: [35.670122, 139.694871],
+    images:  ["/images/homerogo.png",],
+    description: "自然",
+  },
+ 
+  {
+    id: 20004,
+    name: "浜離宮恩賜庭園",
+    category: "nature",
+    area: "中央区",
+    position: [35.659675, 139.763359],
+    images:  ["/images/homerogo.png",],
+    description: "自然",
+  },
+
+  {
+    id: 20005,
+    name: "国立科学博物館付属 自然教育園",
+    category: "nature",
+    area: " 港区",
+    position: [35.63882, 139.719694],
+    images:  ["/images/homerogo.png",],
+    description: "自然",
+  },
+
+  {
+    id: 20006,
+    name: "井の頭恩賜公園",
+    category: "nature",
+    area: " 武蔵野区",
+    position: [35.699946, 139.573695],
+    images:  ["/images/homerogo.png",],
+    description: "自然",
+  },
+
+  {
+    id: 20007,
+    name: "葛西臨海公園",
+    category: "nature",
+    area: " 江戸川区",
+    position: [35.641992, 139.860215],
+    images:  ["/images/homerogo.png",],
+    description: "自然",
+  }, 
+
+  {
+    id: 20008,
+    name: "城南島海浜公園",
+    category: "nature",
+    area: "大田区",
+    position: [35.580384, 139.785411],
+    images:  ["/images/homerogo.png",],
+    description: "自然",
+  }, 
+
+  {
+    id: 20009,
+    name: "等々力渓谷",
+    category: "nature",
+    area: "世田谷区",
+    position: [35.605247, 139.645613],
+    images:  ["/images/homerogo.png",],
+    description: "自然",
+  },    
+
+  {
+    id: 20010,
+    name: "水元公園",
+    category: "nature",
+    area: "葛飾区",
+    position: [35.784889, 139.870003],
+    images:  ["/images/homerogo.png",],
+    description: "自然",
+  },     
+
+    ///ここまで自然
+
+    ///ここから博物館
+
+    {
+    id: 20011,
     name: "東京国立博物館",
     category: "museum",
     area: "台東区",
     position: [35.718944, 139.776489],
-    images:  ["/images/homerogo.jpg",],
+    images:  ["/images/東京国立博物館.jpg",],
+    description: "博物館",
+    imageCredit: "Googleマップより",
+  },
+
+ {
+    id: 20012,
+    name: "国立科学博物館",
+    category: "museum",
+    area: "台東区",
+    position: [35.717856, 139.776585],
+    images:  ["/images/homerogo.png",],
     description: "博物館",
   },
 
   {
-    id: 20003,
+    id: 20013,
+    name: "国立新美術館",
+    category: "museum",
+    area: "港区",
+    position: [35.665361, 139.726405],
+    images:  ["/images/homerogo.png",],
+    description: "美術館",
+  },
+
+  {
+    id: 20014,
+    name: "東京国立近代美術館",
+    category: "museum",
+    area: "千代田区",
+    position: [35.69063, 139.754606],
+    images:  ["/images/homerogo.png",],
+    description: "美術館",
+  },
+
+  {
+    id: 20015,
+    name: "上野の森美術館",
+    category: "museum",
+    area: "台東区",
+    position: [35.712749, 139.774739],
+    images:  ["/images/homerogo.png",],
+    description: "美術館",
+  },  
+
+  {
+    id: 20016,
+    name: "国立西洋美術館",
+    category: "museum",
+    area: "台東区",
+    position: [35.71537, 139.775862],
+    images:  ["/images/homerogo.png",],
+    description: "美術館",
+  },  
+
+  {
+    id: 20017,
+    name: "森美術館",
+    category: "museum",
+    area: "台東区",
+    position: [35.71537, 139.775862],
+    images:  ["/images/homerogo.png",],
+    description: "美術館",
+  }, 
+
+
+    ///ここまで博物館
+
+    ///ここから展望  
+  {
+    id: 20018,
     name: "東京スカイツリー",
     category: "view",
     area: "墨田区",
     position: [35.710082, 139.810754],
     images:  ["/images/homerogo.jpg",],
-    description: "夜景",
+    description: "展望",
   },
 
+  {
+    id: 20019,
+    name: "サンシャイン60展望台 てんぼうパーク",
+    category: "view",
+    area: "豊島区",
+    position: [35.729309, 139.718297],
+    images:  ["/images/homerogo.png",],
+    description: "展望",
+  },  
+
+  {
+    id: 20020,
+    name: "六本木ヒルズ展望台 東京シティビュー",
+    category: "view",
+    area: "港区",
+    position: [35.660114, 139.729262],
+    images:  ["/images/homerogo.png",],
+    description: "展望",
+  },  
+
+  {
+    id: 20021,
+    name: "SKY VIEW",
+    category: "view",
+    area: "港区",
+    position: [35.664493, 139.762495],
+    images:  ["/images/homerogo.png",],
+    description: "展望",
+  },
+
+  {
+    id: 20022,
+    name: "テレコムセンター 展望室",
+    category: "view",
+    area: "江東区",
+    position: [35.617507, 139.780241],
+    images:  ["/images/homerogo.png",],
+    description: "展望",
+  },
  
-  ///ここまで自然、博物館、夜景（仮）
+  {
+    id: 20023,
+    name: "スカイキャロット展望ロビー",
+    category: "view",
+    area: "江東区",
+    position: [35.64385, 139.66927],
+    images:  ["/images/homerogo.png",],
+    description: "展望",
+  },
+
+  {
+    id: 20024,
+    name: "丸の内ビル35階展望台",
+    category: "view",
+    area: "千代田区",
+    position: [35.681018, 139.763744],
+    images:  ["/images/homerogo.png",],
+    description: "展望",
+  },  
+
+  {
+    id: 20025,
+    name: "SIBUYA SKY",
+    category: "view",
+    area: "渋谷区",
+    position: [35.658696, 139.702007],
+    images:  ["/images/homerogo.png",],
+    description: "展望",
+  },  
+
+  {
+    id: 20026,
+    name: "KITTE ガーデン",
+    category: "view",
+    area: "千代田区",
+    position: [35.679565, 139.765379],
+    images:  ["/images/homerogo.png",],
+    description: "展望",
+  }, 
+    ///ここまで展望  
 
   ///ここから足立区 
 
@@ -316,7 +553,7 @@ export const cafes = [
     position: [35.6876624140193, 139.80040744307772],
     images:  ["/images/homerogo.jpg",],
     description: "ベーカリー",
-  }
+  },
   {
     id: 103,
     name: "MONNAKA COFFEE",

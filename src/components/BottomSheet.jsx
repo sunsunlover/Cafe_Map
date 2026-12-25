@@ -168,29 +168,44 @@ function BottomSheet({
                     flex: "0 0 42%",
                   }}
                 >
-                  {images.map((image, index) => {
-                    const imagePath = image.startsWith("/")
-                      ? image
-                      : `/${image}`;
+{images.map((image, index) => {
+  const imagePath = image.startsWith("/")
+    ? image
+    : `/${image}`;
 
-                    return (
-                      <img
-                        className="cafe-image"
-                        key={`${selectedCafe.id}-${index}`}
-                        src={imagePath}
-                        alt={`${selectedCafe.name}の写真${index + 1}`}
-                        style={{
-                          flex: "0 0 100%",
-                          width: "100%",
-                          minWidth: 0,
-                          height: "220px",
-                          objectFit: "cover",
-                          borderRadius: "10px",
-                          scrollSnapAlign: "start",
-                        }}
-                      />
-                    );
-                  })}
+  return (
+    <div
+      className="cafe-image-wrapper"
+      key={`${selectedCafe.id}-${index}`}
+      style={{
+        flex: "0 0 100%",
+        width: "100%",
+        minWidth: 0,
+        position: "relative",
+        scrollSnapAlign: "start",
+      }}
+    >
+      <img
+        className="cafe-image"
+        src={imagePath}
+        alt={`${selectedCafe.name}の写真${index + 1}`}
+        style={{
+          width: "100%",
+          height: "220px",
+          objectFit: "cover",
+          borderRadius: "10px",
+          display: "block",
+        }}
+      />
+
+      {selectedCafe.imageCredit && (
+        <span className="cafe-image-credit">
+          {selectedCafe.imageCredit}
+        </span>
+      )}
+    </div>
+  );
+})}
                 </div>
 
                 {/* 右側：スポット情報 */}
@@ -283,4 +298,4 @@ function BottomSheet({
   );
 }
 
-export default BottomSheet;
+export default BottomSheet

@@ -1,4 +1,5 @@
 import { useLocation, useNavigate } from "react-router-dom";
+import { cafes } from "../data/cafesinformation";
 import "./cafehome.css";
 
 function CategoryList() {
@@ -10,9 +11,17 @@ function CategoryList() {
   const savedCafes =
     JSON.parse(localStorage.getItem("savedCafes")) || [];
 
-  const categoryCafes = savedCafes.filter(
-    (cafe) => cafe.category === category
-  );
+const categoryCafes = savedCafes
+  .map((savedCafe) => {
+    const currentCafe = cafes.find(
+      (cafe) => String(cafe.id) === String(savedCafe.id)
+    );
+
+    return currentCafe
+      ? { ...savedCafe, ...currentCafe }
+      : savedCafe;
+  })
+  .filter((cafe) => cafe.category === category);
 
   return (
     <div className="category-list-container">
@@ -30,11 +39,19 @@ function CategoryList() {
               }
              >
 
-           <img
-            src={cafe.image || cafe.images?.[0]}
-            alt={cafe.name}
-            className="cafe-card-image"
-           />
+<div className="cafe-card-image-wrapper">
+  <img
+    src={cafe.image || cafe.images?.[0]}
+    alt={cafe.name}
+    className="cafe-card-image"
+  />
+
+  {cafe.imageCredit && (
+    <span className="cafe-image-credit">
+      {cafe.imageCredit}
+    </span>
+  )}
+</div>
 
             <div className="cafe-card-info">
               <h2>{cafe.name}</h2>
