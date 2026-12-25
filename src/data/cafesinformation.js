@@ -8,11 +8,7 @@ export const cafes = [
     category: "nature",
     area: "新宿区",
     position: [35.686937, 139.709006],
-<<<<<<< HEAD
-    images:  [`${BASE_URL}images/homerogo.png`],
-=======
     images: [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "自然",
   },
 
@@ -191,11 +187,7 @@ export const cafes = [
     category: "view",
     area: "墨田区",
     position: [35.710082, 139.810754],
-<<<<<<< HEAD
     images:  [`${BASE_URL}images/homerogo.png`],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "展望",
   },
 
@@ -316,11 +308,7 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.74657679970388, 139.80116339404577],
-<<<<<<< HEAD
-    images:  ["/images/takuru.jpg",],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
+    images:  [`${BASE_URL}/images/takuru.jpg,`],
     description: "カフェ・喫茶",
   },
   {
@@ -329,11 +317,7 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.74461828414724, 139.804045147145],
-<<<<<<< HEAD
-    images:  ["/images/kiki.jpg",],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
+    images:  [`${BASE_URL}/images/kiki.jpg`,],
     description: "カフェ・喫茶",
   },
   {
@@ -342,11 +326,7 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.74349828160191, 139.80219025866762],
-<<<<<<< HEAD
-    images:  ["/images/BUoY.jpg",],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
+    images:  [`${BASE_URL}/images/BUoY.jpg`,],
     description: "カフェ・喫茶",
   },
   {
@@ -355,11 +335,7 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.74153470192527535,139.7986937417006],
-<<<<<<< HEAD
-    images:  ["/images/mils.jpg",],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
+    images:  [`${BASE_URL}/images/mils.jpg`,],
     description: "カフェ・喫茶",
   },
 
@@ -369,11 +345,7 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.764752566817386, 139.80521162178653],
-<<<<<<< HEAD
-    images:  ["/images/きつね.jpg",],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
+    images:  [`${BASE_URL}/images/きつね.jpg`,],
     description: "カフェ・喫茶",
   }, 
   {
@@ -382,11 +354,7 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.76808156956642, 139.77293785081744],
-<<<<<<< HEAD
-    images:  ["/images/ogiso.jpg",],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
+    images:  [`${BASE_URL}/images/ogiso.jpg`,],
     description: "カフェ・喫茶店",
   },
   {
@@ -395,11 +363,7 @@ export const cafes = [
     category: "bakery",
     area: "足立区",
     position: [35.78122377652729, 139.7737212319573],
-<<<<<<< HEAD
-    images:  ["/images/いつぞ.jpg",],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
+    images:  [`${BASE_URL}"/images/いつぞ.jpg`,],
     description: "ベーカリー",
   },   
   {
@@ -408,11 +372,7 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.781699506722006, 139.78897276345475],
-<<<<<<< HEAD
-    images:  ["/images/サンクチュアリ.jpg",],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
+    images:  [`${BASE_URL}"/images/サンクチュアリ.jpg`,],
     description: "カフェ・喫茶",
   },   
   {
@@ -421,11 +381,7 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.800175720686006, 139.7982984623274],
-<<<<<<< HEAD
-    images:  ["/images/縁側.jpg",],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
+    images:  [`${BASE_URL}"/images/縁側.jpg`,],
     description: "カフェ・喫茶",
   }, 
   {
@@ -434,7 +390,7 @@ export const cafes = [
     category: "coffee",
     area: "足立区",
     position: [35.74825802362632, 139.8019848837611835],
-    images:  ["/images/shanty.jpg",],
+    images:  [`${BASE_URL}"/images/shanty.jpg`,],
     description: "コーヒーショップ・喫茶店",
   },
  
@@ -448,11 +404,7 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.71736501267831,139.81575338322745],
-<<<<<<< HEAD
     images:  [`${BASE_URL}images/homerogo.png`],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -461,11 +413,7 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.71225524221233, 139.80943909370612],
-<<<<<<< HEAD
     images:  [`${BASE_URL}images/homerogo.png`],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -474,11 +422,7 @@ export const cafes = [
     category: "bakery",
     area: "墨田区",
     position: [35.71098178813709, 139.80401030817305],
-<<<<<<< HEAD
     images:  [`${BASE_URL}images/homerogo.png`],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "ベーカリー",
   },
   {
@@ -487,11 +431,7 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.708827441907374, 139.81498600082057],
-<<<<<<< HEAD
     images:  [`${BASE_URL}images/homerogo.png`],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -500,11 +440,7 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.70838351263704, 139.81147217909455],
-<<<<<<< HEAD
     images:  [`${BASE_URL}images/homerogo.png`],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -513,11 +449,7 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.70451056457074, 139.81472930371817],
-<<<<<<< HEAD
     images:  [`${BASE_URL}images/homerogo.png`],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "カフェ・喫茶",
   },
   {
@@ -526,11 +458,7 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.70201399460244, 139.81803018048376],
-<<<<<<< HEAD
     images:  [`${BASE_URL}images/homerogo.png`],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "カフェ・喫茶",
   },
   {
@@ -720,11 +648,7 @@ export const cafes = [
     category: "cafe",
     area: "葛飾区",
     position: [35.76364206526425, 139.83966633006796],
-<<<<<<< HEAD
     images:  [`${BASE_URL}images/homerogo.png`],
-=======
-    images:  [`${BASE_URL}images/homerogo.png`],
->>>>>>> 4041f4fc6036dd90e459062a6741bb873379f9f1
     description: "コーヒーショップ・喫茶店",
   }, 
   {
