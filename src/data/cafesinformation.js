@@ -396,7 +396,7 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.71736501267831,139.81575338322745],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/墨田区16.JPEG`],
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -405,7 +405,7 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.71225524221233, 139.80943909370612],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/墨田区4.JPEG`],
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -470,6 +470,7 @@ export const cafes = [
     position: [35.69800214954656, 139.81184055830968],
     images:  [`${BASE_URL}images/NOimage.png`],
     description: "カフェ・喫茶",
+    
   },
   {
     id: 61,
@@ -477,7 +478,7 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.694593336425335, 139.80767325462918],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/墨田区18.JPEG`],
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -486,8 +487,9 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.69798603318385, 139.8032566070799],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/墨田区6.PNG`],
     description: "コーヒー焙煎所",
+    imageCredit: "Googleマップより",
   },
   {
     id: 63,
@@ -495,7 +497,7 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.69700278558489, 139.8026526640665],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/墨田区11.JPEG`],
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -504,7 +506,7 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.69486900976421, 139.8007249945142],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/墨田区12.JPEG`],
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -513,7 +515,7 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.69383102052366, 139.7968169106943],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/墨田区10.JPEG`],
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -522,8 +524,9 @@ export const cafes = [
     category: "bakery",
     area: "墨田区",
     position: [35.7021864021552, 139.79623151516685],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/墨田区13.PNG`],
     description: "ベーカリー",
+    imageCredit: "Googleマップより",
   },
   {
     id: 67,
@@ -531,8 +534,9 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.702708355664285, 139.7978320352652],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/墨田区5.PNG`],
     description: "コーヒー焙煎所",
+    imageCredit: "Googleマップより",
   },
   {
     id: 68,
@@ -540,8 +544,9 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.70487272090671, 139.80011256860243],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/墨田区3.PNG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
   {
     id: 69,
@@ -549,8 +554,9 @@ export const cafes = [
     category: "cafe",
     area: "墨田区",
     position: [35.70552861671571, 139.79719140574178],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/墨田区9.PNG`],
     description: "コーヒーショップ・喫茶店",
+    imageCredit: "Googleマップより",
   },
 
     ///ここまで墨田区
@@ -563,7 +569,7 @@ export const cafes = [
     category: "cafe",
     area: "江東区",
     position: [35.700886194635196, 139.83416212858134],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/江東区2.JPEG`],
     description: "カフェ・喫茶",
   },
   {
@@ -572,8 +578,9 @@ export const cafes = [
     category: "bakery",
     area: "江東区",
     position: [35.6876624140193, 139.80040744307772],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/江東区3.PNG`],
     description: "ベーカリー",
+    imageCredit: "Googleマップより",
   },
   {
     id: 102,
@@ -583,6 +590,7 @@ export const cafes = [
     position: [35.67616032235468, 139.80660391425874],
     images:  [`${BASE_URL}images/NOimage.png`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
   {
     id: 103,
@@ -590,8 +598,9 @@ export const cafes = [
     category: "cafe",
     area: "江東区",
     position: [35.67261107541043, 139.79558138820028],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/江東区4.PNG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
   {
     id: 104,
@@ -599,8 +608,10 @@ export const cafes = [
     category: "cafe",
     area: "江東区",
     position: [35.65363949467704, 139.79331238716418],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/江東区5.PNG`],
     description: "コーヒーショップ・喫茶店",
+    imageCredit: "Googleマップより",
+    
   },                       
   {
     id: 105,
@@ -608,7 +619,7 @@ export const cafes = [
     category: "cafe",
     area: "江東区",
     position: [35.64410658946624, 139.82438291142014],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/江東区6.JPEG`],
     description: "カフェ・喫茶",
   },
   {
@@ -617,7 +628,7 @@ export const cafes = [
     category: "cafe",
     area: "江東区",
     position: [35.6275556840388, 139.77253749420356],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/江東区1.JPEG`],
     description: "カフェ・喫茶",
   }, 
  
