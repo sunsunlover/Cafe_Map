@@ -22,6 +22,11 @@ import { SlCup } from "react-icons/sl";
 import { GoCloud } from "react-icons/go";
 
 import { cafes } from "../data/cafesinformation";
+
+import { GiNoodles } from "react-icons/gi";
+
+import { LuFerrisWheel } from "react-icons/lu";
+
 import './cafehome.css';
 
 function MapClickHandler({ setSelectedCafe, setSheetOpen }) {
@@ -68,9 +73,9 @@ const createCafeIcon = (category, selected, zoom) => {
     nature: BsTree,
     museum: PiBank,
     restaurant: BsForkKnife,
-    noodle: PiCoffeeBold,
+    noodle: GiNoodles,
     view: PiMountainsFill,
-    amusement: PiCoffeeBold,
+    amusement: LuFerrisWheel,
 
   };
 
