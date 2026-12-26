@@ -228,7 +228,7 @@ const toggleSuggestion = (id) => {
 
           <TileLayer
             attribution="&copy; OpenStreetMap contributors"
-            url="https://tile.openstreetmap.jp/{z}/{x}/{y}.jpg"
+            url="https://tile.openstreetmap.jp/{z}/{x}/{y}.png"
           />
 
           

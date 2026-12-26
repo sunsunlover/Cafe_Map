@@ -180,7 +180,6 @@ const handleSavedCafeSearch = () => {
 
   // 前回の時間帯選択をリセット
   setSelectedCafeTimes({});
-  setRouteOrders({});
 
   // 保存スポット一覧に切り替え
   setShowMoodSelection(true);
@@ -714,8 +713,7 @@ dropTarget?.time === time
       setShowSuggestions(false);
     }
 
-    setSelectedCafeTimes({});
-    setRouteOrders({});
+setSelectedCafeTimes({});
   }}
 >
   {suggestionMode === "saved"

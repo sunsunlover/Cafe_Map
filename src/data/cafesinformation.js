@@ -472,15 +472,6 @@ export const cafes = [
     description: "カフェ・喫茶",
   },
   {
-    id: 60,
-    name: "Shanty",
-    category: "cafe",
-    area: "足立区",
-    position: [35.74825802362632, 139.8019848837611835],
-    images:  [`${BASE_URL}images/NOimage.png`],
-    description: "コーヒーショップ・喫茶店",
-  },
-  {
     id: 61,
     name: "morning vegan waffle & coffee 「mute」",
     category: "cafe",
