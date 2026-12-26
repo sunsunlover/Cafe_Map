@@ -631,7 +631,7 @@ export const cafes = [
     category: "cafe",
     area: "葛飾区",
     position: [35.76364206526425, 139.83966633006796],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/葛飾区4.PNG`],
     description: "コーヒーショップ・喫茶店",
   }, 
   {
@@ -640,8 +640,9 @@ export const cafes = [
     category: "cafe",
     area: "葛飾区",
     position: [35.764815980847885, 139.84875656815976],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/葛飾区3.PNG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   }, 
   {
     id: 152,
@@ -649,8 +650,9 @@ export const cafes = [
     category: "restaurant",
     area: "葛飾区",
     position: [35.76841951710792, 139.86806283913657],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/葛飾区1.PNG`],
     description: "レストラン",
+    imageCredit: "Googleマップより",
   }, 
   {
     id: 153,
@@ -658,8 +660,9 @@ export const cafes = [
     category: "cafe",
     area: "葛飾区",
     position: [35.75323398879645, 139.8513672636453],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/葛飾区2.PNG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   }, 
 
     ///ここまで葛飾区
@@ -672,7 +675,7 @@ export const cafes = [
     category: "cafe",
     area: "江戸川区",
     position: [35.74341182588929, 139.8900643582228],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/江戸川区.JPEG`],
     description: "コーヒーショップ・喫茶店",
   }, 
 
@@ -688,8 +691,9 @@ export const cafes = [
     category: "cafe",
     area: "北区",
     position: [35.76279104278823, 139.72024361161914],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/北区4.PNG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
   {
     id: 251,
@@ -697,8 +701,9 @@ export const cafes = [
     category: "cafe",
     area: "北区",
     position: [35.76130080626927, 139.7179159564252],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/北区2.PNG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },  
   {
     id: 252,
@@ -706,7 +711,7 @@ export const cafes = [
     category: "cafe",
     area: "北区",
     position: [35.75692888501654, 139.73930380891574],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/北区1.PNG`],
     description: "コーヒー焙煎所",
   },
   {
@@ -715,8 +720,9 @@ export const cafes = [
     category: "cafe",
     area: "北区",
     position: [35.74348675647755, 139.7461624440663],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/北区3.PNG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
 
     ///ここまで北区
@@ -729,8 +735,9 @@ export const cafes = [
     category: "kissa",
     area: "練馬区",
     position: [35.74130272298908, 139.65593270223067],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/練馬区.PNG`],
     description: "洋菓子店",
+    imageCredit: "Googleマップより",
   },
 
     ///ここまで練馬区
@@ -743,7 +750,7 @@ export const cafes = [
     category: "cafe",
     area: "豊島区",
     position: [35.73309551964873, 139.70384877758937],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/豊島区2.JPEG`],
     description: "カフェ・喫茶",
   },
   {
@@ -752,8 +759,9 @@ export const cafes = [
     category: "cafe",
     area: "豊島区",
     position: [35.72898572937235, 139.7092540657096],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/豊島区3.JPEG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
   {
     id: 352,
@@ -761,7 +769,7 @@ export const cafes = [
     category: "cafe",
     area: "豊島区",
     position: [35.726421881324754, 139.71217393205464],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/豊島区5.JPEG`],
     description: "カフェ・喫茶",
   },
   {
@@ -770,8 +778,9 @@ export const cafes = [
     category: "cafe",
     area: "豊島区",
     position: [35.72647366246738, 139.71807050978902],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/豊島区6.JPEG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
   {
     id: 354,
@@ -779,8 +788,9 @@ export const cafes = [
     category: "cafe",
     area: "豊島区",
     position: [35.73071466039908, 139.72448267822594],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/豊島区4.JPEG`],
     description: "コーヒーショップ・喫茶店",
+    imageCredit: "Googleマップより",
   },
   {
     id: 355,
@@ -788,8 +798,9 @@ export const cafes = [
     category: "cafe",
     area: "豊島区",
     position: [35.738739375960385, 139.7461561743596],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/豊島区1.JPEG`],
     description: "コーヒーショップ・喫茶店",
+    imageCredit: "Googleマップより",
   },
   {
     id: 356,
@@ -797,7 +808,7 @@ export const cafes = [
     category: "cafe",
     area: "豊島区",
     position: [35.73832791703761, 139.74853304676745],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/豊島区7.JPEG`],
     description: "カフェ・喫茶",
   },
 
@@ -811,8 +822,9 @@ export const cafes = [
     category: "cafe",
     area: "文京区",
     position: [35.72760931462276, 139.7456837592029],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/文京区2.JPEG`],
     description: "コーヒーショップ・喫茶店",
+    imageCredit: "Googleマップより",
   },
   {
     id: 401,
@@ -820,8 +832,9 @@ export const cafes = [
     category: "cafe",
     area: "文京区",
     position: [35.726319229314704, 139.75566264967583],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/文京区6.JPEG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
   {
     id: 402,
@@ -829,8 +842,9 @@ export const cafes = [
     category: "cafe",
     area: "文京区",
     position: [35.72517941179584, 139.764126387828],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/文京区4.JPEG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
   {
     id: 403,
@@ -838,8 +852,9 @@ export const cafes = [
     category: "cafe",
     area: "文京区",
     position: [35.719799836038796, 139.76287450490508],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/文京区5.JPEG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
   {
     id: 404,
@@ -847,7 +862,7 @@ export const cafes = [
     category: "cafe",
     area: "文京区",
     position: [35.71777353487007, 139.764772038255],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/文京区1.JPEG`],
     description: "コーヒーショップ・喫茶店",
   },
   {
@@ -856,7 +871,7 @@ export const cafes = [
     category: "cafe",
     area: "文京区",
     position: [35.71832802647161, 139.76522740551766],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/文京区3.JPEG`],
     description: "カフェ・喫茶",
   },
   {
@@ -865,7 +880,7 @@ export const cafes = [
     category: "restaurant",
     area: "文京区",
     position: [35.70450973685989, 139.75626423763444],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/文京区7.JPEG`],
     description: "ブランチ・レストラン",
   },
 
@@ -880,8 +895,9 @@ export const cafes = [
     category: "cafe",
     area: "板橋区",
     position: [35.74682465095454, 139.7164077598854],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/板橋区.PNG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
 
   ///ここまで板橋区
@@ -894,8 +910,9 @@ export const cafes = [
     category: "cafe",
     area: "杉並区",
     position: [35.717486592845425, 139.58859416728404],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/杉並区6.PNG`],
     description: "コーヒースタンド",
+    imageCredit: "Googleマップより",
   },  
   {
     id: 501,
@@ -903,8 +920,9 @@ export const cafes = [
     category: "cafe",
     area: "杉並区",
     position: [35.70125274161524, 139.64752677631108],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/杉並区3.PNG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
   {
     id: 502,
@@ -912,8 +930,9 @@ export const cafes = [
     category: "cafe",
     area: "杉並区",
     position: [35.70380326017269, 139.6519156252309],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/杉並区5.PNG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
   {
     id: 503,
@@ -921,8 +940,9 @@ export const cafes = [
     category: "cafe",
     area: "杉並区",
     position: [35.705682454145276, 139.6553533118214],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/杉並区4.PNG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },      
   {
     id: 504,
@@ -930,8 +950,9 @@ export const cafes = [
     category: "cafe",
     area: "杉並区",
     position: [35.707988554917776, 139.64980293420103],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/杉並区2.PNG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },  
   {
     id: 505,
@@ -939,8 +960,9 @@ export const cafes = [
     category: "cafe",
     area: "杉並区",
     position: [35.66768496663404, 139.6384739408805],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/杉並区1.PNG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
  
     ///ここまで杉並区
@@ -4674,8 +4696,9 @@ export const cafes = [
     category: "cafe",
     area: "港区",
     position: [35.74286775662007, 139.76687483674837],
-    images:  [`${BASE_URL}images/NOimage.png`],
+    images:  [`${BASE_URL}images/荒川1.PNG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
 
     ///ここまで荒川区
