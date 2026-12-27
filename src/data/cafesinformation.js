@@ -227,6 +227,7 @@ export const cafes = [
     position: [35.617507, 139.780241],
     images:  [`${BASE_URL}images/テレコムセンター.jpg`],
     description: "展望",
+    imageCredit: "Googleマップより",
   },
  
   {
