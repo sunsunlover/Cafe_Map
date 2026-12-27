@@ -1,6 +1,6 @@
 
 import "./App.css";
-import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
+import { HashRouter as Router, Routes, Route, useLocation } from "react-router-dom";
 
 import Rogo from "./pages/Rogo";
 import Map from "./pages/Map";
@@ -39,7 +39,7 @@ function Layout() {
 
 function App() {
   return (
-    <Router basename="/Cafe_Map">
+    <Router>
       <Layout />
     </Router>
   );
