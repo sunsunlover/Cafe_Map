@@ -227,6 +227,7 @@ export const cafes = [
     position: [35.617507, 139.780241],
     images:  [`${BASE_URL}images/テレコムセンター.jpg`],
     description: "展望",
+    imageCredit: "Googleマップより",
   },
  
   {
@@ -285,7 +286,7 @@ export const cafes = [
     category: "amusement",
     area: "豊島区",
     position: [35.7289689803383, 139.72017879208843],
-    images:  [`${BASE_URL}images/しーふうどう.jpg`],
+    images:  [`${BASE_URL}images/サンシャイン水族館.jpg`],
     description: "水族館",
   }, 
     ///ここまでアミューズメント  
@@ -300,8 +301,9 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.74657679970388, 139.80116339404577],
-    images:  [`${BASE_URL}/images/takuru.jpg,`],
+    images:  [`${BASE_URL}/images/足立区6.PNG`],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
   {
     id: 2,
@@ -309,7 +311,7 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.74461828414724, 139.804045147145],
-    images:  [`${BASE_URL}/images/kiki.jpg`,],
+    images:  [`${BASE_URL}/images/足立区3.jpg`,],
     description: "カフェ・喫茶",
   },
   {
@@ -318,7 +320,7 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.74349828160191, 139.80219025866762],
-    images:  [`${BASE_URL}/images/BUoY.jpg`,],
+    images:  [`${BASE_URL}/images/足立区5.jpg`,],
     description: "カフェ・喫茶",
   },
   {
@@ -329,6 +331,7 @@ export const cafes = [
     position: [35.74153470192527535,139.7986937417006],
     images:  [`${BASE_URL}/images/mils.jpg`,],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   },
 
   {
@@ -339,6 +342,7 @@ export const cafes = [
     position: [35.764752566817386, 139.80521162178653],
     images:  [`${BASE_URL}/images/きつね.jpg`,],
     description: "カフェ・喫茶",
+    imageCredit: "Googleマップより",
   }, 
   {
     id: 6,
@@ -348,6 +352,7 @@ export const cafes = [
     position: [35.76808156956642, 139.77293785081744],
     images:  [`${BASE_URL}/images/ogiso.jpg`,],
     description: "カフェ・喫茶店",
+    imageCredit: "Googleマップより",
   },
   {
     id: 7,
@@ -355,8 +360,9 @@ export const cafes = [
     category: "bakery",
     area: "足立区",
     position: [35.78122377652729, 139.7737212319573],
-    images:  [`${BASE_URL}"/images/いつぞ.jpg`,],
+    images:  [`${BASE_URL}"/images/足立区3.PNG`,],
     description: "ベーカリー",
+    imageCredit: "Googleマップより",
   },   
   {
     id: 8,
@@ -364,7 +370,7 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.781699506722006, 139.78897276345475],
-    images:  [`${BASE_URL}"/images/サンクチュアリ.jpg`,],
+    images:  [`${BASE_URL}"/images/足立区1.JPEG`,],
     description: "カフェ・喫茶",
   },   
   {
@@ -373,17 +379,18 @@ export const cafes = [
     category: "cafe",
     area: "足立区",
     position: [35.800175720686006, 139.7982984623274],
-    images:  [`${BASE_URL}"/images/縁側.jpg`,],
+    images:  [`${BASE_URL}"/images/足立区4.JPEG`,],
     description: "カフェ・喫茶",
   }, 
   {
     id: 60,
     name: "Shanty",
-    category: "coffee",
+    category: "kissa",
     area: "足立区",
     position: [35.74825802362632, 139.8019848837611835],
-    images:  [`${BASE_URL}"/images/shanty.jpg`,],
-    description: "コーヒーショップ・喫茶店",
+    images:  [`${BASE_URL}"/images/しゃんてぃ.jpg`,],
+    description: "喫茶店",
+    imageCredit: "Googleマップより",
   },
  
   ///ここまで足立区

@@ -11,7 +11,8 @@
 .cafe-image {
   flex: 0 0 85%;
   width: 85%;
-  height: 220px;
+  aspect-ratio: 1 / 1;
+  height: auto;
   object-fit: cover;
   border-radius: 12px;
   scroll-snap-align: start;

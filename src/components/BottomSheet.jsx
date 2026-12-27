@@ -177,25 +177,26 @@ function BottomSheet({
     <div
       className="cafe-image-wrapper"
       key={`${selectedCafe.id}-${index}`}
-      style={{
-        flex: "0 0 100%",
-        width: "100%",
-        minWidth: 0,
-        position: "relative",
-        scrollSnapAlign: "start",
-      }}
+style={{
+  flex: "0 0 100%",
+  width: "100%",
+  minWidth: 0,
+  aspectRatio: "1 / 1",
+  position: "relative",
+  scrollSnapAlign: "start",
+}}
     >
       <img
         className="cafe-image"
         src={imagePath}
         alt={`${selectedCafe.name}の写真${index + 1}`}
-        style={{
-          width: "100%",
-          height: "220px",
-          objectFit: "cover",
-          borderRadius: "10px",
-          display: "block",
-        }}
+style={{
+  width: "100%",
+  height: "100%",
+  objectFit: "cover",
+  borderRadius: "10px",
+  display: "block",
+}}
       />
 
       {selectedCafe.imageCredit && (

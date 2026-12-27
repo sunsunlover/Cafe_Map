@@ -1,9 +1,12 @@
 import { useState, useRef, useEffect } from "react";
-import { useNavigate } from "react-router-dom";
+import { useNavigate, useLocation } from "react-router-dom";
 import { cafes } from "../data/cafesinformation";
 import "./Search.css";
 
 function Search() {
+  const navigate = useNavigate();
+  const location = useLocation();
+  
   const [activeTab, setActiveTab] = useState("search");
   const [selectedCategories, setSelectedCategories] = useState([]);
   const [selectedAreas, setSelectedAreas] = useState([]);
@@ -32,7 +35,35 @@ const [dropTarget, setDropTarget] = useState(null);
 const longPressTimer = useRef(null);
 const dragStartPosition = useRef(null);
 
-  const navigate = useNavigate();
+// 検索・提案ボタンを押したときに初期状態へ戻す
+useEffect(() => {
+  if (!location.state?.resetSearch) return;
+
+  setActiveTab("search");
+  setSelectedCategories([]);
+  setSelectedAreas([]);
+  setSelectedMoods([]);
+  setShowSuggestions(false);
+  setShowMoodSelection(false);
+  setSelectedSuggestionIds([]);
+  setSelectedCafeTimes({});
+  setShowRouteProposal(false);
+  setSuggestionMode("mood");
+
+  setRouteItems({
+    朝: [],
+    昼: [],
+    夜: [],
+  });
+
+  setDraggingCafeId(null);
+  setDraggingCafeTime(null);
+  setDropTarget(null);
+
+  clearTimeout(longPressTimer.current);
+  dragStartPosition.current = null;
+
+}, [location.key]);
 
   const categories = [
     { label: "カフェ", value: "cafe" },
