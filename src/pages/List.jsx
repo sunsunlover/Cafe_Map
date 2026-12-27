@@ -93,7 +93,7 @@ function List() {
         </button>
 
       <button onClick={() => navigate("/category/noodle")}>
-        <PiCoffeeBold size={25} />
+        <GiNoodles size={25} />
         <span>ラーメン</span>
       </button>
 
@@ -114,7 +114,7 @@ function List() {
         </button>
 
       <button onClick={() => navigate("/category/amusement")}>
-        <PiMountainsFill size={25} />
+        <LuFerrisWheel size={25} />
         <span>アミューズメント</span>
       </button>          
 
