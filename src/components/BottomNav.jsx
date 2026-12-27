@@ -34,12 +34,16 @@ function BottomNav() {
         <FaHeart size={28} />
       </button>
 
-      <button
-        className={currentPath === "/search" ? "active" : ""}
-        onClick={() => navigate("/search")}
-      >
-        <FaSearch size={28} />
-      </button>
+<button
+  className={currentPath === "/search" ? "active" : ""}
+  onClick={() =>
+    navigate("/search", {
+      state: { resetSearch: true },
+    })
+  }
+>
+  <FaSearch size={28} />
+</button>
 
       <button
         className={currentPath === "/memory" ? "active" : ""}

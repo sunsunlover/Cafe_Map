@@ -194,19 +194,18 @@ body,
   margin-top: 20px;
 }
 
+/* おすすめスポットカード */
 .suggest-cafe-card {
   position: relative;
-  display: grid;
-  grid-template-rows: 65% minmax(0, 1fr);
+  display: flex;
+  flex-direction: column;
   width: 100%;
-  aspect-ratio: 1 / 1;
   border: 1px solid #ddd;
   border-radius: 12px;
   overflow: hidden;
   background: white;
   box-sizing: border-box;
 }
-
 /* 時間帯チェック欄（パソコン・スマホ共通） */
 .suggest-cafe-times {
   position: absolute;
@@ -238,13 +237,12 @@ body,
   accent-color: #e58b83;
 }
 
-/* 写真を囲む部分 */
-/* 写真を囲む部分 */
+/* 写真部分：正方形 */
 .suggest-cafe-image-wrapper {
   position: relative;
   width: 100%;
-  height: 100%;
-  min-height: 0;
+  aspect-ratio: 1 / 1;
+  flex-shrink: 0;
   overflow: hidden;
 }
 
@@ -254,24 +252,35 @@ body,
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: 60% center;
+}
+
+/* 写真部分 */
+.suggest-cafe-image-wrapper {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  flex-shrink: 0;
+  overflow: hidden;
 }
 
 /* 写真 */
-.suggest-cafe-image-wrapper {
-  flex-basis: 55%;
-}
-
 .suggest-cafe-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
   object-position: 60% center;
 }
 
 /* スポット情報 */
 .suggest-cafe-info {
-  flex: 1 1 0;
-  min-height: 0;
-  padding: 7px 9px;
-  overflow: hidden;
+  width: 100%;
+  min-height: 85px;
+  padding: 8px 9px;
   box-sizing: border-box;
+  background: white;
 }
 
 .suggest-cafe-info h3 {
@@ -480,12 +489,6 @@ body,
 
 /* スマホ表示のスポットカード調整 */
 @media screen and (max-width: 600px) {
-
-/* スマホでも正方形を維持 */
-.suggest-cafe-card {
-  aspect-ratio: 1 / 1;
-  grid-template-rows: 55% minmax(0, 1fr);
-}
 
 /* 写真の位置 */
 .suggest-cafe-image {

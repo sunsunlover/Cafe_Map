@@ -1,17 +1,19 @@
 /* 画面全体 */
 .container {
-  display: flex; /* 要素をどう並べるか・表示するか　flex:子要素を自由に並べられる*/
-  justify-content: center; /* 横中央 */
-  align-items: center;     /* 縦中央 */
-  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+  box-sizing: border-box;
 }
 
 .photo-box {
-  width: 350px;
-  height: 250px;
-  background-image: url("../assets/startrogo.png");
-  background-size: cover;
-  background-position: center;
+  width: min(350px, 90vw);
+  height: auto;
+  object-fit: contain;
+  display: block;
 }
 
   

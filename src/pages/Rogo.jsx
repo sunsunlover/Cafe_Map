@@ -1,6 +1,8 @@
+
 import { useEffect } from "react";
 import { useNavigate } from "react-router-dom";
 import './cafehome.css';
+import startrogo from "../assets/startrogo.png";
 
 function Rogo() {
   const navigate = useNavigate();
@@ -15,8 +17,11 @@ function Rogo() {
 
   return (
     <div className="container">
-      <div className="photo-box">  
-      </div>
+      <img
+        className="photo-box"
+        src={startrogo}
+        alt="スタートロゴ"
+      />
     </div>
   );
 }
